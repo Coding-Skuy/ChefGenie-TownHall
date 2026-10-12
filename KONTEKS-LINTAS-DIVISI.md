@@ -12,6 +12,10 @@ Struktur: `projects/` berisi 6 divisi hasil clone:
 `Lumbung` (pasok+logistik), `Pasaree` (marketplace), `Pedaree` (inventori dapur),
 `Pawonee` (resep AI), `TitipO` (titip harian), `Titeny` (prediksi data).
 
+Tiap `projects/<Div>/platform/` memuat `versions/` (dokumen formal beku) dan
+`apps/` (indeks + 7 git submodule repo kode divisi: `app-kmp`, `web`,
+`backend-service`, `ai-models`, `data-pipeline`, `design`, `infra-devops`).
+
 ## 1. Rantai nilai (satu kalimat per divisi)
 
 1. **Lumbung** — agregasi panen petani + sortir Grade A/B/C + antar trip;

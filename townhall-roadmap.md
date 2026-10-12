@@ -4,7 +4,8 @@
 > Apex: [`VISI-MISI.md`](./VISI-MISI.md) · Konteks: [`KONTEKS-LINTAS-DIVISI.md`](./KONTEKS-LINTAS-DIVISI.md)
 > Papan tiket: https://github.com/orgs/Coding-Skuy/projects/3 (MVP - ChefGenie powered by CodingSkuy)
 > Aturan: dokumen ini **master lintas-divisi**. Rincian angka/app ada di
-> `projects/<App>/roadmap/` (living) dan `projects/<App>/platform/versions/vX.Y.Z/` (beku).
+> `projects/<App>/roadmap/` (living), `projects/<App>/platform/versions/vX.Y.Z/` (beku),
+> dan `projects/<App>/platform/apps/` (kode aplikasi via git submodule).
 > Bila bertentangan, dokumen app yang menang untuk scope app; dokumen ini menang untuk urutan lintas-divisi.
 
 ## 0. Model tingkatan (Epic → Milestone → Tiket)
@@ -109,3 +110,16 @@ Dibuat di keenam repo app (Lumbung, Pasaree, TitipO, Pedaree, Pawonee, Titeny).
 - Kontrak API terbit; audit keamanan bersih (JWT audiens + DB per service)
 - Bukti metrik lintas-divisi (KONTEKS §7) tercatat
 - CHANGELOG versi diperbarui; dokumen beku tidak diedit
+
+## 7. Struktur `platform/` per divisi (beku vs kode)
+
+Tiap `projects/<Div>/platform/` memuat dua hal berbeda:
+
+- `versions/vX.Y.Z/` — dokumen formal **beku** (BRD/PRD/FRD/FSD/SRS + CHANGELOG/SNAPSHOT).
+- `apps/` — **indeks + 7 git submodule** repo kode divisi: `app-kmp`, `web`,
+  `backend-service`, `ai-models`, `data-pipeline`, `design`, `infra-devops`
+  (org Coding-Skuy). Detail tautan di `projects/<Div>/platform/apps/README.md`.
+
+Clone dengan `git clone --recurse-submodules`, atau pada clone yang sudah ada
+`git submodule update --init --recursive` (perbarui: `git submodule update --remote`).
+Kode tetap milik repo app; TownHall hanya menautkan pada commit `main` saat penautan.
