@@ -1,0 +1,111 @@
+# Roadmap ChefGenie TownHall
+
+> Status: V1 — 2026-10-07 (tiket dibuat 2026-10-12). Bahasa: Indonesia.
+> Apex: [`VISI-MISI.md`](./VISI-MISI.md) · Konteks: [`KONTEKS-LINTAS-DIVISI.md`](./KONTEKS-LINTAS-DIVISI.md)
+> Papan tiket: https://github.com/orgs/Coding-Skuy/projects/3 (MVP - ChefGenie powered by CodingSkuy)
+> Aturan: dokumen ini **master lintas-divisi**. Rincian angka/app ada di
+> `projects/<App>/roadmap/` (living) dan `projects/<App>/platform/versions/vX.Y.Z/` (beku).
+> Bila bertentangan, dokumen app yang menang untuk scope app; dokumen ini menang untuk urutan lintas-divisi.
+
+## 0. Model tingkatan (Epic → Milestone → Tiket)
+
+| Tingkatan | Arti | Tempat di GitHub |
+|---|---|---|
+| **Epic** | Misi lintas-divisi (dari VISI-MISI) | Issue berlabel `epic` di repo `ChefGenie-TownHall` |
+| **Milestone** | Versi rilis per app (vX.Y.Z, beku saat rilis) | GitHub Milestone di repo app |
+| **Tiket** | Butir kerja M-00X dari `MILESTONE.md` app | Issue di repo app, terhubung ke GitHub Milestone + Project 3 |
+
+Prinsip **bertahap**: tiap fase mengunci "point of concern" + "batas context" (blast-radius)
+sebelum lanjut. Tidak ada app masuk fase berikutnya sebelum gate-nya lulus.
+
+## 1. Epic (5, mengikuti visi-misi)
+
+| Epic | Misi | App penanggung | Gate lulus |
+|---|---|---|---|
+| **E1 — Adil di Hulu** | Misi 1 | Lumbung | Petani dibayar 100% harga papan Grade A; fee/kg transparan |
+| **E2 — Stabil di Hilir** | Misi 2 | Pasaree, TitipO | Harga tampil = harga bayar; nol mark-up tersembunyi |
+| **E3 — Nol Nilai Terbuang** | Misi 3 | Pedaree, Pawonee | Serapan G2 ≥1.500 g, rasio ≥80%, waste dapur ≤300 g |
+| **E4 — Otak Data** | Enabler | Titeny | 11 event idempoten; MAPE H+1 ≤8%; 3 papan insight |
+| **E5 — Loop Tertutup & Governance** | Integrasi | TownHall (semua) | Papan insight → keputusan; ekspansi 3→12 komoditas diputuskan |
+
+## 2. Milestone (versi per app)
+
+Tiap app punya garis versi sendiri. **v1.0.0 sudah dibekukan** (spec disetujui 2026-10-07).
+Nomor tiket M-00X bersumber dari `projects/<App>/roadmap/MILESTONE.md`.
+
+| App | v1.0.0 (beku) | v1.1.0 (rencana) | v2.0.0 (rencana) |
+|---|---|---|---|
+| **Lumbung** | M-001..M-008 (pilot 90 hari) | Penguatan Pilot | Skala Komoditas & Zona |
+| **Pasaree** | Struktur dokumen → QA gate → coding kickoff | (belum dikunci) | (belum dikunci) |
+| **TitipO** | M-001..M-008 | Penguatan Loyalitas | Skala Vendor & Titik Serah |
+| **Pedaree** | Struktur dokumen → QA gate → coding kickoff | (belum dikunci) | (belum dikunci) |
+| **Pawonee** | M-001..M-008 | Penguatan Rekomendasi | Skala Bank & Bahasa |
+| **Titeny** | M-001..M-008 | Penguatan Akurasi & Adopsi | Skala Komoditas & Kabupaten |
+
+### Batasan v1.0.0 per app (point of concern + batas context)
+
+| App | Point of Concern | Batas Context (blast-radius) |
+|---|---|---|
+| **Lumbung** | Titik impas 18.000 kg/bln; susut <5% | 3 komoditas pilot; fee Rp1.500/2.500 per kg; radius 25 km |
+| **Pasaree** | Komisi 8% transparan; escrow T+1 | Katalog jujur; fulfillment wajib via trip Lumbung |
+| **TitipO** | Fee vendor 12%; repeat kota ≥35% | Pesan ≤20.00, serah 06.00–08.00; sinyal `pedaree.stok.v1` anjuran saja |
+| **Pedaree** | FEFO; stockout <8%; waste <1.500 g/Rp50.000/bln | 13 satuan baku; konsumen modul `pantry-resep` milik Pawonee |
+| **Pawonee** | 12 resep inti; serapan ≥1.500 g | G2-V/U/S; porsi 1–8 jiwa; DB `pawonee`; JWT audiens `pawonee` |
+| **Titeny** | 11 event; MAPE H+1 ≤8% | 12 komoditas × 8 pasar; read-only ke DB sumber |
+
+## 3. Timeline
+
+Garis waktu pilot mengikuti `projects/Lumbung/roadmap/TIMELINE.md` (acuan awal):
+
+| Fase | Rentang | Fokus | Gate |
+|---|---|---|---|
+| **Persiapan pilot** | 26 Sep – 09 Okt 2026 | Rekrut 10 petani, PC gudang, timbangan, MSIX 1.0.0 | Uji 3 rute kosong |
+| **v1.0.0 beku** | 10 Okt 2026 | Struktur versi BRD/PRD/FRD/FSD dibekukan | Disetujui |
+| **Pilot Hari 1–30** | Hari 1–30 | 10 petani, 500 kg/hari, rute Utara + Kota | Arus pesan/terima/bayar stabil |
+| **Pilot Hari 31–60** | Hari 31–60 | 30 petani, 1,2 ton/hari, rute Selatan | Utilisasi ≥70% |
+| **Pilot Hari 61–90** | Hari 61–90 | 40 petani, 2 ton/hari | Audit Finance; 80% kontrak diperpanjang |
+| **Setelah pilot** | — | Ekspansi (lihat E5) | Audit bersih |
+
+## 4. Dependencies
+
+- **E1 → E2**: Lumbung harus memasok sebelum Pasaree/TitipO menjual.
+- **E2 → E3**: Transaksi Pasaree/TitipO + stok Pedaree menjadi input siklus waste.
+- **E3 → E4**: Stok Pedaree + panen Lumbung menjadi input prediksi Titeny.
+- **E4 → E5**: Prediksi terpercaya → papan insight → keputusan → ekspansi 3→12.
+
+## 5. Peta tiket ke GitHub (Project 3) — DIBUAT 2026-10-12
+
+**Status: 42 item di Project 3** (1 existing + 5 epic + 32 tiket app + 4 gate). Semua di Milestone `v1.0.0`.
+
+### Epics (repo `ChefGenie-TownHall`, label `epic`)
+- E1 Adil di Hulu — [#2](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/2)
+- E2 Stabil di Hilir — [#3](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/3)
+- E3 Nol Nilai Terbuang — [#4](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/4)
+- E4 Otak Data — [#5](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/5)
+- E5 Loop Tertutup & Governance — [#6](https://github.com/Coding-Skuy/ChefGenie-TownHall/issues/6)
+
+### Milestone app (GitHub Milestone `v1.0.0`)
+Dibuat di keenam repo app (Lumbung, Pasaree, TitipO, Pedaree, Pawonee, Titeny).
+
+### Tiket (issue di repo app, Milestone v1.0.0)
+| App | Tiket | Epic |
+|---|---|---|
+| Lumbung | M-001..M-008 (8) | E1 |
+| TitipO | M-001..M-008 (8) | E2 |
+| Pasaree | P-002, P-003 (2) | E2 |
+| Pedaree | D-002, D-003 (2) | E3 |
+| Pawonee | M-001..M-008 (8) | E3 |
+| Titeny | M-001..M-008 (8) | E4 |
+
+### Tindak lanjut (bertahap)
+- Pasaree & Pedaree masih stub → pecah lebih rinci dari `platform/versions/v1.0.0/`.
+- Set kolom Project 3 (Status/Priority/Size/Iteration) untuk tiap item.
+- Hubungkan tiket ke Epic lewat field "Parent issue" / sub-issues GitHub.
+
+## 6. Definition of Done (per milestone app)
+
+- Dokumen versi lengkap (BRD/FRD/FSD/PRD/SRS) + `SNAPSHOT-ROADMAP.md`
+- QA gate berbasis SRS lulus (TDD merah-hijau)
+- Kontrak API terbit; audit keamanan bersih (JWT audiens + DB per service)
+- Bukti metrik lintas-divisi (KONTEKS §7) tercatat
+- CHANGELOG versi diperbarui; dokumen beku tidak diedit

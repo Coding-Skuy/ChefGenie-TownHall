@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Klon repo aplikasi (masing-masing punya .git sendiri; bukan bagian repo meta)
+projects/
