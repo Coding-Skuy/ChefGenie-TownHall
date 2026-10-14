@@ -109,14 +109,14 @@ milestone `v1.0.0`, label `tiket`. Tiket `-001` tiap repo = fondasi AI-dev (labe
 | TitipO | 31 | 7 repo selesai | https://coding-skuy.github.io/titipo-backend-service/api/ |
 | Pawonee | 31 | 7 repo selesai | https://coding-skuy.github.io/pawonee-backend-service/api/ |
 | Titeny | 35 | 7 repo selesai | https://coding-skuy.github.io/titeny-backend-service/api/ |
-| Pasaree | 0 | belum | belum |
-| Pedaree | 0 | belum | belum |
+| Pasaree | 33 | 7 repo selesai | https://coding-skuy.github.io/pasaree-backend-service/api/ |
+| Pedaree | 33 | 7 repo selesai | https://coding-skuy.github.io/pedaree-backend-service/api/ |
 
 Fondasi AI-dev per repo: `AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `docs/decisions/` (ADR-0001, immutable),
 `versions/v1.0.0/docs/40-TECHSTACK.md` dan `60-BLAST-RADIUS.md`.
 
 ### Tindak lanjut (bertahap)
-- Pasaree & Pedaree: breakdown tiket + fondasi AI-dev + OpenAPI belum dikerjakan.
+- Pasaree & Pedaree: FSD/FRD/PRD/SRS v1.0.0 masih templat; tiket diturunkan dari `produk/`, `inventori/`, dll. (non-beku). Isi dokumen beku sebelum coding kickoff.
 - E2E testing dengan `tester-army/e2e` (web via Playwright, KMP via engine mobile): ADR baru + tiket per repo web/app-kmp/infra-devops.
 - Selaraskan ketidaksesuaian dokumen lintas-divisi yang ditemukan saat breakdown (JWT TTL, batas 20/50 kg TitipO, registry event, ID resep R-24 vs R-12, auth gudang Lumbung).
 - Set kolom Project 3 (Status/Priority/Size/Iteration) untuk tiap item.
