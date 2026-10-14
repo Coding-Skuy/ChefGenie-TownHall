@@ -98,8 +98,27 @@ Dibuat di keenam repo app (Lumbung, Pasaree, TitipO, Pedaree, Pawonee, Titeny).
 | Pawonee | M-001..M-008 (8) | E3 |
 | Titeny | M-001..M-008 (8) | E4 |
 
+### Breakdown tiket per repo app (DIBUAT 2026-10-14)
+
+Tiap tiket M-00X diturunkan ke repo kode (kode tiket `<DIV3>-<REPO>-NNN`, mis. `LMB-BE-001`),
+milestone `v1.0.0`, label `tiket`. Tiket `-001` tiap repo = fondasi AI-dev (label `fondasi`).
+
+| App | Tiket repo app | Fondasi AI-dev | OpenAPI + Scalar (backend) |
+|---|---|---|---|
+| Lumbung | 32 | 7 repo selesai | https://coding-skuy.github.io/lumbung-backend-service/api/ |
+| TitipO | 31 | 7 repo selesai | https://coding-skuy.github.io/titipo-backend-service/api/ |
+| Pawonee | 31 | 7 repo selesai | https://coding-skuy.github.io/pawonee-backend-service/api/ |
+| Titeny | 35 | 7 repo selesai | https://coding-skuy.github.io/titeny-backend-service/api/ |
+| Pasaree | 0 | belum | belum |
+| Pedaree | 0 | belum | belum |
+
+Fondasi AI-dev per repo: `AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `docs/decisions/` (ADR-0001, immutable),
+`versions/v1.0.0/docs/40-TECHSTACK.md` dan `60-BLAST-RADIUS.md`.
+
 ### Tindak lanjut (bertahap)
-- Pasaree & Pedaree masih stub → pecah lebih rinci dari `platform/versions/v1.0.0/`.
+- Pasaree & Pedaree: breakdown tiket + fondasi AI-dev + OpenAPI belum dikerjakan.
+- E2E testing dengan `tester-army/e2e` (web via Playwright, KMP via engine mobile): ADR baru + tiket per repo web/app-kmp/infra-devops.
+- Selaraskan ketidaksesuaian dokumen lintas-divisi yang ditemukan saat breakdown (JWT TTL, batas 20/50 kg TitipO, registry event, ID resep R-24 vs R-12, auth gudang Lumbung).
 - Set kolom Project 3 (Status/Priority/Size/Iteration) untuk tiap item.
 - Hubungkan tiket ke Epic lewat field "Parent issue" / sub-issues GitHub.
 
