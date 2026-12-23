@@ -16,12 +16,14 @@ Aturan main semua member ada di file ini.
 
 | Divisi | Team slug | Peran | TownHall |
 |---|---|---|---|
-| Lumbung | `lumbung` | Supply & Distribution (hulu, P&L utama fase-1) | `Lumbung-TownHall` |
-| TitipO | `titipo` | Community Commerce (order rumah tangga ↔ vendor) | `TitipO-TownHall` |
-| Pasaree | `pasaree` | Marketplace & Commerce (lapak, katalog) | `Pasaree-TownHall` |
-| Pawonee | `pawonee` | AI Cooking Assistant (serap grade-2) | `Pawonee-TownHall` |
-| Pedaree | `pedaree` | Smart Pantry (stok, expiry, sinyal demand) | `Pedaree-TownHall` |
-| Titeny | `titeny` | AI Insight Platform (prediksi harga/panen) | `Titeny-TownHall` |
+| Lumbung | `lumbung` | Supply & Distribution (kumpulkan panen, sortir, distribusi; P&L utama fase-1) | `Lumbung-TownHall` |
+| TitipO | `titipo` | Community Commerce (titip belanja rumah tangga ↔ pedagang keliling terpercaya) | `TitipO-TownHall` |
+| Pasaree | `pasaree` | Marketplace & Commerce (pasar digital pedagang keliling, pasar tradisional, produsen lokal) | `Pasaree-TownHall` |
+| Pawonee | `pawonee` | AI Cooking Assistant (asisten masak keluarga dan usaha kuliner kecil) | `Pawonee-TownHall` |
+| Pedaree | `pedaree` | Smart Pantry (stok dapur rumah tangga, resto, dan usaha makanan) | `Pedaree-TownHall` |
+| Titeny | `titeny` | AI Insight Platform (wawasan dan prediksi untuk lima divisi lain) | `Titeny-TownHall` |
+
+Setiap divisi punya core bisnis sendiri; ringkasannya di [VISI-MISI](./VISI-MISI.md).
 
 Tim pendukung (tanpa TownHall sendiri): `business-development`,
 `project-product-management`, `software-developer`.
@@ -128,6 +130,10 @@ Setiap divisi punya 7 repo kode/infra (Opsi A, SoC penuh, kebab-case):
   60-BLAST-RADIUS.md
 ```
 
+- Aturan versi: v1.0.0 beku dan tidak diedit. **v1.0.x** hanya untuk koreksi
+  dokumen (memperjelas atau mengisi templat, tanpa fitur, tarif, atau kontrak
+  baru). Fitur baru masuk **v1.1.0** ke atas. File yang tidak diterbitkan ulang
+  di v1.0.x tetap memakai versi sebelumnya.
 - Header wajib tiap dokumen: `Versi | Status (draft/disetujui) | Menggantikan`.
 - Dilarang: duplikat BRD/PRD di repo kode; folder general
   (`bisnis/`, `produk/`); placeholder TBD/TODO.

@@ -18,6 +18,10 @@ Tiap `projects/<Div>/platform/` memuat `versions/` (dokumen formal beku) dan
 
 ## 1. Rantai nilai (satu kalimat per divisi)
 
+Bagian ini menjelaskan **peran tiap divisi di rantai nilai pada fase MVP**, bukan
+seluruh core bisnisnya. Core bisnis dan penggunanya ada di
+[`VISI-MISI.md`](./VISI-MISI.md) dan `BRD/00-ikhtisar.md` v1.0.1 (draft) tiap divisi.
+
 1. **Lumbung** — agregasi panen petani + sortir Grade A/B/C + antar trip;
    pendapatan murni fee logistik per kg per trip ke pembeli
    (acuan: `projects/Lumbung/keuangan/10-model-fee-per-kg.md`).
@@ -150,8 +154,8 @@ Pemetaan klaim divisi → registry (ketidakcocokan dicatat di §8.2):
 - QA gate bersama: TDD merah-hijau, evaluasi bank resep 12/12 lolos per rilis
   (bukti `eval/metrics.md` di `pawonee-ai-models`), rilis diblokir bila gagal;
   struktur versi beku `platform/versions/v1.0.0/` (BRD/FRD/FSD/PRD/SRS +
-  CHANGELOG + SNAPSHOT-ROADMAP); perubahan masuk v1.1.0/v2.0.0 dan `roadmap/`
-  living.
+  CHANGELOG + SNAPSHOT-ROADMAP); koreksi dokumen masuk v1.0.x, fitur baru masuk
+  v1.1.0/v2.0.0 dan `roadmap/` living.
 
 ## 8. Isu terbuka (jujur — belum dikunci, dilarang dipakai sebagai fakta)
 
@@ -168,14 +172,24 @@ Pemetaan klaim divisi → registry (ketidakcocokan dicatat di §8.2):
 4. **Duplikasi bank resep** — file `resep/10-bank-resep-grade2.md` (24 resep)
    vs platform V1 (12 resep, koreksi eksplisit). Arsipkan file 24-resep atau
    tandai `SUPERSEDED oleh platform/versions/v1.0.0`.
-5. **BRD Pedaree tipis** — `BRD/20-satuan-hortikultura.md` dan
-   `BRD/30-event-demand-signal.md` masih templat 12 baris; sumber sah saat
-   ini adalah file `inventori/` + dokumen ini §6/§3.
+5. **BRD Pedaree tipis** — diisi di v1.0.1 (draft, 2026-12-23), termasuk koreksi
+   13 satuan. Sampai disetujui, sumber sah tetap file `inventori/` + dokumen
+   ini §6/§3.
 6. **Jadwal ekspansi 3→12 komoditas** — **Diresolusi**: roadmap townhall-roadmap.md
    menentukan fasa V1.0.0 (3 komoditas pilot) → V1.1.0 → V2.0.0 (12 komoditas) → V3.0.0.
 7. **Kualitas graph** — 247 komunitas/198 file (fragmentasi tinggi), 94
    missing-endpoint edges, 860 warning skema ekstraksi. Graph layak untuk
    navigasi, BELUM layak untuk klaim presisi lintas-divisi. Lihat §9.
+8. **Model pendapatan** Pawonee, Pedaree, dan Titeny belum ditetapkan.
+9. **Titeny untuk lima divisi** — registry §3 belum punya sumber data Pawonee dan
+   Pedaree, sehingga insight untuk keduanya belum bisa dibuat.
+10. **Pengguna usaha** — kebutuhan usaha kuliner (Pawonee) dan dapur resto
+    (Pedaree) termasuk core bisnis, tetapi belum dirancang dan belum dijadwalkan.
+11. **TitipO** — sumber mark-up untuk menutup fee vendor 12% dan cara
+    menampilkannya belum diputuskan; masa JWT di PRD v1.0.0 (24 jam) berbeda dari
+    README §2.3 (15 menit).
+12. **Pasaree** — waktu pelepasan dana belum seragam: saat serah-terima trip
+    (BR-303) atau saat pembeli mengonfirmasi terima (`produk/10-alur-beli.md`).
 
 ## 9. Governance konteks (agar solid jangka panjang)
 
