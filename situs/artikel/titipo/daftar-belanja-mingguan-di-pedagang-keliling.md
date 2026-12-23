@@ -3,6 +3,7 @@ judul: Daftar belanja mingguan untuk belanja di pedagang keliling
 ringkas: Contoh menu, jumlah belanja untuk empat orang, dan cara menulis titipan yang tidak membingungkan.
 kategori: Cerita Dapur
 tanggal: 2026-12-23
+ilustrasi: desa | gerobak, buku, sayur
 urut: 3
 ---
 
@@ -95,6 +96,14 @@ Pesan kedua lebih panjang, tetapi pedagang tidak perlu bertanya balik saat tanga
 ## Menjaga belanja tetap sesuai uang
 
 Tentukan batas belanja mingguan, lalu bagi menurut hari datangnya belanjaan. Dengan angka contoh, batas Rp300.000 bisa dibagi menjadi Rp130.000 untuk Senin karena ada telur dan bumbu, Rp70.000 untuk Rabu, dan Rp100.000 untuk Jumat.
+
+```komposisi
+judul: Membagi Rp300.000 menurut hari belanja
+catatan: Angka contoh dari tulisan ini.
+- Senin, dengan telur dan bumbu | 130 | Rp130.000
+- Rabu | 70 | Rp70.000
+- Jumat | 100 | Rp100.000
+```
 
 Kalau Senin ternyata habis Rp145.000, Anda sudah tahu ada Rp15.000 yang perlu dihemat dari dua belanja berikutnya. Ikan hari Jumat bisa diganti tahu, misalnya. Lebih mudah menyesuaikan di tengah minggu daripada terkejut di akhir.
 

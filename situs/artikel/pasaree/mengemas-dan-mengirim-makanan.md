@@ -3,6 +3,7 @@ judul: Mengemas makanan agar sampai utuh dan tetap aman
 ringkas: Sembilan kesalahan umum saat mengirim keripik, sambal, dan makanan basah, beserta cara memperbaikinya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | kardus, botol, truk
 urut: 6
 ---
 
@@ -66,6 +67,15 @@ Tutup yang rapat di meja bisa mengendur karena getaran. Lakukan lapisan perlindu
 3. Balikkan botol di atas tisu selama beberapa menit untuk mencari kebocoran.
 4. Masukkan setiap botol ke kantong terpisah yang tertutup.
 5. Letakkan tegak, lalu beri tanda posisi atas pada kardus.
+
+```alur
+judul: Mengemas botol supaya tidak bocor
+- sparkles | Lap mulut botol | Sampai bersih
+- lock | Pasang segel | Yang sesuai
+- flip-vertical-2 | Uji balik | Di atas tisu, beberapa menit
+- shopping-bag | Kantong terpisah | Tertutup rapat
+- package | Letakkan tegak | Beri tanda posisi atas
+```
 
 Kantong terpisah tidak mencegah kebocoran, tetapi membatasi akibatnya. Satu botol yang gagal tidak ikut mengotori lima botol lain.
 

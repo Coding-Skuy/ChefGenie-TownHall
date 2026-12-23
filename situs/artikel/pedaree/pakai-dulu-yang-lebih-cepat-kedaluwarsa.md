@@ -3,6 +3,7 @@ judul: Pakai dulu yang lebih cepat kedaluwarsa
 ringkas: Cara menata rak, kulkas, dan freezer supaya bahan lama tidak terlupa. Bisa dimulai tanpa aplikasi.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | rak, kalender, toples
 urut: 1
 ---
 
@@ -29,6 +30,15 @@ Pilih satu rak yang paling sering membuat Anda membeli barang dobel. Biasanya ra
 3. **Cari tanggal di setiap kemasan.** Kalau tulisannya kecil, salin dengan spidol di bagian depan.
 4. **Susun dari depan ke belakang.** Tanggal paling dekat berada di depan.
 5. **Satukan barang yang sejenis.** Dua bungkus tepung di dua tempat berbeda mudah dikira satu bungkus.
+
+```alur
+judul: Menata ulang satu rak
+- package-open | Keluarkan semua | Sampai rak kosong
+- trash-2 | Pisahkan yang lewat | Jangan dikembalikan
+- search | Cari tanggalnya | Salin di bagian depan
+- arrow-down-narrow-wide | Susun | Tanggal terdekat di depan
+- layers | Satukan yang sejenis | Agar jumlahnya terlihat
+```
 
 Untuk rak yang dalam, coba susun menurut lajur. Satu lajur untuk satu jenis barang, dari yang harus dipakai sampai yang masih lama. Anda cukup mengambil yang paling depan.
 

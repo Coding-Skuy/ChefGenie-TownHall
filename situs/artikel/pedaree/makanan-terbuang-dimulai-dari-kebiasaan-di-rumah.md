@@ -3,6 +3,7 @@ judul: Mengapa makanan di rumah terbuang, dan cara menguranginya
 ringkas: Sebelum menyalahkan diri sendiri, catat dulu seminggu. Penyebabnya sering ada jauh sebelum makanan basi.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: dapur | sampah, piring, sayur
 urut: 4
 ---
 
@@ -54,6 +55,15 @@ Berikut contoh catatannya. Semua rupiah di sini angka contoh.
 | Bayam dan kangkung | Rp12.000 | Belanja terlalu banyak |
 | Lauk matang | Rp15.000 | Terlupa di kulkas |
 | Sisa santan | Rp6.000 | Tidak ada rencana pakai |
+
+```batang
+judul: Yang terbuang dalam seminggu: Rp42.000
+catatan: Angka contoh dari tulisan ini.
+- Lauk matang | 15 | Rp15.000
+- Bayam dan kangkung | 12 | Rp12.000
+- Nasi sisa | 9 | Rp9.000
+- Sisa santan | 6 | Rp6.000
+```
 
 Jumlahnya Rp42.000 dalam seminggu. Kalau setiap minggu sama, setahun menjadi Rp42.000 x 52, yaitu Rp2.184.000.
 

@@ -3,6 +3,7 @@ judul: Tanya jawab AI untuk pangan, tanpa istilah rumit
 ringkas: Apa yang bisa dan tidak bisa dilakukan AI, serta pertanyaan yang perlu diajukan sebelum percaya.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: meja | grafik, petani, hp
 urut: 6
 ---
 
@@ -65,6 +66,12 @@ Ada pula kelompok yang jarang tercatat, seperti petani kecil yang menjual tanpa 
 Belum tentu. Tanyakan dulu apa yang dimaksud tepat.
 
 Misalnya sebuah program menebak apakah harga besok bergerak tajam atau tidak. Dalam 100 hari, harga bergerak tajam pada 10 hari. Program yang selalu menjawab "tidak" akan benar 90 kali. Angkanya 90 persen, tetapi ia gagal pada semua hari yang paling penting.
+
+```hitung
+judul: Benar 90 persen, tetapi gagal di hari yang penting
+catatan: Angka contoh dari tulisan ini.
+- calendar | 1 | 10 | Satu dari sepuluh hari harga bergerak tajam. Program yang selalu menjawab "tidak" melewatkannya.
+```
 
 Mintalah contoh kesalahan, terutama pada hari-hari sulit. Tanyakan juga apakah ketepatannya diuji dengan data baru, atau hanya dengan catatan yang sudah pernah dilihat program.
 

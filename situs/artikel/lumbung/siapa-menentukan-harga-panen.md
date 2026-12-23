@@ -3,6 +3,7 @@ judul: Siapa yang seharusnya menentukan harga panen?
 ringkas: Petani menanggung bibit, lahan, dan pupuk. Namun saat panen, harganya sering ditaksir orang lain.
 kategori: Cerita Petani
 tanggal: 2026-12-23
+ilustrasi: sawah | petani, sayur, label
 urut: 1
 ---
 
@@ -55,6 +56,14 @@ Perkiraan jumlah yang laku di bawah ini juga rekaan, supaya perbedaannya terliha
 | Rp26.000 | 450 kg | untung Rp1.700.000 |
 | Rp32.000 | 250 kg | rugi Rp2.000.000 |
 
+```batang
+judul: Harga tertinggi belum tentu paling untung
+catatan: Angka contoh dari tulisan ini.
+- Rp22.000, laku 500 kg | 1000 | untung Rp1.000.000
+- Rp26.000, laku 450 kg | 1700 | untung Rp1.700.000
+- Rp32.000, laku 250 kg | -2000 | rugi Rp2.000.000
+```
+
 Harga Rp32.000 terlihat paling menguntungkan di atas kertas. Namun, separuh panen tidak laku dan biaya tanamnya telanjur keluar. Harga Rp22.000 paling cepat habis, tetapi ada uang yang tidak terambil. Pilihan tengah menang dalam contoh ini. Di kebun yang sebenarnya, jawabannya bisa berbeda.
 
 Petani yang sedang butuh uang sekolah anak besok pagi boleh saja memilih harga yang lebih rendah. Itu keputusan yang masuk akal, selama diambil dengan sadar dan ia tahu berapa yang dilepaskan.
@@ -84,6 +93,16 @@ Di ChefGenie, kami sedang merancang cara kerja seperti ini:
 3. Titeny menjelaskan risikonya bila harga dipasang rendah, sedang, atau tinggi.
 4. Petani memilih harganya sendiri.
 5. Lumbung mencarikan pembeli di harga itu.
+
+```alur
+judul: Petani memutuskan, data mendampingi
+catatan: Rancangan layanan, belum dibuka.
+- notebook-pen | Catat biaya tanam | Petani
+- chart-line | Lihat harga pasar | Titeny
+- triangle-alert | Pahami risikonya | Titeny
+- tag | Pilih harga | Petani
+- handshake | Carikan pembeli | Lumbung
+```
 
 Titeny adalah layanan data kami. Tugasnya memaparkan dan memberi saran. Perkiraannya bisa meleset, jadi tingkat ketepatannya juga dirancang untuk ditampilkan. Lumbung sendiri menyiapkan papan harga mingguan yang bisa dilihat semua pihak sebagai acuan. Pendapatan Lumbung direncanakan dari biaya angkut yang ditagih ke pembeli, dan tidak diambil dari selisih harga.
 

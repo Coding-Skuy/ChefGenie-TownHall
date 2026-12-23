@@ -3,6 +3,7 @@ judul: Membaca tanggal di kemasan: kedaluwarsa atau produksi?
 ringkas: Kemasan bisa memuat beberapa tanggal dan kode. Kenali artinya sebelum menyimpan, memakai, atau membuang.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | toples, kalender, kaca
 urut: 2
 ---
 
@@ -83,6 +84,15 @@ Biasakan urutan ini sebelum barang masuk keranjang.
 3. Periksa segel, penyok, bocor, atau kemasan yang menggembung.
 4. Pastikan produk dingin memang diletakkan di pendingin yang bekerja.
 5. Untuk barang promo, bandingkan jumlahnya dengan kebutuhan Anda.
+
+```alur
+judul: Lima hal yang dilihat di toko
+- search | Kata pendamping | Produksi atau kedaluwarsa?
+- calendar | Sisa waktu | Sempat dihabiskan?
+- package-check | Kemasan | Segel utuh, tidak menggembung
+- snowflake | Pendingin | Memang bekerja?
+- shopping-basket | Jumlah promo | Sesuai kebutuhan?
+```
 
 Kalau menemukan barang lewat tanggal di rak, beri tahu petugas toko. Orang berikutnya mungkin tidak sempat memeriksa.
 

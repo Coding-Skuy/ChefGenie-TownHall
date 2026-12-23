@@ -35,6 +35,23 @@ setelah ada artikel yang terbit; beranda divisi menampilkan tiga artikel dan ber
 ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, jadi bangun dan terbitkan juga ChefGenie setiap ada artikel baru.
 
 - `urut` (angka, boleh kosong) mengatur urutan artikel yang tanggalnya sama.
+- `seri` dan `bagian` (1, 2, 3, ...) merangkai artikel menjadi seri. Bagiannya boleh
+  tersebar di beberapa divisi; bangun dan terbitkan semua situs bila seri berubah.
+- `ilustrasi: latar | benda, benda, benda` menggambar pembuka artikel. Pilihan latar dan
+  benda ada di `skrip/ilustrasi.mjs`.
+- Visual ditulis sebagai blok kode: `batang`, `komposisi` (paling banyak 3 bagian), `rentang`,
+  `alur`, `banding`, atau `hitung`. Contoh:
+
+  ````
+  ```batang
+  judul: Untung per botol
+  catatan: Angka contoh.
+  - Tanpa diskon | 5760 | Rp5.760
+  - Diskon 10 persen | 3184 | Rp3.184
+  ```
+  ````
+
+  Bentuk isi tiap jenis tertulis di `skrip/visual.mjs`. Ikon memakai nama dari lucide.dev.
 - `draf: true` menahan artikel dari situs. Lihat draf dengan `DRAF=1 npm run build`.
 - Hapus baris `draf` untuk menerbitkan, setelah isinya disetujui.
 - Jalankan `node skrip/gambar-bagikan.cjs` agar pratinjau tautannya ikut dibuat.

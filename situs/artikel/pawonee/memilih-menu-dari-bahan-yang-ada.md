@@ -3,6 +3,7 @@ judul: Bingung masak apa? Mulai dari yang paling cepat layu
 ringkas: Cara sederhana memilih menu harian dari bahan yang sudah ada di dapur, sebelum belanja lagi.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | sayur, wajan, piring
 urut: 1
 ---
 
@@ -43,6 +44,13 @@ Tabel ini perkiraan umum. Kondisi bahan saat dibeli dan cara menyimpannya sangat
 | Hari ini atau besok | Bayam, kangkung, tauge, tahu, ikan segar | Bening, tumis, pepes |
 | Beberapa hari ini | Buncis, terong, sawi, tomat matang, tempe | Oseng, balado, sup |
 | Masih bisa menunggu | Wortel, kol utuh, kentang, labu, bawang | Sup, perkedel, lodeh |
+
+```alur
+judul: Mana yang dimasak lebih dulu?
+- leafy-green | Hari ini atau besok | Bayam, kangkung, tauge, tahu, ikan
+- clock | Beberapa hari ini | Buncis, terong, sawi, tomat, tempe
+- carrot | Masih bisa menunggu | Wortel, kol, kentang, labu, bawang
+```
 
 Ada pengecualian. Kol yang sudah dibelah tidak setahan kol utuh. Wortel yang sudah dikupas dan dipotong juga naik ke urutan pertama. Jadi, setiap kali Anda menyisakan bahan yang sudah dipotong, anggap bahan itu sebagai bahan yang mendesak.
 

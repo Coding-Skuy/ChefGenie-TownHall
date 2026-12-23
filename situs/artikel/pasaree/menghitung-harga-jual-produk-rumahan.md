@@ -3,6 +3,7 @@ judul: Menghitung harga jual sambal rumahan agar tidak rugi
 ringkas: Hitung bahan, kemasan, tenaga, dan komisi satu per satu, lengkap dengan contoh angka dari satu kali masak.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | botol, cabai, koin
 urut: 2
 ---
 
@@ -70,6 +71,14 @@ Misalnya Anda ingin untung 20 persen dari harga jual, dengan komisi 8 persen:
 
 Sekarang periksa hasilnya. Komisi 8 persen dari Rp28.000 adalah Rp2.240. Uang yang diterima Rp25.760. Untungnya Rp5.760, atau sekitar 20,6 persen dari harga jual. Cocok dengan tujuan tadi.
 
+```komposisi
+judul: Isi dari harga jual Rp28.000
+catatan: Komisi hanya angka contoh, bukan tarif Pasaree.
+- Untung | 5760 | Rp5.760
+- Modal | 20000 | Rp20.000
+- Komisi 8 persen | 2240 | Rp2.240
+```
+
 Selalu lakukan pemeriksaan mundur seperti ini. Kalkulator HP sudah cukup.
 
 ## Langkah 5: Tentukan harga terendah Anda
@@ -84,6 +93,13 @@ Lalu, apa akibat diskon 10 persen dari harga Rp28.000?
 - Untung: Rp3.184
 
 Harganya hanya turun 10 persen, tetapi untungnya turun dari Rp5.760 menjadi Rp3.184. Itu berkurang sekitar 45 persen. Untuk mendapat untung yang sama, jumlah botol yang terjual harus naik hampir dua kali lipat.
+
+```batang
+judul: Diskon 10 persen, untung turun hampir separuh
+catatan: Untung per botol. Angka contoh dari tulisan ini.
+- Tanpa diskon | 5760 | Rp5.760
+- Diskon 10 persen | 3184 | Rp3.184
+```
 
 Diskon tetap bisa berguna, misalnya untuk mengenalkan rasa baru. Tentukan saja jumlah dan batas harinya sejak awal.
 

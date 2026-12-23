@@ -3,6 +3,7 @@ judul: Stok dapur warung: hitung minimum, sisa, dan yang terbuang
 ringkas: Contoh hitungan sederhana untuk warung dan resto kecil, cukup dengan buku tulis dan timbangan.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | rak, timbangan, buku
 urut: 5
 ---
 
@@ -19,6 +20,13 @@ Stok minimum adalah batas yang memberi tanda "pesan sekarang". Rumusnya:
 Misalnya sebuah warung memakai telur 3 kg per hari. Pemasok butuh 2 hari untuk mengantar. Pemilik ingin cadangan untuk 1 hari, yaitu 3 kg.
 
 Stok minimumnya 3 x 2 + 3 = 9 kg. Begitu telur tersisa 9 kg, pesan. Selama menunggu dua hari, 6 kg terpakai. Saat kiriman datang, masih ada 3 kg sebagai cadangan.
+
+```komposisi
+judul: Isi stok minimum 9 kg telur
+catatan: Angka contoh dari tulisan ini.
+- Dipakai selama menunggu kiriman | 6 | 6 kg
+- Cadangan satu hari | 3 | 3 kg
+```
 
 ### Lalu, pesan berapa?
 
@@ -62,6 +70,15 @@ Contoh satu minggu:
 | Kangkung layu | 8 ikat x Rp3.000 | Rp24.000 |
 | Nasi sisa | 4 kg x Rp6.000 | Rp24.000 |
 | Ayam rusak | 0,5 kg x Rp40.000 | Rp20.000 |
+
+```batang
+judul: Yang terbuang dalam seminggu: Rp83.000
+catatan: Angka contoh dari tulisan ini.
+- Kangkung layu | 24 | Rp24.000
+- Nasi sisa | 24 | Rp24.000
+- Ayam rusak | 20 | Rp20.000
+- Cabai busuk | 15 | Rp15.000
+```
 
 Jumlahnya Rp83.000. Kalau belanja bahan minggu itu Rp3.320.000, maka yang terbuang:
 

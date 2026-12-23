@@ -3,6 +3,7 @@ judul: Bumbu dasar putih, merah, dan kuning: takaran dan masakannya
 ringkas: Tiga bumbu untuk banyak masakan, lengkap dengan takaran awal, cara membekukan, dan cara memakainya.
 kategori: Cerita Dapur
 tanggal: 2026-12-23
+ilustrasi: dapur | bumbu, cabai, wajan
 urut: 6
 ---
 
@@ -65,6 +66,16 @@ Jangan menambah kunyit hanya supaya warnanya lebih kuat. Terlalu banyak kunyit m
 4. **Tumis dengan api kecil sampai sedang.** Aduk terus. Bumbu siap ketika bau langunya hilang, warnanya lebih tua, dan minyak mulai terpisah di tepi wajan.
 5. **Dinginkan cepat.** Ratakan tipis di wadah lebar yang bersih. Jangan ditinggal di meja sampai malam.
 6. **Bagi dan bekukan.** Masukkan ke freezer pada hari yang sama.
+
+```alur
+judul: Dari bahan mentah ke bumbu beku
+- droplets | Cuci | Tangan, alat, bahan
+- flame | Sangrai kemiri | Sampai matang
+- blend | Haluskan | Sedikit air saja
+- cooking-pot | Tumis | Api kecil sampai sedang
+- wind | Dinginkan cepat | Di wadah lebar
+- snowflake | Bekukan | Pada hari yang sama
+```
 
 Bagian yang paling sering terburu-buru adalah menumis. Bumbu yang belum matang akan terasa langu di semua masakan yang memakainya. Sediakan waktu, dan jangan membesarkan api untuk mempercepatnya.
 

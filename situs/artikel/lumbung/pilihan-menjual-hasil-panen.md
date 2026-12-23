@@ -3,6 +3,7 @@ judul: Tengkulak, koperasi, pasar, atau kontrak? Pilihan menjual panen
 ringkas: Setiap jalur jual punya kelebihan dan risiko. Bandingkan uang bersih, waktu bayar, dan tenaganya.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: desa | petani, truk, kios
 urut: 4
 ---
 
@@ -68,6 +69,14 @@ Selisih harga Rp3.000 per kilogram ternyata hanya menambah Rp15.000 untuk seluru
 
 **Berangkat bertiga.** Tiga petani menyewa kendaraan lebih besar seharga Rp240.000, termasuk karcis. Masing-masing membayar Rp80.000. Dengan hitungan lain yang sama, setiap orang membawa pulang Rp1.785.000. Jalur pasar mulai terasa hasilnya karena perjalanannya dibagi.
 
+```batang
+judul: Uang yang dibawa pulang dari 100 kg
+catatan: Angka contoh dari tulisan ini.
+- Dijual di kebun | 1700 | Rp1.700.000
+- Ke pasar sendiri | 1715 | Rp1.715.000
+- Ke pasar bertiga | 1785 | Rp1.785.000 | tonjol
+```
+
 > Bandingkan uang yang sampai di rumah, karena harga di timbangan baru setengah cerita.
 
 Sebelum membawa banyak barang, datanglah dulu tanpa muatan. Lihat jam ramainya, tanyakan mutu yang dicari, dan cari tahu siapa yang mengatur tempat berjualan.
@@ -93,6 +102,13 @@ Jangan menandatangani kertas yang belum dipahami. Bawa pulang, baca bersama kelu
 Memutus hubungan dengan pembeli lama dalam satu hari bisa berbahaya, terutama bila masih ada utang. Selesaikan kewajiban yang sudah disepakati. Setelah itu, coba jalur baru dengan sebagian kecil panen.
 
 Misalnya, 80 persen tetap dijual seperti biasa dan 20 persen dibawa kelompok tani ke pembeli lain. Lakukan beberapa kali petik, lalu bandingkan uang bersih, lama pembayaran, dan barang yang tersisa. Kalau hasilnya lebih baik, porsinya bisa ditambah.
+
+```komposisi
+judul: Mencoba jalur baru tanpa mempertaruhkan semuanya
+catatan: Angka contoh dari tulisan ini.
+- Dijual seperti biasa | 80 | 80%
+- Dicoba ke pembeli lain | 20 | 20%
+```
 
 Barang yang berbeda juga boleh lewat jalur berbeda. Mutu terbaik untuk dapur yang meminta ukuran seragam. Ukuran campur untuk pasar. Punya dua pembeli membuat Anda tidak terlalu bergantung pada satu tawaran.
 

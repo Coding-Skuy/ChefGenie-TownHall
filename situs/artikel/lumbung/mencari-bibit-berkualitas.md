@@ -3,6 +3,7 @@ judul: Sulitnya mencari bibit bagus, dan cara mengujinya di rumah
 ringkas: Benih yang gagal baru ketahuan setelah ditanam. Baca labelnya dan uji sedikit dulu sebelum disemai semua.
 kategori: Cerita Petani
 tanggal: 2026-12-23
+ilustrasi: sawah | bibit, label, cangkul
 urut: 2
 ---
 
@@ -58,6 +59,15 @@ Pengujian ini murah dan cocok untuk banyak benih kecil. Lakukan jauh sebelum jad
 5. **Taruh di tempat teduh yang hangat.** Hindari sinar matahari langsung. Periksa setiap hari dan tambahkan sedikit air kalau mulai kering.
 6. **Hitung sesuai kebiasaan tanamannya.** Ada benih yang berkecambah dalam beberapa hari, sedangkan cabai umumnya lebih lama. Pakai petunjuk pada kemasan sebagai patokan.
 
+```alur
+judul: Uji tisu basah, dari awal sampai hitungan
+- shuffle | Ambil acak | Idealnya seratus butir
+- droplets | Basahi tisu | Lembap, tidak menetes
+- grid-3x3 | Susun berjarak | Lalu gulung longgar
+- thermometer | Simpan hangat | Teduh, diperiksa tiap hari
+- sprout | Hitung yang tumbuh | Ikuti petunjuk kemasan
+```
+
 Yang dihitung adalah kecambah normal, dengan akar dan tunas yang jelas. Kecambah yang busuk atau patah jangan dimasukkan.
 
 Kalau benihnya berwarna mencolok karena dilapisi bahan pelindung, pakai sarung tangan dan cuci tangan sesudahnya. Jangan memakai wadah makan. Benih seperti itu juga tidak boleh dimakan atau dijadikan pakan.
@@ -72,6 +82,13 @@ Hasil uji juga membantu membandingkan harga. Ini masih angka contoh:
 
 - Benih A berharga Rp150 per butir dan tumbuh 60 persen. Biayanya Rp250 per bibit yang tumbuh.
 - Benih B berharga Rp200 per butir dan tumbuh 90 persen. Biayanya sekitar Rp222 per bibit yang tumbuh.
+
+```batang
+judul: Benih mahal bisa lebih murah per bibit yang tumbuh
+catatan: Biaya per bibit yang tumbuh. Angka contoh dari tulisan ini.
+- Benih A, Rp150 per butir | 250 | Rp250
+- Benih B, Rp200 per butir | 222 | Rp222
+```
 
 > Harga benih yang sebenarnya adalah harga per bibit yang hidup.
 

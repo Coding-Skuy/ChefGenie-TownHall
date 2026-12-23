@@ -3,6 +3,7 @@ judul: Mencatat stok dapur tanpa menyerah di minggu kedua
 ringkas: Mengapa catatan dapur sering berhenti, dan cara ringan yang masih jalan saat Anda sedang repot.
 kategori: Cerita Dapur
 tanggal: 2026-12-23
+ilustrasi: dapur | buku, rak, toples
 urut: 6
 ---
 
@@ -41,6 +42,13 @@ Untuk banyak bahan di rumah, jumlah persis tidak mengubah keputusan. Yang ingin 
 | Aman | Cukup sampai belanja berikutnya | Tidak ada |
 | Tipis | Mungkin tidak cukup | Masuk daftar belanja |
 | Habis | Tidak ada cadangan | Beli atau ganti menu |
+
+```banding
+judul: Cukup tiga keadaan
+- circle-check | Aman | Cukup sampai belanja berikutnya
+- circle-alert | Tipis | Masuk daftar belanja
+- circle-x | Habis | Beli atau ganti menu
+```
 
 Kecap yang tinggal seperempat botol cukup ditulis "tipis". Telur boleh tetap memakai angka karena mudah dihitung. Campuran seperti ini wajar. Pakai satuan yang memang Anda ucapkan di dapur, seperti ikat, siung, atau sendok makan.
 
@@ -89,6 +97,14 @@ Berapa lama waktunya? Coba hitung dengan angka contoh. Sepuluh bahan, masing-mas
 **Minggu ketiga: ajak satu orang.** Berikan tugas yang sangat jelas, seperti melingkari susu ketika kotak terakhir dibuka. "Tolong bantu catat" terlalu umum untuk diingat.
 
 **Minggu keempat: buang yang tidak berguna.** Bahan yang tidak pernah mengubah keputusan belanja dikeluarkan dari daftar. Baru setelah itu pertimbangkan menambah yang lain.
+
+```alur
+judul: Empat minggu membangun kebiasaan
+- list-checks | Minggu 1 | Catat lima bahan saja
+- shopping-basket | Minggu 2 | Belanja setelah melihat catatan
+- user-plus | Minggu 3 | Ajak satu orang
+- trash-2 | Minggu 4 | Buang yang tidak berguna
+```
 
 ## Ketika catatan sudah kacau
 

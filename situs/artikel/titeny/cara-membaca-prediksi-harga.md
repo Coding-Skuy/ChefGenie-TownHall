@@ -3,6 +3,7 @@ judul: Cara membaca prediksi harga tanpa tertipu angkanya
 ringkas: Prediksi bukan kepastian. Lihat rentang, alasan, dan catatan ketepatannya sebelum mengambil keputusan.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | grafik, kaca, cabai
 urut: 1
 ---
 
@@ -36,6 +37,14 @@ Angka tengahnya sama, tetapi artinya jauh berbeda. Prediksi A memberi Anda pegan
 
 Coba pasangkan rentang itu dengan biaya Anda. Kalau biaya tanam Rp35.000 per kilogram, seluruh rentang A masih di atas biaya. Pada rentang B, ada kemungkinan Anda rugi. Jadi pertanyaan yang berguna adalah: apakah saya masih sanggup kalau yang terjadi batas bawahnya?
 
+```rentang
+judul: Angka tengahnya sama, risikonya berbeda
+catatan: Angka contoh dari tulisan ini.
+acuan: 35 | Biaya tanam Rp35.000
+- Prediksi A | 43 | 47 | Rp43.000 sampai Rp47.000
+- Prediksi B | 30 | 60 | Rp30.000 sampai Rp60.000
+```
+
 Tanyakan juga seberapa besar peluang harga jatuh di dalam rentang. Kalau penyedia menyebut 80 persen, artinya dari sepuluh prediksi serupa, sekitar dua boleh meleset ke luar batas. Itu wajar. Yang tidak wajar adalah rentang yang disebut 80 persen, tetapi kenyataannya meleset separuh waktu.
 
 Umumnya rentang melebar kalau harinya makin jauh. Prediksi besok lebih mudah dibuat daripada prediksi minggu depan. Karena itu, curigai prediksi sebulan ke depan yang rentangnya sempit sekali.
@@ -61,6 +70,16 @@ Cara paling adil menilai prediksi adalah membandingkannya dengan harga yang bena
 | Jumat | 48 | 47 |
 
 Selisihnya berturut-turut 2, 4, 0, 7, dan 1. Jumlahnya 14. Dibagi lima hari, rata-rata melesetnya 2,8, atau Rp2.800 per kilogram.
+
+```batang
+judul: Seberapa jauh prediksi meleset?
+catatan: Angka contoh dari tulisan ini.
+- Senin | 2 | Rp2.000
+- Selasa | 4 | Rp4.000
+- Rabu | 0 | tepat
+- Kamis | 7 | Rp7.000 | tonjol
+- Jumat | 1 | Rp1.000
+```
 
 Apakah itu bagus? Bandingkan dengan tebakan paling sederhana: harga besok sama dengan harga hari ini. Misalnya harga hari Minggu 44. Dengan cara itu, selisihnya 1, 7, 6, 4, dan 7. Rata-ratanya 5, atau Rp5.000. Pada contoh ini, prediksi memang lebih berguna daripada tebakan sederhana.
 

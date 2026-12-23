@@ -3,6 +3,7 @@ judul: Mengapa harga cabai naik turun begitu tajam?
 ringkas: Musim, waktu tanam, daya simpan, dan jalan ke pasar saling memengaruhi. Begini cara kerjanya.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: sawah | cabai, truk, grafik
 urut: 2
 ---
 
@@ -30,6 +31,16 @@ Urutannya sering seperti ini:
 4. Pasar kebanjiran barang dan harga turun.
 5. Sebagian petani rugi, lalu mengurangi tanam.
 6. Pasokan berkurang lagi, dan harga kembali naik.
+
+```alur
+judul: Lingkaran harga cabai
+putar: Harga kembali naik
+- trending-up | Harga naik | Pasokan sedikit
+- sprout | Banyak yang menanam | Pada waktu yang sama
+- shopping-basket | Panen berbarengan | Pasar kebanjiran
+- trending-down | Harga turun | Sebagian petani rugi
+- minus | Tanam dikurangi | Pasokan berkurang lagi
+```
 
 Tidak ada yang berniat jahat dalam urutan ini. Setiap petani hanya tidak bisa melihat berapa banyak orang lain yang sedang menanam. Air dan musim juga ikut membuat jadwal tanam berdekatan, karena petani di satu daerah menunggu cuaca yang sama.
 

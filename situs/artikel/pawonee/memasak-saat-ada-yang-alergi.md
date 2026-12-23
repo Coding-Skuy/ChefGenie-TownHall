@@ -3,6 +3,7 @@ judul: Memasak saat ada anggota keluarga yang alergi makanan
 ringkas: Tanya jawab tentang membaca label, mencegah bahan tercampur, dan memilih pengganti di dapur rumah.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | piring, label, wajan
 urut: 5
 ---
 
@@ -63,6 +64,15 @@ Kalau tetap ingin memasak dua versi, ikuti urutan ini:
 3. Masak hidangan yang aman lebih dulu.
 4. Tutup dan beri tanda sebelum bahan pemicu dikeluarkan.
 5. Pakai sendok saji yang berbeda, dari dapur sampai meja makan.
+
+```alur
+judul: Menjaga hidangan aman tidak tercampur
+- hand | Cuci tangan | Air dan sabun
+- spray-can | Cuci alat | Lap kering tidak cukup
+- cooking-pot | Masak yang aman dulu | Sebelum bahan pemicu keluar
+- tag | Tutup dan tandai | Supaya tidak tertukar
+- utensils | Sendok saji terpisah | Sampai meja makan
+```
 
 **Minyak goreng juga perlu diperhatikan.** Minyak bekas menggoreng udang dapat membawa sisa udang ke tahu atau tempe. Pakai minyak baru dan wajan bersih untuk makanan yang aman.
 

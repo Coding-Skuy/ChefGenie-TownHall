@@ -3,6 +3,7 @@ judul: Mengapa semua biaya harus terlihat sejak awal?
 ringkas: Harga murah di depan bisa berubah di halaman pembayaran. Pembeli kecewa, penjual kecil ikut terkena.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: desa | kios, label, hp
 urut: 1
 ---
 
@@ -25,6 +26,15 @@ Misalnya ada dua toko yang menjual keripik singkong dengan ukuran sama. Semua an
 | **Total** | **Rp30.000** | **Rp32.000** |
 
 Di halaman depan, Toko B terlihat lebih murah Rp3.000. Setelah semua biaya dihitung, Toko A yang lebih murah Rp2.000.
+
+```batang
+judul: Yang terlihat murah belum tentu murah
+catatan: Untuk satu bungkus. Angka contoh dari tulisan ini.
+- Toko A, harga di depan | 18 | Rp18.000
+- Toko B, harga di depan | 15 | Rp15.000
+- Toko A, total dibayar | 30 | Rp30.000 | tonjol
+- Toko B, total dibayar | 32 | Rp32.000 | tonjol
+```
 
 Hasilnya bisa berbalik lagi kalau Anda membeli dua bungkus. Anggap ongkos kirim dan biaya lainnya tetap. Toko A menjadi Rp48.000, sedangkan Toko B menjadi Rp47.000. Jadi, toko yang paling murah bergantung pada jumlah yang dibeli. Anda hanya bisa mengetahuinya kalau semua biaya terlihat.
 

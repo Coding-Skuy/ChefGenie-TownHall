@@ -3,6 +3,7 @@ judul: Sayur kurang cantik: mana yang dimasak, mana yang dibuang
 ringkas: Cara membedakan sayur dan buah yang hanya jelek rupanya dari yang sudah rusak, plus ide masakannya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | tomat, wajan, sampah
 urut: 2
 ---
 
@@ -38,6 +39,13 @@ Ada satu batas penting. Penampilan dan bau tidak dapat menunjukkan semua kuman. 
 | Sayur daun agak lemas | Masak hari ini | Pastikan tidak berlendir |
 | Berjamur | Buang | Paling aman untuk dapur rumah |
 | Berlendir, bocor, berbau busuk | Buang | Jangan dicicipi |
+
+```banding
+judul: Masak, potong, atau buang?
+- cooking-pot | Masak | Bengkok, kecil, bercabang; Kulit lecet kering, setelah dikupas
+- scissors | Potong, segera masak | Memar kecil, masih segar
+- trash-2 | Buang | Berjamur; Berlendir, bocor, atau berbau busuk
+```
 
 ### Mengapa yang berjamur dibuang saja?
 
@@ -75,6 +83,14 @@ Misalnya, tomat biasa dijual Rp14.000 per kilogram dan tomat sortiran Rp8.000. I
 Di rumah, 200 gram tomat sortiran ternyata harus dibuang. Yang terpakai tinggal 800 gram. Harga sebenarnya menjadi Rp8.000 dibagi 0,8 kilogram, yaitu Rp10.000 per kilogram. Masih lebih hemat.
 
 Kalau yang terbuang setengahnya, harga sebenarnya menjadi Rp16.000 per kilogram. Itu lebih mahal daripada tomat biasa. Jadi, selisih harga perlu dibandingkan dengan berapa banyak yang benar-benar masuk ke wajan.
+
+```batang
+judul: Harga sebenarnya per kilogram yang terpakai
+catatan: Angka contoh dari tulisan ini.
+- Tomat biasa | 14 | Rp14.000
+- Sortiran, terbuang 200 gram | 10 | Rp10.000
+- Sortiran, terbuang setengah | 16 | Rp16.000
+```
 
 ## Setelah sampai di rumah
 

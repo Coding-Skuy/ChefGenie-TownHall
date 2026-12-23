@@ -3,6 +3,7 @@ judul: Jual sekarang, tahan, atau cicil? Begini menghitungnya
 ringkas: Harga yang naik belum tentu menambah uang. Masukkan susut, biaya simpan, dan kebutuhan uang Anda.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: sawah | cabai, timbangan, jam
 urut: 5
 ---
 
@@ -61,6 +62,14 @@ Menjual semua hari ini menghasilkan Rp3.000.000, apa pun yang terjadi nanti. Dua
 | Rp40.000 | Rp3.420.000 | Rp3.200.000 |
 
 Contoh cara menghitung baris terakhir: 88 kilogram dikali Rp40.000 adalah Rp3.520.000, dikurangi Rp100.000 menjadi Rp3.420.000. Untuk mencicil, Rp1.500.000 dari penjualan hari ini ditambah Rp1.760.000 dari penjualan nanti, lalu dikurangi Rp60.000.
+
+```rentang
+judul: Hasil terburuk dan terbaik dari tiap pilihan
+catatan: Untuk harga nanti Rp25.000 sampai Rp40.000. Angka contoh dari tulisan ini.
+- Jual semua hari ini | 3 | 3 | Rp3.000.000, pasti
+- Tahan semua | 2.1 | 3.42 | Rp2.100.000 sampai Rp3.420.000
+- Cicil separuh | 2.54 | 3.2 | Rp2.540.000 sampai Rp3.200.000
+```
 
 ## Apa yang diceritakan tabel itu?
 

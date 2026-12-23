@@ -3,6 +3,7 @@ judul: Foto bagus, isi harus sama: memotret produk memakai HP
 ringkas: Panduan memotret dan menulis keterangan produk supaya pembeli tahu persis apa yang akan diterimanya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | hp, botol, kardus
 urut: 4
 ---
 
@@ -28,6 +29,16 @@ Bersihkan juga lensa HP dengan kain lembut. Sidik jari di lensa sering menjadi p
 4. **Pasang pemantul.** Berdirikan karton putih di sisi yang gelap, berhadapan dengan jendela. Bayangannya akan lebih lembut.
 5. **Dekatkan HP, jangan diperbesar di layar.** Memperbesar secara digital biasanya membuat gambar pecah. Ketuk produk di layar agar kamera fokus ke sana.
 6. **Ambil beberapa foto, lalu periksa di layar penuh.** Hapus yang goyang atau buram.
+
+```alur
+judul: Enam langkah memotret memakai HP
+- sun | Cahaya dari samping | Dekat jendela
+- lightbulb-off | Matikan lampu | Warna tidak menguning
+- square | Latar polos | Karton atau kain
+- panel-right | Pasang pemantul | Karton putih di sisi gelap
+- smartphone | Dekatkan HP | Jangan diperbesar di layar
+- images | Ambil beberapa foto | Hapus yang buram
+```
 
 Jangan memakai lampu kilat dari jarak dekat pada kemasan plastik. Pantulannya bisa menutupi label dan isi.
 

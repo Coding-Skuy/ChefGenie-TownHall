@@ -3,6 +3,7 @@ judul: Cek harga pangan sendiri lewat data resmi pemerintah
 ringkas: Kenali Panel Harga Badan Pangan, PIHPS Bank Indonesia, dan BPS, serta batas data yang perlu diingat.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | kaca, grafik, kios
 urut: 4
 ---
 
@@ -78,6 +79,15 @@ Data resmi menjadi lebih berguna kalau disandingkan dengan tawaran yang Anda ter
 | 4 | 52.000 | 33.000 |
 
 Selisihnya Rp18.000, Rp17.000, Rp19.000, dan Rp19.000. Rata-ratanya Rp18.250.
+
+```rentang
+judul: Jarak dari tawaran di kebun ke harga pasar
+catatan: Ujung kiri tawaran di kebun, ujung kanan harga pasar. Angka contoh dari tulisan ini.
+- Minggu 1 | 32 | 50 | Rp18.000
+- Minggu 2 | 31 | 48 | Rp17.000
+- Minggu 3 | 36 | 55 | Rp19.000
+- Minggu 4 | 33 | 52 | Rp19.000
+```
 
 Minggu kelima, harga pasar Rp46.000. Dengan selisih biasa, tawaran di kebun kira-kira Rp27.750. Kalau pembeli menawar Rp27.000, tawarannya masih dekat dengan kebiasaan. Kalau ia menawar Rp20.000, Anda punya alasan untuk bertanya, "Selisihnya lebih besar dari biasanya. Ada biaya apa yang berubah?"
 

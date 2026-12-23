@@ -3,6 +3,7 @@ judul: Izin dan label pangan rumahan: NIB, SPP-IRT, dan halal
 ringkas: Tanya jawab untuk pemula: izin mana yang diperlukan, urutannya, isi label, dan tempat bertanya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: meja | surat, botol, toples
 urut: 5
 ---
 
@@ -42,6 +43,16 @@ Secara umum, alurnya seperti ini:
 3. Dari OSS, ajukan SPP-IRT untuk setiap jenis produk yang memerlukannya.
 4. Isi data produk dan unggah rancangan label serta pernyataan yang diminta.
 5. Setelah terbit, penuhi komitmennya.
+
+```alur
+judul: Urutan mengurus izin
+catatan: Periksa ketentuan terbaru di OSS dan dinas kesehatan.
+- clipboard-list | Siapkan data | Diri, alamat, produk
+- id-card | Daftar NIB | Lewat OSS
+- file-check | Ajukan SPP-IRT | Untuk tiap jenis produk
+- upload | Isi data dan label | Unggah rancangannya
+- badge-check | Penuhi komitmen | Setelah izin terbit
+```
 
 Bagian terakhir sering terlewat. Komitmennya meliputi mengikuti penyuluhan keamanan pangan, menjaga kebersihan dan cara produksi yang baik, serta memenuhi ketentuan label. Sertifikat bisa bermasalah kalau komitmen ini diabaikan. Tanyakan tenggatnya kepada dinas kesehatan sejak awal, lalu tandai di kalender.
 

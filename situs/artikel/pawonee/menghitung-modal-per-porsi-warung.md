@@ -3,6 +3,7 @@ judul: Menghitung modal per porsi untuk warung kecil
 ringkas: Contoh hitungan nasi ayam dari bahan, bumbu, gas, upah, sampai porsi yang tidak terjual.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: dapur | piring, koin, buku
 urut: 4
 ---
 
@@ -58,6 +59,13 @@ Ya, sebaiknya ditulis. Anda bekerja sejak subuh, dan tenaga itu ada nilainya. Ka
 
 Total modal sehari adalah Rp400.000 ditambah Rp120.000, yaitu Rp520.000. Kalau dibagi 40 porsi, modalnya Rp13.000.
 
+```komposisi
+judul: Modal warung sehari: Rp520.000
+catatan: Angka contoh dari tulisan ini.
+- Bahan dan bungkus | 400 | Rp400.000
+- Biaya harian | 120 | Rp120.000
+```
+
 Namun, misalnya rata-rata hanya 36 bungkus yang terjual. Empat bungkus sisanya sudah memakai beras, ayam, gas, dan tenaga. Biaya itu harus ditanggung oleh 36 bungkus yang laku:
 
 **Rp520.000 ÷ 36 = sekitar Rp14.444 per porsi terjual.**
@@ -77,6 +85,14 @@ Dengan modal harian Rp520.000 dan 36 porsi terjual, kita bandingkan tiga harga.
 | Rp13.000 | Rp468.000 | Rugi Rp52.000 |
 | Rp15.000 | Rp540.000 | Untung Rp20.000 |
 | Rp17.000 | Rp612.000 | Untung Rp92.000 |
+
+```batang
+judul: Tiga harga jual, tiga hasil
+catatan: Hasil sehari dengan 36 porsi terjual. Angka contoh dari tulisan ini.
+- Harga Rp13.000 | -52 | rugi Rp52.000
+- Harga Rp15.000 | 20 | untung Rp20.000
+- Harga Rp17.000 | 92 | untung Rp92.000
+```
 
 Harga Rp13.000 tampak aman kalau Anda hanya mengingat bahan Rp10.000 per porsi. Setelah semuanya dihitung, ternyata rugi. Uangnya mungkin tetap ada di laci, tetapi itu karena upah Rp80.000 belum benar-benar Anda ambil.
 

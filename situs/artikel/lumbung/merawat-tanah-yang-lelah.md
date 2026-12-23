@@ -3,6 +3,7 @@ judul: Merawat tanah yang lelah saat pupuk terasa makin mahal
 ringkas: Kenali tandanya, periksa pH, tambah bahan organik, lalu atur pergiliran tanaman sedikit demi sedikit.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: sawah | cangkul, bibit, karung
 urut: 6
 ---
 
@@ -66,6 +67,15 @@ Contoh urutan untuk satu petak:
 | Ketiga | Kacang panjang | Amati lagi tanda layu |
 | Keempat | Sayuran daun | Tambah kompos matang |
 
+```alur
+judul: Pergiliran tanaman empat musim
+putar: Kembali ke awal, dengan catatan yang lebih lengkap
+- flame | Cabai | Catat titik tanaman layu
+- wheat | Jagung | Kembalikan sisa yang sehat
+- bean | Kacang panjang | Amati lagi tanda layu
+- leafy-green | Sayuran daun | Tambah kompos matang
+```
+
 Ini contoh, jadi sesuaikan dengan air, musim, dan pembeli di tempat Anda. Tanaman kacang-kacangan bisa bekerja sama dengan bakteri di akarnya untuk memanfaatkan nitrogen dari udara. Namun, kebutuhan hara lainnya tetap harus dipenuhi.
 
 Kalau petak pernah terserang layu parah, tanyakan urutan tanamnya kepada penyuluh. Sebagian penyakit tanah bertahan lama dan bisa menyerang tanaman dari beberapa keluarga. Satu musim jagung mungkin belum cukup.
@@ -80,6 +90,13 @@ Dengan angka contoh, ada dua karung berisi 50 kilogram:
 
 - Pupuk A seharga Rp240.000 mengandung nitrogen 40 persen. Isinya 20 kilogram nitrogen, jadi biayanya Rp12.000 per kilogram nitrogen.
 - Pupuk B seharga Rp150.000 mengandung nitrogen 20 persen. Isinya 10 kilogram nitrogen, jadi biayanya Rp15.000 per kilogram nitrogen.
+
+```batang
+judul: Harga sebenarnya: biaya per kilogram nitrogen
+catatan: Angka contoh dari tulisan ini.
+- Pupuk A, Rp240.000 | 12000 | Rp12.000
+- Pupuk B, Rp150.000 | 15000 | Rp15.000
+```
 
 Karung B lebih murah, tetapi nitrogennya lebih mahal. Hitungan ini hanya adil bila yang Anda butuhkan memang nitrogen. Pupuk B mungkin membawa hara lain yang juga diperlukan.
 

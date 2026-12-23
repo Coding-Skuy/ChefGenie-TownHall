@@ -3,6 +3,7 @@ judul: Pasar tradisional masih penting, tetapi pedagangnya kesulitan
 ringkas: Apa yang membuat pasar tetap dicari, apa yang memberatkan pedagangnya, dan apa yang bisa kita lakukan.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: desa | kios, pedagang, sayur
 urut: 3
 ---
 
@@ -43,6 +44,13 @@ Karena itu, menyuruh pedagang "lebih kreatif" saja belum cukup. Kenyamanan pasar
 Pedagang sayur dan ikan berpacu dengan waktu. Barang yang tidak terjual hari ini akan turun harganya besok, atau dibuang.
 
 Misalnya, seorang pedagang membeli 20 kg tomat dengan harga Rp8.000 per kg. Modalnya Rp160.000. Ia menjualnya Rp11.000 per kg. Kalau semuanya laku, ia mendapat selisih Rp60.000. Kalau 4 kg rusak, uang masuknya Rp176.000 dan selisihnya tinggal Rp16.000. Itu pun belum dipotong ongkos angkut dan sewa tempat. Semua angka ini angka contoh.
+
+```batang
+judul: Empat kilo tomat rusak, selisihnya ikut hilang
+catatan: Selisih setelah modal, sebelum biaya lain. Angka contoh dari tulisan ini.
+- Semua 20 kg laku | 60 | Rp60.000
+- 4 kg rusak | 16 | Rp16.000
+```
 
 Dari hitungan ini terlihat mengapa pedagang kadang bersikeras pada harga siang hari, lalu melepas murah menjelang tutup.
 

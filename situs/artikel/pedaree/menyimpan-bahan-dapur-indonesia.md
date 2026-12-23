@@ -3,6 +3,7 @@ judul: Cara menyimpan beras, cabai, tempe, sampai santan
 ringkas: Setiap bahan punya tempat yang cocok. Ini panduan tujuh bahan dapur dan urutan mana yang dipakai dulu.
 kategori: Cerita Dapur
 tanggal: 2026-12-23
+ilustrasi: dapur | kulkas, sayur, toples
 urut: 3
 ---
 
@@ -21,6 +22,14 @@ Padahal bawang tidak menyukai tempat lembap, sementara santan tidak bisa dibiark
 | Telur | Kulkas, dalam wadah | Tengah |
 | Bawang utuh | Kering, berangin | Belakangan |
 | Beras | Wadah rapat, kering | Belakangan |
+
+```alur
+judul: Giliran pakai, dari yang paling cepat rusak
+- milk | Paling awal | Santan segar
+- leafy-green | Awal | Sayur daun, tempe
+- egg | Tengah | Cabai segar, telur
+- wheat | Belakangan | Bawang utuh, beras
+```
 
 Tabel ini sengaja memakai urutan, tanpa jumlah hari. Lama simpan sangat dipengaruhi kesegaran saat dibeli, suhu dapur, dan seberapa sering kulkas dibuka. Kalau kemasan mencantumkan petunjuk atau tanggal, ikuti yang tertulis di sana.
 

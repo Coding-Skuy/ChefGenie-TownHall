@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { bacaArtikel, urutan } from './skrip/artikel.mjs'
+import { bacaArtikel, bacaSeri, urutan } from './skrip/artikel.mjs'
 import { alamat, divisi, induk } from './src/divisi.js'
 
 // Pilih divisi: DIVISI=lumbung npm run dev
@@ -8,6 +8,7 @@ const slug = process.env.DIVISI || 'lumbung'
 const d = slug === 'chefgenie' ? induk : divisi[slug]
 if (!d) throw new Error(`Divisi tidak dikenal: ${slug}`)
 
+const semuaArtikel = () => [slug, ...(slug === 'chefgenie' ? Object.keys(divisi) : [])].flatMap((k) => bacaArtikel(k))
 const ikon = encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#174B3D"/><text x="16" y="23" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">${d.nama[0]}</text></svg>`,
 )
@@ -21,12 +22,22 @@ export default defineConfig({
     {
       // Artikel situs ini. Halaman induk menampilkan artikel terbaru dari semua divisi.
       name: 'artikel',
+      // Ilustrasi menjadi berkas sendiri agar dimuat hanya saat tampil: ilustrasi/<situs>-<id>.svg
+      generateBundle() {
+        for (const a of semuaArtikel()) this.emitFile({ type: 'asset', fileName: `ilustrasi/${a.situs}-${a.id}.svg`, source: a.svg })
+      },
+      configureServer(s) {
+        s.middlewares.use('/ilustrasi', (q, j, lanjut) => {
+          const a = semuaArtikel().find((x) => q.url === `/${x.situs}-${x.id}.svg`)
+          a ? j.setHeader('Content-Type', 'image/svg+xml').end(a.svg) : lanjut()
+        })
+      },
       resolveId: (id) => (id === 'virtual:artikel' ? '\0artikel' : null),
       load(id) {
         if (id !== '\0artikel') return null
-        const sendiri = bacaArtikel(slug)
-        const lain = slug === 'chefgenie' ? Object.keys(divisi).flatMap((k) => bacaArtikel(k)).map(({ html, ...a }) => a) : []
-        return `export default ${JSON.stringify([...sendiri, ...lain].sort(urutan))}`
+        const daftar = semuaArtikel().map(({ svg, html, ...a }) => (a.situs === slug ? { ...a, html } : a))
+        const seri = bacaSeri(['chefgenie', ...Object.keys(divisi)])
+        return `export default ${JSON.stringify(daftar.sort(urutan))}\nexport const seri = ${JSON.stringify(seri)}`
       },
     },
     {

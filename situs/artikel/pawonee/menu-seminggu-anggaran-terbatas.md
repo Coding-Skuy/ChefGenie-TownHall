@@ -3,6 +3,7 @@ judul: Menu seminggu dengan Rp300.000: contoh dan cara menyusunnya
 ringkas: Contoh menu tujuh hari untuk empat orang, daftar belanja, dan cara memakai satu bahan untuk beberapa masakan.
 kategori: Cerita Dapur
 tanggal: 2026-12-23
+ilustrasi: dapur | kalender, sayur, piring
 urut: 3
 ---
 
@@ -27,6 +28,16 @@ Beras, minyak, gas, kecap, garam, dan gula tidak termasuk. Barang-barang itu bia
 | Cadangan | Jangan dibelanjakan dulu | Rp42.000 |
 
 Jumlahnya Rp300.000. Pos lauk terdiri atas ayam Rp40.000, telur Rp30.000, tempe Rp24.000, tahu Rp12.000, dan ikan Rp22.000.
+
+```batang
+judul: Membagi Rp300.000 untuk seminggu
+catatan: Angka contoh dari tulisan ini.
+- Lauk | 128 | Rp128.000
+- Sayur | 58 | Rp58.000
+- Bumbu | 42 | Rp42.000
+- Cadangan | 42 | Rp42.000
+- Buah | 30 | Rp30.000
+```
 
 Cadangan sering dianggap tidak perlu, padahal harga cabai bisa naik atau tamu bisa datang. Kalau uangnya utuh sampai akhir minggu, pindahkan ke pos beras dan minyak.
 

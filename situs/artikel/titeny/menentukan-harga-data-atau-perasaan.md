@@ -3,6 +3,7 @@ judul: Menentukan harga panen, dengan data atau perasaan?
 ringkas: Harga tinggi sering punya alasan. Hitung risiko harga rendah, sedang, dan tinggi sebelum memilih.
 kategori: Cerita Petani
 tanggal: 2026-12-23
+ilustrasi: sawah | petani, grafik, cabai
 urut: 3
 ---
 
@@ -47,6 +48,14 @@ Kalau cabai yang tidak laku dianggap tidak bernilai, hasil akhirnya seperti ini:
 - Harga rendah: untung Rp200.000.
 - Harga sedang: untung Rp340.000.
 - Harga tinggi: rugi Rp240.000.
+
+```batang
+judul: Tiga harga untuk 100 kg cabai
+catatan: Hasil hari pertama, sebelum sisa barang dijual. Angka contoh dari tulisan ini.
+- Rendah, Rp22.000 | 200 | untung Rp200.000
+- Sedang, Rp26.000 | 340 | untung Rp340.000
+- Tinggi, Rp32.000 | -240 | rugi Rp240.000
+```
 
 Sekilas, harga tinggi terlihat paling buruk. Namun, periksa anggapannya. Pada harga tinggi ada 45 kilogram sisa. Misalnya besok 40 kilogram masih layak dan laku Rp16.000. Ada tambahan Rp640.000, sehingga uang masuk menjadi Rp2.400.000 dan untungnya Rp400.000.
 

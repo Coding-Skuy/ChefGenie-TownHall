@@ -3,12 +3,22 @@ judul: Sehari bersama pedagang sayur keliling, dari pasar ke gang
 ringkas: Dari kulakan dini hari sampai mengurus sisa dagangan, inilah kerja di balik gerobak sayur.
 kategori: Cerita Pedagang
 tanggal: 2026-12-23
+ilustrasi: desa | jam, gerobak, pembeli
 urut: 2
 ---
 
 Saat Anda mendengar teriakan "Sayuuur!" di depan pagar, hari kerja pedagangnya sudah berjalan beberapa jam. Bagian yang terlihat dari rumah hanya sebagian kecil: beberapa menit memilih kangkung, menawar sedikit, lalu gerobaknya pindah ke gang berikutnya.
 
 Tulisan ini mengikuti satu hari kerja pedagang sayur keliling dari awal sampai akhir. Ini gambaran umum yang kami susun dari kebiasaan yang lazim dikenal. Tidak ada tokoh nyata di dalamnya, dan kami belum mewawancarai siapa pun untuk tulisan ini. Jamnya hanya perkiraan. Di tempat Anda, urutannya bisa berbeda.
+
+```alur
+judul: Satu hari di jalan
+- moon | Dini hari | Belanja di pasar
+- sunrise | Menjelang subuh | Menata dan membagi
+- sun | Pagi | Berkeliling, mengejar jam memasak
+- tag | Menjelang siang | Harga mulai turun
+- notebook-pen | Sore | Menghitung dan bersiap lagi
+```
 
 ## Dini hari: berbelanja sebelum orang bangun
 

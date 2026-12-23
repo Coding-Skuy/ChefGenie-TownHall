@@ -3,6 +3,7 @@ judul: Mencatat pesanan, modal, dan untung harian di buku tulis
 ringkas: Contoh lengkap satu hari jualan sayur, dari uang modal sampai untung yang sebenarnya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: desa | pedagang, buku, koin
 urut: 4
 ---
 
@@ -94,6 +95,14 @@ Sisihkan Rp290.000 untuk mengganti modal dan Rp50.000 untuk kembalian besok. Yan
 
 Untungnya tetap Rp35.000. Sebanyak Rp25.000 masih berupa utang warung pojok, dan Rp8.000 masih berupa cabai. Kalau Rp2.000, Rp25.000, dan Rp8.000 dijumlahkan, hasilnya kembali Rp35.000.
 
+```komposisi
+judul: Untung Rp35.000 itu sedang berada di mana?
+catatan: Angka contoh dari tulisan ini.
+- Uang tunai | 2 | Rp2.000
+- Utang warung pojok | 25 | Rp25.000
+- Sisa cabai | 8 | Rp8.000
+```
+
 Di sinilah catatan paling berguna. Seandainya sore itu Anda mengambil Rp35.000 dari laci untuk belanja rumah, modal besok akan berkurang Rp33.000. Kalau terjadi berulang, modal menipis pelan-pelan tanpa ada satu hari pun yang terasa rugi.
 
 ## Saat utang dibayar
@@ -109,6 +118,17 @@ Satu hari sepi belum berarti apa-apa. Kumpulkan enam hari, misalnya:
 Rp35.000, Rp20.000, Rp50.000, rugi Rp10.000, Rp45.000, Rp40.000
 
 Jumlahnya Rp180.000, atau rata-rata Rp30.000 sehari. Dari catatan ini Anda bisa bertanya lebih jauh. Hari apa yang rugi? Apakah karena hujan, atau karena membawa terlalu banyak bayam? Barang apa yang tersisa tiga kali dalam seminggu?
+
+```batang
+judul: Untung enam hari berturut-turut
+catatan: Angka contoh dari tulisan ini.
+- Hari 1 | 35 | Rp35.000
+- Hari 2 | 20 | Rp20.000
+- Hari 3 | 50 | Rp50.000
+- Hari 4 | -10 | rugi Rp10.000
+- Hari 5 | 45 | Rp45.000
+- Hari 6 | 40 | Rp40.000
+```
 
 Bayam pada contoh tadi patut diperhatikan. Yang laku 12 ikat memberi untung Rp12.000, sedangkan tiga ikat yang tersisa menghabiskan modal Rp6.000. Separuh untungnya hilang. Kalau polanya sama beberapa hari, kurangi bawaannya.
 

@@ -3,6 +3,7 @@ judul: Menjaga cabai, tomat, dan bawang merah tetap bagus setelah panen
 ringkas: Mutu tidak bisa ditambah setelah dipetik, tetapi bisa dijaga. Mulai dari waktu panen, teduh, dan sortir.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: sawah | cabai, tomat, timbangan
 urut: 5
 ---
 
@@ -35,6 +36,13 @@ Tomat masih bisa melanjutkan pematangan setelah dipetik, asalkan sudah cukup tua
 - **Pengiriman jauh:** petik saat mulai berubah warna dan masih keras.
 - **Pasar terdekat:** petik saat sebagian besar sudah merah.
 - **Dimasak hari itu:** boleh merah penuh, tetapi kulitnya mudah rusak.
+
+```alur
+judul: Kapan memetik tomat?
+- truck | Dikirim jauh | Mulai berubah warna, masih keras
+- store | Pasar terdekat | Sebagian besar sudah merah
+- cooking-pot | Dimasak hari itu | Boleh merah penuh
+```
 
 Tomat yang dipetik terlalu muda bisa berwarna tidak rata dan kurang enak. Jadi, jangan memetik semua buah hijau hanya untuk mengejar kendaraan.
 
@@ -71,6 +79,14 @@ Apakah sortir selalu menguntungkan? Hitung dulu. Ini angka contoh untuk 100 kilo
 | Segera jual | 25 kg × Rp12.000 | Rp300.000 |
 
 Dengan sortir, uang masuknya Rp1.560.000 dan 5 kilogram dibuang. Kalau upah sortir Rp50.000, tambahannya tinggal Rp10.000. Hasilnya tipis karena selisih harga antarmutu dalam contoh ini kecil.
+
+```komposisi
+judul: Hasil sortir 100 kg
+catatan: Angka contoh dari tulisan ini.
+- Mutu bagus | 70 | 70 kg
+- Segera jual | 25 | 25 kg
+- Dibuang | 5 | 5 kg
+```
 
 Sortir lebih berarti ketika pembeli memang membayar mutu, atau ketika barang harus menempuh perjalanan jauh. Dalam perjalanan, satu buah busuk bisa mengotori banyak buah lain. Bicarakan ukuran, warna, dan batas cacat sebelum mulai memilah, supaya pekerjaan Anda sesuai dengan yang dibayar.
 

@@ -3,6 +3,7 @@ judul: Pedagang sayur berangkat tanpa tahu apa yang akan dibeli
 ringkas: Pembeli takut kehabisan, pedagang takut tidak habis. Titip belanja bisa menjawab keduanya.
 kategori: Cerita Pedagang
 tanggal: 2026-12-23
+ilustrasi: desa | gerobak, pedagang, jam
 urut: 1
 ---
 
@@ -35,6 +36,14 @@ Mari kita hitung dengan angka contoh. Seikat kangkung dibeli Rp2.000 dan dijual 
 | 30 ikat | 20 ikat | Rp0 |
 
 Baris terakhir perlu dilihat pelan-pelan. Modal 30 ikat adalah Rp60.000. Uang dari 20 ikat yang laku juga Rp60.000. Pedagang itu sudah berkeliling sejak pagi, melayani semua pembeli, dan dari kangkung ia tidak mendapat apa-apa. Itu pun belum dikurangi bensin.
+
+```batang
+judul: Membawa lebih banyak, pulang tanpa hasil
+catatan: Hasil setelah modal. Angka contoh dari tulisan ini.
+- Bawa 15 ikat | 15 | Rp15.000
+- Bawa 20 ikat | 20 | Rp20.000
+- Bawa 30 ikat, laku 20 | 0 | Rp0
+```
 
 Membawa terlalu sedikit memang tidak langsung merugikan. Dengan 15 ikat, ia masih untung Rp15.000. Akan tetapi, ada lima ikat yang dicari orang dan tidak ada. Pembeli yang dua atau tiga kali kecewa bisa mulai belanja di tempat lain.
 

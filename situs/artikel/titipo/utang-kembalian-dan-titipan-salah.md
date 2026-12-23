@@ -3,6 +3,7 @@ judul: Utang, kembalian, dan titipan salah pada pedagang langganan
 ringkas: Tanya jawab tentang urusan kecil yang bisa merenggangkan hubungan pembeli dan pedagang.
 kategori: Wawasan
 tanggal: 2026-12-23
+ilustrasi: desa | pembeli, koin, pedagang
 urut: 6
 ---
 
@@ -17,6 +18,13 @@ Hubungan dengan pedagang langganan jarang rusak oleh masalah besar. Lebih sering
 Itu tergantung kesepakatan Anda berdua. Di banyak tempat, belanja dulu dan bayar kemudian sudah biasa. Yang perlu diingat, uang pedagang keliling berputar cepat. Hasil jualan hari ini sering menjadi modal kulakan besok.
 
 Contohnya begini, dengan angka contoh. Seorang pedagang memerlukan Rp300.000 untuk belanja setiap pagi. Kalau enam pelanggan masing-masing menunda Rp20.000, ada Rp120.000 yang tidak bisa dibawa ke pasar. Bagi setiap pembeli jumlahnya kecil. Bagi pedagang, modal belanja besok berkurang 40 persen.
+
+```komposisi
+judul: Modal belanja pagi Rp300.000 saat enam pelanggan menunda bayar
+catatan: Angka contoh dari tulisan ini.
+- Tersedia untuk belanja | 180 | Rp180.000
+- Masih dipinjam pelanggan | 120 | Rp120.000
+```
 
 Kalau terpaksa berutang, sebutkan kapan akan dibayar, dan pilih hari yang memang Anda sanggupi. "Jumat, ya, setelah gajian" jauh lebih menenangkan daripada "nanti, ya".
 

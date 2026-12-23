@@ -3,6 +3,7 @@ judul: Memilih sayur, ikan, tahu, dan tempe segar di gerobak
 ringkas: Yang perlu dilihat, dicium, dan ditanyakan saat pedagang datang, serta cara mengurusnya di rumah.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: desa | gerobak, ikan, sayur
 urut: 5
 ---
 
@@ -42,6 +43,12 @@ Satu tanda saja bisa menipu, jadi lihat semuanya.
 | Insang | merah segar | cokelat, abu-abu, berlendir tebal |
 | Daging | padat, kembali setelah ditekan | lembek, bekas jari tertinggal |
 | Bau | seperti laut atau air segar | busuk atau sangat menyengat |
+
+```banding
+judul: Ikan segar atau sudah lama?
+- thumbs-up | Pilih | Mata jernih dan menonjol; Insang merah segar; Daging padat; Bau air segar
+- thumbs-down | Hindari | Mata keruh dan cekung; Insang cokelat atau abu-abu; Daging lembek; Bau menyengat
+```
 
 Perhatikan juga tempatnya. Ikan harus tetap dingin, dan es yang cukup jauh lebih penting daripada tata letak yang rapi. Kalau ikan dibawa keliling berjam-jam tanpa es, lebih baik pilih lauk lain hari itu, walaupun warnanya masih bagus. Tidak semua kerusakan terlihat dari luar.
 

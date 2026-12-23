@@ -3,6 +3,7 @@ judul: Cara menghitung biaya tanam sampai ketemu biaya per kilogram
 ringkas: Catat biaya tunai, tenaga keluarga, dan susut. Dari situ terlihat harga terendah yang masih menutup biaya.
 kategori: Edukasi
 tanggal: 2026-12-23
+ilustrasi: sawah | cangkul, koin, buku
 urut: 3
 ---
 
@@ -25,6 +26,19 @@ Akibatnya, penjualan terlihat untung padahal sebagian biayanya terlupa. Mari men
 | Tenaga upahan | Rp1.500.000 |
 | Bensin, karung, dan lain-lain | Rp400.000 |
 | **Jumlah** | **Rp7.000.000** |
+
+```batang
+judul: Ke mana uang Rp7.000.000 itu pergi?
+catatan: Angka contoh dari tulisan ini.
+- Tenaga upahan | 1500 | Rp1.500.000
+- Pupuk dan kompos | 1400 | Rp1.400.000
+- Sewa lahan | 1000 | Rp1.000.000
+- Mulsa dan ajir | 900 | Rp900.000
+- Perlindungan tanaman | 700 | Rp700.000
+- Benih dan persemaian | 600 | Rp600.000
+- Olah tanah | 500 | Rp500.000
+- Bensin, karung, lain-lain | 400 | Rp400.000
+```
 
 Dua baris biasanya membingungkan.
 
@@ -83,6 +97,14 @@ Hasil panen jarang sama persis dengan rencana. Dengan total biaya yang tetap Rp1
 | 500 kg | Rp22.400 |
 | 700 kg | Rp16.000 |
 | 875 kg | Rp12.800 |
+
+```batang
+judul: Makin sedikit yang laku, makin mahal tiap kilonya
+catatan: Biaya per kilogram, dengan total biaya tetap Rp11.200.000. Angka contoh dari tulisan ini.
+- Laku 500 kg | 22400 | Rp22.400
+- Laku 700 kg | 16000 | Rp16.000
+- Laku 875 kg | 12800 | Rp12.800
+```
 
 Pada kenyataannya, sebagian biaya ikut berubah. Panen lebih banyak berarti upah petik dan karung juga bertambah. Tabel ini cukup sebagai gambaran awal, lalu perbarui dengan catatan yang sebenarnya.
 
