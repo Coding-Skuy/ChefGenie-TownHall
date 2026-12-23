@@ -7,9 +7,10 @@ import './tokens/ruang.css'
 import './gaya.css'
 import Induk from './bagian/Induk.jsx'
 import Divisi from './bagian/Divisi.jsx'
-import Artikel from './bagian/Artikel.jsx'
+import Artikel, { SemuaArtikel } from './bagian/Artikel.jsx'
 import { divisi, induk } from './divisi.js'
 
 const slug = __DIVISI__
-const artikel = document.documentElement.dataset.artikel // diisi skrip/bangun.mjs
-createRoot(document.getElementById('root')).render(artikel ? <Artikel d={divisi[slug] ?? induk} id={artikel} /> : slug === 'chefgenie' ? <Induk /> : <Divisi slug={slug} />)
+const { artikel } = document.documentElement.dataset // diisi skrip/bangun.mjs; "semua" untuk halaman daftar
+const d = divisi[slug] ?? induk
+createRoot(document.getElementById('root')).render(artikel === 'semua' ? <SemuaArtikel d={d} /> : artikel ? <Artikel d={d} id={artikel} /> : slug === 'chefgenie' ? <Induk /> : <Divisi slug={slug} />)

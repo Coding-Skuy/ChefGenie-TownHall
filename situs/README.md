@@ -31,8 +31,8 @@ npm run build                # hasil: dist/<nama>/
 Satu artikel adalah satu berkas `artikel/<nama>/<judul-pendek>.md`, dengan kepala
 `judul`, `ringkas`, `kategori`, `tanggal` (2026-12-23), dan `draf`. Halamannya terbit
 di `<alamat situs>/artikel/<judul-pendek>/`. Bagian Artikel di beranda baru muncul
-setelah ada artikel yang terbit; beranda ChefGenie menampilkan enam terbaru dari
-semua divisi, jadi bangun dan terbitkan juga ChefGenie setiap ada artikel baru.
+setelah ada artikel yang terbit; beranda divisi menampilkan tiga artikel dan beranda
+ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, jadi bangun dan terbitkan juga ChefGenie setiap ada artikel baru.
 
 - `urut` (angka, boleh kosong) mengatur urutan artikel yang tanggalnya sama.
 - `draf: true` menahan artikel dari situs. Lihat draf dengan `DRAF=1 npm run build`.

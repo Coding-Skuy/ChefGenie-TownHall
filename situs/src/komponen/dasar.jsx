@@ -12,7 +12,7 @@ export const Tautan = ({ children, ...p }) => <a className="tautan" {...p}>{chil
 export const Lencana = ({ children, ikon = 'hemat' }) => <p className="lencana"><Ikon n={ikon} />{children}</p>
 export const KepalaBagian = ({ judul, label, children, id }) => <div className="kepala-bagian">{label && <p className="label">{label}</p>}<h2 id={id}>{judul}</h2>{children && <p className="pembuka-teks">{children}</p>}</div>
 
-export function Navbar({ d, menu, ajakan, artikel }) {
+export function Navbar({ d, menu, ajakan, artikel, kini = '#awal' }) {
   const { nama } = d
   const laci = useRef(null), solusi = useRef(null)
   const [turun, setTurun] = useState(false)
@@ -32,9 +32,9 @@ export function Navbar({ d, menu, ajakan, artikel }) {
       <div className="wadah">
         <a className="merek" href="#awal"><Lambang />{nama === 'ChefGenie' ? nama : <span>{nama}<small>oleh ChefGenie</small></span>}</a>
         <nav aria-label="Navigasi utama">
-          <a href="#awal" className={artikel ? undefined : 'kini'}>Beranda</a>
+          <a href="#awal" className={kini === '#awal' ? 'kini' : undefined}>Beranda</a>
           <details ref={solusi}><summary>Layanan</summary><div className="menu-layanan">{layanan}</div></details>
-          {menu.map(([h, t]) => <a key={h} href={h}>{t}</a>)}
+          {menu.map(([h, t]) => <a key={h} href={h} className={kini === h ? 'kini' : undefined}>{t}</a>)}
         </nav>
         <Bagikan d={d} artikel={artikel} />
         <Tombol href={ajakan[0]}>{ajakan[1]}</Tombol>
