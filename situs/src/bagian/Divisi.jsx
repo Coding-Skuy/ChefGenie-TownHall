@@ -8,7 +8,7 @@ export default function Divisi({ slug }) {
   const d = divisi[slug]
   return (
     <>
-      <Navbar nama={d.nama} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#perjalanan', 'Ekosistem']]} />
+      <Navbar d={d} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#perjalanan', 'Ekosistem']]} />
       <main style={{ '--accent': d.aksen }}>
         <section className="hero hero-divisi" id="awal">
           <div className="hero-foto"><img src={gambar[`../aset/kartu-${slug}.webp`]} width="680" height="700" fetchPriority="high" alt={`Ilustrasi ${d.nama}`} /></div>

@@ -1,6 +1,6 @@
 // Membangun situs ChefGenie dan enam situs divisi ke dist/<nama>/.
 import { execFileSync } from 'node:child_process'
-import { writeFileSync } from 'node:fs'
+import { cpSync, writeFileSync } from 'node:fs'
 import { divisi } from '../src/divisi.js'
 
 for (const slug of ['chefgenie', ...Object.keys(divisi)]) {
@@ -8,6 +8,7 @@ for (const slug of ['chefgenie', ...Object.keys(divisi)]) {
     stdio: 'inherit',
     env: { ...process.env, DIVISI: slug },
   })
+  cpSync(`bagikan/${slug}`, `dist/${slug}/bagikan`, { recursive: true })
   writeFileSync(`dist/${slug}/.nojekyll`, '') // sajikan apa adanya, tanpa Jekyll
   console.log(`selesai: dist/${slug}`)
 }

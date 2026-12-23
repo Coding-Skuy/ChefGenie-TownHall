@@ -26,6 +26,16 @@ DIVISI=pawonee npm run dev   # lihat satu divisi (atau DIVISI=chefgenie)
 npm run build                # hasil: dist/<nama>/
 ```
 
+## Bagikan
+
+`src/komponen/Bagikan.jsx` memuat tombol Instagram, Threads, LinkedIn, dan
+WhatsApp. Gambarnya ada di `bagikan/<nama>/`: `kartu.jpg` untuk pratinjau tautan
+dan `cerita.jpg` untuk Story. Buat ulang setelah judul, ringkasan, atau gambar
+berubah: `node skrip/gambar-bagikan.cjs` (butuh Playwright), lalu bangun ulang.
+
+Instagram tidak menyediakan tautan untuk mengisi kiriman dari web. Di HP yang
+mendukung, tombolnya membuka menu berbagi; selain itu gambarnya diunduh.
+
 ## Menerbitkan
 
 Tanpa workflow CI/CD. Salin isi `dist/<divisi>/` ke folder `docs/` di TownHall

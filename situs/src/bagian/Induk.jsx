@@ -11,7 +11,7 @@ const titik = { lumbung: [131, 128, 84, 84], pasaree: [258, 63, 85, 84], titipo:
 export default function Induk() {
   return (
     <>
-      <Navbar nama={d.nama} ajakan={['#ajakan', 'Ikut Membangun']} menu={[['#perjalanan', 'Ekosistem'], ['#dampak', 'Dampak'], ['#tanya', 'FAQ']]} />
+      <Navbar d={d} ajakan={['#ajakan', 'Ikut Membangun']} menu={[['#perjalanan', 'Ekosistem'], ['#dampak', 'Dampak'], ['#tanya', 'FAQ']]} />
       <main>
         <section className="hero" id="awal">
           <div className="hero-foto">

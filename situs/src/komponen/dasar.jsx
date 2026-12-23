@@ -1,6 +1,7 @@
 // Komponen bersama ketujuh halaman.
 import { useEffect, useRef, useState } from 'react'
 import { divisi, induk, alamat, dokumen, kontak } from '../divisi.js'
+import Bagikan from './Bagikan.jsx'
 import bakul from '../aset/bakul.webp'
 
 export const Lambang = () => (
@@ -16,7 +17,8 @@ export const Tautan = ({ children, ...p }) => <a className="tautan" {...p}>{chil
 export const Lencana = ({ children, ikon = 'hemat' }) => <p className="lencana"><Ikon n={ikon} />{children}</p>
 export const KepalaBagian = ({ judul, label, children, id }) => <div className="kepala-bagian">{label && <p className="label">{label}</p>}<h2 id={id}>{judul}</h2>{children && <p className="pembuka-teks">{children}</p>}</div>
 
-export function Navbar({ nama, menu, ajakan }) {
+export function Navbar({ d, menu, ajakan }) {
+  const { nama } = d
   const laci = useRef(null), solusi = useRef(null)
   const [turun, setTurun] = useState(false)
   useEffect(() => {
@@ -39,6 +41,7 @@ export function Navbar({ nama, menu, ajakan }) {
           <details ref={solusi}><summary>Layanan</summary><div className="menu-layanan">{layanan}</div></details>
           {menu.map(([h, t]) => <a key={h} href={h}>{t}</a>)}
         </nav>
+        <Bagikan d={d} />
         <Tombol href={ajakan[0]}>{ajakan[1]}</Tombol>
         <button className="buka-laci" type="button" onClick={() => laci.current.showModal()}>Menu</button>
       </div>
