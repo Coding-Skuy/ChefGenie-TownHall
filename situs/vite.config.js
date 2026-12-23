@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { bacaArtikel } from './skrip/artikel.mjs'
 import { alamat, divisi, induk } from './src/divisi.js'
 
 // Pilih divisi: DIVISI=lumbung npm run dev
@@ -17,6 +18,17 @@ export default defineConfig({
   define: { __DIVISI__: JSON.stringify(slug) },
   plugins: [
     react(),
+    {
+      // Artikel situs ini. Halaman induk menampilkan artikel terbaru dari semua divisi.
+      name: 'artikel',
+      resolveId: (id) => (id === 'virtual:artikel' ? '\0artikel' : null),
+      load(id) {
+        if (id !== '\0artikel') return null
+        const sendiri = bacaArtikel(slug)
+        const lain = slug === 'chefgenie' ? Object.keys(divisi).flatMap((k) => bacaArtikel(k)).map(({ html, ...a }) => a) : []
+        return `export default ${JSON.stringify([...sendiri, ...lain].sort((a, b) => b.tanggal.localeCompare(a.tanggal)))}`
+      },
+    },
     {
       name: 'isi-html',
       transformIndexHtml: { order: 'pre', handler: (h) => h.replace(/%(JUDUL|RINGKAS|ALAMAT|WARNA|IKON)%/g, (_, k) => isi[k]) },

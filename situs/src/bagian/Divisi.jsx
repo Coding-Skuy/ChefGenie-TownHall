@@ -1,5 +1,6 @@
 import { divisi, dokumen } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
+import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
 
 const gambar = import.meta.glob('../aset/kartu-*.webp', { eager: true, import: 'default' })
@@ -8,7 +9,7 @@ export default function Divisi({ slug }) {
   const d = divisi[slug]
   return (
     <>
-      <Navbar d={d} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#perjalanan', 'Ekosistem']]} />
+      <Navbar d={d} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#perjalanan', 'Ekosistem'], ...(adaArtikel ? [['#artikel', 'Artikel']] : [])]} />
       <main style={{ '--accent': d.aksen }}>
         <section className="hero hero-divisi" id="awal">
           <div className="hero-foto"><img src={gambar[`../aset/kartu-${slug}.webp`]} width="680" height="700" fetchPriority="high" alt={`Ilustrasi ${d.nama}`} /></div>
@@ -42,6 +43,7 @@ export default function Divisi({ slug }) {
         </section>
 
         <PerjalananPangan aktif={slug} judul={`${d.nama} dalam Ekosistem ChefGenie`} />
+        <BagianArtikel d={d} />
         <BagianAjakan d={d} judul={d.ajakan[0]} teks={d.ajakan[1]} />
       </main>
       <Footer d={d} />

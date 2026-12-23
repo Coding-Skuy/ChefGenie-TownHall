@@ -26,15 +26,28 @@ DIVISI=pawonee npm run dev   # lihat satu divisi (atau DIVISI=chefgenie)
 npm run build                # hasil: dist/<nama>/
 ```
 
-## Bagikan
+## Artikel
 
-`src/komponen/Bagikan.jsx` memuat tombol Instagram, Threads, LinkedIn, dan
-WhatsApp. Gambarnya ada di `bagikan/<nama>/`: `kartu.jpg` untuk pratinjau tautan
-dan `cerita.jpg` untuk Story. Buat ulang setelah judul, ringkasan, atau gambar
-berubah: `node skrip/gambar-bagikan.cjs` (butuh Playwright), lalu bangun ulang.
+Satu artikel adalah satu berkas `artikel/<nama>/<judul-pendek>.md`, dengan kepala
+`judul`, `ringkas`, `kategori`, `tanggal` (2026-12-23), dan `draf`. Halamannya terbit
+di `<alamat situs>/artikel/<judul-pendek>/`. Bagian Artikel di beranda baru muncul
+setelah ada artikel yang terbit; beranda ChefGenie menampilkan enam terbaru dari
+semua divisi, jadi bangun dan terbitkan juga ChefGenie setiap ada artikel baru.
 
-Instagram tidak menyediakan tautan untuk mengisi kiriman dari web. Di HP yang
-mendukung, tombolnya membuka menu berbagi; selain itu gambarnya diunduh.
+- `draf: true` menahan artikel dari situs. Lihat draf dengan `DRAF=1 npm run build`.
+- Hapus baris `draf` untuk menerbitkan, setelah isinya disetujui.
+- Jalankan `node skrip/gambar-bagikan.cjs` agar pratinjau tautannya ikut dibuat.
+
+## Studio posting
+
+`src/studio/`: enam tata letak, empat warna, dan tiga ukuran (Story, feed, kartu)
+untuk Instagram, WhatsApp, Threads, Facebook, dan LinkedIn. Gambar dibuat di
+peramban pembaca. Di artikel, pembaca bisa menyorot kalimat untuk dijadikan kutipan.
+
+Instagram tidak menerima kiriman dari web, sehingga gambarnya dibagikan lewat menu
+HP atau diunduh. Facebook dan LinkedIn hanya menerima alamat, sehingga caption
+disalin. Pratinjau tautan di semua platform selalu memakai gambar di
+`bagikan/<nama>/`, bukan gambar dari studio.
 
 ## Menerbitkan
 

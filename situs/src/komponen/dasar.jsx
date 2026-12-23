@@ -1,23 +1,18 @@
 // Komponen bersama ketujuh halaman.
 import { useEffect, useRef, useState } from 'react'
 import { divisi, induk, alamat, dokumen, kontak } from '../divisi.js'
+import { Lambang } from './lambang.jsx'
 import Bagikan from './Bagikan.jsx'
 import bakul from '../aset/bakul.webp'
 
-export const Lambang = () => (
-  <svg className="lambang" viewBox="0 0 48 44" aria-hidden="true">
-    <path d="M24 2c8 7 8 17 0 25-8-8-8-18 0-25Z" fill="var(--daun-1)" />
-    <path d="M7 11c9 0 15 6 15 17C12 28 6 21 7 11Z" fill="var(--daun-2)" /><path d="M41 11c-9 0-15 6-15 17 10 0 16-7 15-17Z" fill="var(--daun-2)" />
-    <path d="M1 26c11-3 19 2 22 15C11 44 2 38 1 26Z" fill="var(--cg-gold)" /><path d="M47 26c-11-3-19 2-22 15 12 3 21-3 22-15Z" fill="var(--daun-3)" />
-  </svg>
-)
+export { Lambang }
 const Panah = () => <svg className="panah" viewBox="0 0 20 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M1 6h17M13 1l5 5-5 5" /></svg>
 export const Tombol = ({ jenis = 'utama', panah = true, children, ...p }) => <a className={`tombol ${jenis}`} {...p}>{children}{panah && <Panah />}</a>
 export const Tautan = ({ children, ...p }) => <a className="tautan" {...p}>{children}<Panah /></a>
 export const Lencana = ({ children, ikon = 'hemat' }) => <p className="lencana"><Ikon n={ikon} />{children}</p>
 export const KepalaBagian = ({ judul, label, children, id }) => <div className="kepala-bagian">{label && <p className="label">{label}</p>}<h2 id={id}>{judul}</h2>{children && <p className="pembuka-teks">{children}</p>}</div>
 
-export function Navbar({ d, menu, ajakan }) {
+export function Navbar({ d, menu, ajakan, artikel }) {
   const { nama } = d
   const laci = useRef(null), solusi = useRef(null)
   const [turun, setTurun] = useState(false)
@@ -37,11 +32,11 @@ export function Navbar({ d, menu, ajakan }) {
       <div className="wadah">
         <a className="merek" href="#awal"><Lambang />{nama === 'ChefGenie' ? nama : <span>{nama}<small>oleh ChefGenie</small></span>}</a>
         <nav aria-label="Navigasi utama">
-          <a href="#awal" className="kini">Beranda</a>
+          <a href="#awal" className={artikel ? undefined : 'kini'}>Beranda</a>
           <details ref={solusi}><summary>Layanan</summary><div className="menu-layanan">{layanan}</div></details>
           {menu.map(([h, t]) => <a key={h} href={h}>{t}</a>)}
         </nav>
-        <Bagikan d={d} />
+        <Bagikan d={d} artikel={artikel} />
         <Tombol href={ajakan[0]}>{ajakan[1]}</Tombol>
         <button className="buka-laci" type="button" onClick={() => laci.current.showModal()}>Menu</button>
       </div>

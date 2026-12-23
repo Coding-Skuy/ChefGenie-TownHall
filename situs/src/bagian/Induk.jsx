@@ -1,5 +1,6 @@
 import { divisi, induk as d, alamat } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
+import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
 import hero from '../aset/hero.webp'
 import sawah from '../aset/sawah.webp'
@@ -11,7 +12,7 @@ const titik = { lumbung: [131, 128, 84, 84], pasaree: [258, 63, 85, 84], titipo:
 export default function Induk() {
   return (
     <>
-      <Navbar d={d} ajakan={['#ajakan', 'Ikut Membangun']} menu={[['#perjalanan', 'Ekosistem'], ['#dampak', 'Dampak'], ['#tanya', 'FAQ']]} />
+      <Navbar d={d} ajakan={['#ajakan', 'Ikut Membangun']} menu={[['#perjalanan', 'Ekosistem'], ['#dampak', 'Dampak'], ...(adaArtikel ? [['#artikel', 'Artikel']] : []), ['#tanya', 'FAQ']]} />
       <main>
         <section className="hero" id="awal">
           <div className="hero-foto">
@@ -52,6 +53,8 @@ export default function Induk() {
             <ul>{d.dampak.map(([i, t]) => <li key={i}><Ikon n={i} /><span>{t}</span></li>)}</ul>
           </div>
         </section>
+
+        <BagianArtikel d={d} />
 
         <section className="tanya" id="tanya" aria-labelledby="j-tanya">
           <div className="wadah">
