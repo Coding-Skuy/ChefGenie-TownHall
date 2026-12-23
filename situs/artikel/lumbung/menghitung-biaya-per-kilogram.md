@@ -132,6 +132,10 @@ Kalau keadaan seperti ini terjadi berulang kali, masalahnya sudah lebih besar da
 
 Satu halaman dengan lima kolom sudah memadai: tanggal, kegiatan, uang keluar, hari kerja keluarga, dan berat yang terjual. Kalau mencatat setiap malam terasa berat, foto semua nota lalu salin seminggu sekali.
 
-Di ChefGenie, kami sedang merancang agar petani bisa mencatat biaya tanam dan melihat biaya per kilogramnya, kemudian membandingkannya dengan data harga dari Titeny. Lumbung dan Titeny belum dibuka untuk umum. Buku tulis tetap bisa mengerjakan semua langkah di atas hari ini.
+## Kalau semua orang tahu "habis berapa"
 
-Simpan halaman itu setelah musim berakhir. Saat tawaran berikutnya datang, Anda sudah punya angka sebelum pembeli menyebut angkanya.
+Sekarang pertanyaan di awal tadi punya jawaban yang lebih lengkap. Upah istri, bensin, dan sewa lahan sudah ikut dihitung.
+
+Lalu, apa yang terjadi kalau angka itu dibawa ke meja tawar? Pembeli mungkin baru sadar bahwa harga yang biasa ia sebut berada di bawah biaya tanam. Petani mungkin juga menemukan biaya yang ternyata bisa dihemat. ChefGenie ada untuk menghidupkan percakapan seperti itu. Kami sedang merancang cara agar biaya per kilogram milik petani bisa disandingkan dengan data harga dari Titeny, supaya keduanya dibahas berdampingan.
+
+Alatnya belum tersedia, dan rancangannya masih bisa keliru. Bahan bicaranya sudah ada di buku tulis Anda.

@@ -138,6 +138,10 @@ Tidak perlu membuat ketiganya dalam satu hari. Lihat masakan yang paling sering 
 
 Buat setengah takaran untuk percobaan pertama. Setelah dua kali memasak, tulis perubahan yang Anda suka di dekat resepnya. Dari situlah bumbu dasar versi rumah Anda terbentuk.
 
-## Yang sedang kami siapkan
+## Sepuluh menit yang dikembalikan
 
-Pawonee dirancang untuk menyarankan masakan dari bahan yang sudah ada, dengan takaran untuk 1 sampai 8 orang. Tahap awalnya disiapkan dengan 12 resep dan belum dibuka untuk umum. Sementara itu, beberapa bungkus bumbu berlabel di freezer sudah bisa membuat pagi berikutnya lebih ringan.
+Bayangkan lagi pukul lima pagi itu. Bawangnya sudah halus, tinggal diambil dari freezer. Sepuluh menit yang tadinya untuk mengupas bisa dipakai menemani anak sarapan.
+
+Banyak rumah punya akal seperti ini, tetapi jarang tertulis. Satu orang tahu takaran yang pas, tetangganya tahu cara membekukan tanpa bau, dan keduanya mungkin tidak pernah saling bertanya. ChefGenie ingin kepandaian dapur semacam itu dibicarakan dan diteruskan, supaya memasak setiap hari terasa lebih ringan.
+
+Pawonee menjadi salah satu ikhtiarnya: asisten yang dirancang menyarankan masakan dari bahan yang sudah ada, dengan takaran untuk 1 sampai 8 orang. Awalnya hanya 12 resep, dan belum bisa dipakai. Bumbu putih, merah, dan kuning di rumah Anda pasti punya takarannya sendiri. Perbedaan itulah yang layak diobrolkan.

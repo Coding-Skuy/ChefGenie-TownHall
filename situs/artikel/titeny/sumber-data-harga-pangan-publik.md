@@ -113,8 +113,10 @@ Pilih satu hari yang tetap. Buka satu sumber harian, catat satu komoditas di pas
 
 Simpan juga tangkapan layar dengan tanggalnya. Saat berunding, Anda dan pembeli bisa melihat angka yang sama.
 
-## Di mana posisi Titeny?
+## Dua orang, satu layar
 
-Titeny tidak menggantikan sumber resmi di atas. Layanan ini sedang kami siapkan untuk menyajikan data harga, panen, dan penjualan dalam bahasa yang lebih mudah dipahami, dimulai dari 12 komoditas di delapan pasar rujukan. Titeny belum dibuka untuk umum.
+Kali berikutnya pembeli berkata "harga di kota sedang turun", Anda tidak perlu membantah atau pasrah. Buka datanya, lalu lihat bersama. Mungkin ia benar. Mungkin yang turun hanya harga di pasar lain.
 
-Mulailah dari satu barang yang paling sering Anda jual atau beli. Setelah beberapa minggu, buku catatan Anda akan memuat sesuatu yang tidak ada di situs mana pun: harga di tempat Anda sendiri.
+Perubahan suasana itulah yang menarik bagi ChefGenie. Data resmi sudah tersedia untuk umum, tetapi belum tentu mudah dibaca saat orang sedang tawar-menawar. Bagaimana membuatnya cukup sederhana untuk dibahas di pinggir kebun? Titeny mencoba menjawabnya tanpa menggantikan sumber resmi: menyajikan data harga, panen, dan penjualan dengan bahasa yang lebih mudah, dimulai dari 12 komoditas di delapan pasar rujukan.
+
+Jawaban itu masih kami kerjakan dan belum dibuka. Ada satu bagian yang hanya bisa datang dari Anda, yaitu harga di tempat Anda sendiri. Tidak ada situs yang mencatatnya sebaik orang yang setiap minggu menjual di sana.

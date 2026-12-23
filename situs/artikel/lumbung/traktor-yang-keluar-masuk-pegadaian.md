@@ -87,9 +87,11 @@ Kalau traktornya menghasilkan uang saat musim olah tanah, sebagian hasil jasanya
 
 Hasilnya tidak langsung terasa. Tetapi setiap rupiah yang disisihkan saat traktor bekerja mengurangi uang yang harus dipinjam saat traktor menganggur.
 
-## Yang perlu dicatat untuk Lumbung
+## Pelajaran dari traktor yang menunggu ditebus
 
-Lumbung sedang disiapkan untuk urusan mengumpulkan, menyortir, dan mengantar panen. Gadai dan pinjaman tidak termasuk di dalamnya, dan layanannya belum dibuka. Cerita traktor ini saya tulis supaya yang merancang layanan untuk petani ingat satu hal: petani butuh uang jauh sebelum ada barang yang bisa dijual.
+Traktor di gudang pegadaian itu menceritakan sesuatu yang jarang muncul saat orang membahas nasib petani. Pembahasannya hampir selalu dimulai dari panen. Padahal kebutuhan uangnya datang berbulan-bulan lebih awal.
+
+Saya ingin cerita ini ikut dibahas di ChefGenie. Lumbung disiapkan untuk mengumpulkan, menyortir, dan mengantar panen, sedangkan gadai dan pinjaman berada di luar rencananya. Layanannya pun belum dibuka. Justru karena masih dirancang, masih ada waktu untuk bertanya: apa gunanya jalur jual yang baik kalau petani sudah kehabisan napas sebelum sampai ke sana? Saya belum punya jawabannya, dan saya curiga jawabannya sudah dimiliki sebagian petani.
 
 Selesai panen, gabah masih harus digiling. Di Ngawi, banyak yang melakukannya tanpa membayar sepeser pun. Benarkah gratis? Kita hitung di bagian keempat.
 

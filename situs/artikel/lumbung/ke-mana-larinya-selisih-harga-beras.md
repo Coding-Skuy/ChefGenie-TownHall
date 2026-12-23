@@ -87,11 +87,13 @@ Kamu bisa menguji hitungan ini dengan tiga angka dari tempatmu sendiri:
 
 Bagi berat gabah dengan berat beras, lalu kalikan dengan harga gabah. Hasilnya adalah biaya bahan baku untuk satu kilo beras versi desamu. Baru setelah itu bandingkan dengan harga di warung.
 
-## Kaitannya dengan Lumbung
+## Dari menuduh ke menghitung bersama
 
-Lumbung, layanan hasil panen yang sedang disiapkan di ChefGenie, ingin membuat harga seperti ini terlihat oleh semua pihak. Tahap awalnya belum mencakup padi, dan layanannya belum dibuka.
+Saya memulai tulisan ini dengan mencari siapa yang mengambil selisihnya. Setelah dihitung, pertanyaannya bergeser: mengapa petani, penggilingan, dan toko jarang sekali melihat angka yang sama?
 
-Kalau selisihnya ternyata tidak sebesar dugaan, mengapa petani tetap sulit bernapas? Jawabannya ada pada uang yang dipinjam sebelum padi ditanam. Itu isi bagian kedua.
+Selama tiap pihak hanya memegang angkanya sendiri, obrolan soal harga mudah berubah menjadi saling tuduh. Dari kegelisahan itulah ChefGenie mengajak orang membicarakannya dengan angka yang terbuka. Lumbung, bagian yang mengurus hasil panen, dirancang memakai papan harga yang bisa dilihat semua pihak. Padi belum masuk tahap awalnya, dan layanannya belum dibuka. Tetapi percakapannya bisa dimulai dari hitungan sederhana seperti tadi.
+
+Masih ada yang mengganjal. Kalau selisihnya tidak sebesar dugaan, mengapa petani tetap sulit bernapas? Jawabannya ada pada uang yang dipinjam sebelum padi ditanam. Itu isi bagian kedua.
 
 ## Sumber utama
 

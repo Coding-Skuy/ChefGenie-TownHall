@@ -51,6 +51,10 @@ ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, 
   ```
   ````
 
+  Penutup artikel: kembali ke adegan atau pertanyaan awal, tunjukkan simpul yang sulit
+  diurai sendirian, lalu ChefGenie sebagai ruang mencari jalan keluarnya. Judul dan susunannya
+  berbeda di tiap artikel, dan status layanan tetap ditulis jujur.
+
   Tiap visual, tabel, dan kutipan otomatis mendapat tombol Bagikan yang memotretnya
   menjadi poster (`src/studio/potret.js`).
 

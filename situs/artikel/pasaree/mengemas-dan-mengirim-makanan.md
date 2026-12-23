@@ -127,6 +127,10 @@ Tanggapi dengan tenang. Minta foto label, kardus, dan isinya. Sarankan pembeli t
 
 Simpan catatan setiap kejadian: tanggal, tujuan, jenis kemasan, dan bagian yang rusak. Tiga keluhan dengan pola sama biasanya menunjukkan apa yang harus diperbaiki.
 
-## Pengiriman di Pasaree
+## Di antara dapur dan pintu pembeli
 
-Pasaree yang sedang kami siapkan dirancang memakai perjalanan antar milik Lumbung, divisi ChefGenie yang mengurus distribusi. Tahap awalnya diutamakan untuk produsen lokal di dalam jangkauan Lumbung. Layanan ini belum dibuka. Kemasan yang baik tetap menjadi tugas penting penjual, siapa pun yang mengantarnya.
+Remah keripik dan minyak di label alamat biasanya berakhir dengan saling menunjuk. Penjual menyalahkan kurir, kurir menyalahkan kemasan, dan pembeli hanya ingin makanannya utuh.
+
+Sembilan perbaikan tadi menyelesaikan bagian penjual. Sisanya baru beres kalau orang yang membungkus dan orang yang mengantar saling tahu apa yang dibawa: mana yang tidak boleh tertindih, mana yang harus cepat sampai. Percakapan yang terputus itu coba disambung oleh ChefGenie. Pasaree, pasar digital yang sedang disiapkan, dirancang memakai perjalanan antar milik Lumbung, dimulai dari produsen lokal di dalam jangkauannya.
+
+Belum ada paket yang kami antar, jadi belum ada yang bisa kami banggakan. Yang bisa kami bawa baru satu usul: perjalanan makanan perlu dipikirkan sejak masih di dapur, oleh semua yang akan memegangnya.

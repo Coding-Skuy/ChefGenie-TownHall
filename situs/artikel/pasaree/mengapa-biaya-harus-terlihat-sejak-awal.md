@@ -97,10 +97,10 @@ Kalau harga harus naik karena bahan mahal, sampaikan sebelum pesanan disetujui. 
 
 Kalau ada biaya yang tidak jelas, tanyakan dulu. Penjual atau pengelola yang jujur bisa menjelaskan biaya itu untuk apa.
 
-## Rencana kami di Pasaree
+## Biaya boleh ada, asal dibicarakan di depan
 
-Pasaree sedang kami siapkan sebagai pasar digital untuk pedagang keliling, pedagang pasar tradisional, dan produsen lokal. Dalam rancangannya, harga barang yang tampil wajib sama dengan harga barang yang dibayar. Ongkir dan biaya layanan ditulis terpisah.
+Orang yang berhenti di halaman pembayaran tadi belum tentu keberatan membayar ongkir. Ia keberatan karena baru diberi tahu di ujung.
 
-Besar biaya layanan dan komisinya belum kami tetapkan. Saat Pasaree dibuka nanti, keduanya akan ditulis sebelum pembeli membayar dan sebelum penjual membuka lapak. Angka pada contoh di atas bukan tarif Pasaree.
+Pengantar perlu dibayar, pengelola pasar digital perlu pemasukan, dan penjual perlu untung. Berapa bagian yang pantas untuk masing-masing? Pertanyaan itu jarang dibahas terbuka, padahal semua orang ikut membayarnya. Kami memilih memulainya dari diri sendiri. Dalam rancangan Pasaree, harga barang yang tampil wajib sama dengan yang dibayar, sedangkan ongkir dan biaya layanan ditulis terpisah.
 
-Untuk sementara, coba buka riwayat belanja terakhir Anda dan lihat rinciannya. Berapa bagian yang benar-benar untuk barang? Dari situ biasanya terlihat biaya mana yang selama ini luput dari perhatian.
+Besar biaya layanan dan komisinya belum ditetapkan, dan angka contoh di atas bukan tarif kami. Selama Pasaree belum dibuka, masih ada ruang untuk membicarakan angka yang masuk akal bagi pembeli sekaligus tidak mencekik penjual kecil. Bagi ChefGenie, biaya yang bisa dijelaskan adalah awal dari harga yang bisa dipercaya.

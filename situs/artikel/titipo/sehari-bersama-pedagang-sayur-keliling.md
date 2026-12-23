@@ -94,8 +94,10 @@ Anda tidak perlu mengubah kebiasaan belanja. Beberapa hal ini sudah meringankan:
 4. **Pilih dengan tangan bersih dan jangan menekan-nekan tomat.** Buah yang memar sulit dijual ke orang berikutnya.
 5. **Sampaikan keluhan langsung kepadanya.** Kalau tempe kemarin asam, ia perlu tahu agar bisa menegur pemasoknya.
 
-## Bagian yang ingin kami bantu
+## Yang tidak terlihat dari balik pagar
 
-Dari seluruh hari itu, TitipO dirancang untuk menolong satu bagian: saat pedagang harus berbelanja tanpa tahu pesanan. Pembeli menulis titipan malam sebelumnya kepada pedagang yang mereka pilih, dan pedagang berangkat dengan daftar yang pasti. Pada tahap awal, barangnya berasal dari Lumbung.
+Besok, teriakan "Sayuuur!" mungkin terdengar sedikit berbeda. Di belakangnya ada belanja dini hari, hitungan sore, dan satu taruhan yang diulang setiap hari: membeli barang tanpa tahu siapa yang akan membelinya.
 
-Layanan ini masih kami siapkan dan belum dibuka. Kalau Anda pedagang keliling dan hari kerja Anda berbeda dari gambaran di atas, koreksi Anda sangat kami perlukan. Kami lebih suka dibetulkan sekarang daripada membangun sesuatu yang tidak cocok dengan jalan yang Anda lalui setiap pagi.
+Kebiasaan kecil pembeli bisa meringankan taruhan itu. Bagi ChefGenie, itu awal pembicaraan yang lebih luas, tentang bagaimana risiko dini hari tidak dipikul pedagang seorang diri. TitipO menjadi tawaran awal kami. Pembeli menulis titipan malam sebelumnya kepada pedagang pilihannya, sehingga pedagang berangkat dengan daftar yang pasti. Pada tahap awal, barangnya berasal dari Lumbung.
+
+Tawaran ini masih disiapkan dan belum dibuka, jadi masih mudah dibetulkan. Seorang pedagang yang membaca gambaran di atas dan berkata "hari saya tidak begitu" justru sedang membantu. Rancangan yang baik perlu melewati jalan yang ia lalui setiap pagi.

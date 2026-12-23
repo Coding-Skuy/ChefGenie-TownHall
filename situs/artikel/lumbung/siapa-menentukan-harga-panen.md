@@ -106,12 +106,12 @@ catatan: Rancangan layanan, belum dibuka.
 
 Titeny adalah layanan data kami. Tugasnya memaparkan dan memberi saran. Perkiraannya bisa meleset, jadi tingkat ketepatannya juga dirancang untuk ditampilkan. Lumbung sendiri menyiapkan papan harga mingguan yang bisa dilihat semua pihak sebagai acuan. Pendapatan Lumbung direncanakan dari biaya angkut yang ditagih ke pembeli, dan tidak diambil dari selisih harga.
 
-## Yang belum kami putuskan
+## Satu pertanyaan yang belum selesai
 
-Ada pertanyaan besar yang belum terjawab: siapa yang menanggung selisihnya ketika harga pasar jatuh di bawah biaya tanam?
+Kalau petani yang menentukan harga, siapa yang menanggung selisihnya ketika harga pasar jatuh di bawah biaya tanam?
 
 Pakai contoh tadi. Harga impas Rp20.000, lalu harga pasar jatuh ke Rp15.000. Untuk 500 kilogram, ada kekurangan Rp2.500.000. Kalau petani yang menanggung, musim depannya terancam. Kalau pembeli yang diminta membayar lebih, ia bisa pindah. Kalau penyalur yang menutup, usahanya bisa ikut goyah. Dana cadangan bersama mungkin membantu, tetapi harus jelas siapa yang mengisinya dan kapan boleh dipakai.
 
-Kami belum memilih salah satunya. Cara mempertemukan harga pilihan petani dengan papan harga mingguan juga masih kami rancang. Lumbung belum dibuka untuk umum, jadi seluruh rencana di atas masih bisa berubah.
+Kami belum memilih salah satunya, dan sengaja membukanya di sini. Menurut kami, jawaban yang dibuat tanpa petani dan pembeli hanya akan memindahkan beban dari satu pundak ke pundak lain. ChefGenie ingin menjadi tempat pertanyaan ini dibahas sampai terang, sebelum Lumbung dibuka dan aturannya telanjur dipasang.
 
-Sambil menunggu, satu hal bisa dimulai malam ini: tulis semua biaya tanam yang masih Anda ingat. Angka itu akan berguna kepada siapa pun panen Anda nanti dijual.
+Tengkulak di awal cerita datang membawa taksiran. Mungkin perubahan pertama terjadi ketika petani menyambutnya dengan angka, lalu keduanya mulai berbicara.

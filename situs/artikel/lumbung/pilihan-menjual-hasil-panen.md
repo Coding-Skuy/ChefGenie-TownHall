@@ -112,10 +112,10 @@ catatan: Angka contoh dari tulisan ini.
 
 Barang yang berbeda juga boleh lewat jalur berbeda. Mutu terbaik untuk dapur yang meminta ukuran seragam. Ukuran campur untuk pasar. Punya dua pembeli membuat Anda tidak terlalu bergantung pada satu tawaran.
 
-## Tempat Lumbung di antara pilihan itu
+## Pilihan baru ada kalau bisa dibandingkan
 
-Lumbung sedang kami siapkan sebagai satu pilihan tambahan. Layanan ini dirancang untuk mengumpulkan panen beberapa petani, menyortirnya, lalu mengantarnya dalam perjalanan terjadwal. Acuannya papan harga mingguan yang terbuka. Rencananya, petani dibayar pada hari berikutnya, dan biaya angkut ditagih kepada pembeli.
+Tetangga yang menjual di pasar dan Anda yang menjual di kebun bisa sama-sama benar. Keduanya hanya jarang duduk bersama dan membuka hitungan bersihnya.
 
-Artinya, Lumbung pun punya kekurangan dibanding pembeli yang membayar di tempat. Karena layanannya belum dibuka, kami juga belum bisa menunjukkan hasil. Nilailah nanti dengan pertanyaan yang sama seperti jalur lain.
+ChefGenie hadir untuk memperbanyak percakapan semacam itu, dan kami sendiri siap ikut dibandingkan. Lumbung dirancang sebagai satu jalur tambahan: panen beberapa petani dikumpulkan, disortir, lalu diantar dalam perjalanan terjadwal, dengan papan harga mingguan yang terbuka. Biaya angkutnya ditagih kepada pembeli.
 
-Untuk panen terdekat, cukup buat dua kolom di kertas: tawaran yang biasa Anda terima dan satu pilihan lain. Isi sampai baris uang bersihnya, baru putuskan.
+Jalur itu punya kekurangan yang tidak perlu ditutupi. Pembayaran direncanakan pada hari berikutnya, jadi tengkulak yang membayar di tempat tetap lebih cepat. Lumbung juga belum dibuka, sehingga belum ada hasil yang bisa kami tunjukkan. Taruh saja di kolom terakhir tabel Anda, dengan pertanyaan yang sama kerasnya seperti untuk jalur lain.

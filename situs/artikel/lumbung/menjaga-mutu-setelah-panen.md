@@ -108,8 +108,10 @@ Cabai dan tomat butuh jadwal jual yang cepat. Bawang kering bisa menunggu lebih 
 
 Coba ukur susut Anda sendiri. Timbang satu wadah saat selesai panen, lalu timbang lagi saat dijual. Kalau 20 kilogram menjadi 18 kilogram, susutnya 2 kilogram atau 10 persen. Ubah satu hal pada panen berikutnya, misalnya tempat menunggunya, lalu bandingkan.
 
-## Rencana Lumbung untuk mutu
+## Lima jam di pinggir kebun itu salah siapa?
 
-Lumbung dirancang untuk menyortir setiap panen ke dalam tingkat mutu sebelum dijual, supaya pembeli tahu apa yang dibayar. Tahap awalnya disiapkan untuk cabai rawit merah, bawang merah, dan kangkung. Tomat belum termasuk. Layanan ini belum dibuka untuk umum.
+Kembali ke karung cabai yang menunggu dari pukul sembilan sampai pukul dua. Petani bisa berkata mobilnya terlambat. Sopir bisa berkata panennya terlalu pagi. Pembeli hanya tahu barangnya lembek.
 
-Perbaikan pertama di kebun mungkin hanya selembar peneduh. Pasang di dekat tempat menimbang, sebelum karung pertama terisi.
+Selembar peneduh menolong satu karung. Untuk mencegah kejadian yang sama besok, ketiganya perlu bicara tentang jam petik, jam jemput, dan arti kata "bagus". ChefGenie mencoba mempertemukan pembicaraan itu lewat rancangan Lumbung: panen dikumpulkan, disortir ke dalam tingkat mutu yang jelas, lalu diantar menurut jadwal.
+
+Rencananya dimulai dari cabai rawit merah, bawang merah, dan kangkung. Tomat belum termasuk, dan belum ada layanan yang dibuka. Yang kami yakini sejak sekarang: mutu lebih mudah dijaga kalau tidak ada pihak yang ditinggal menunggu sendirian.

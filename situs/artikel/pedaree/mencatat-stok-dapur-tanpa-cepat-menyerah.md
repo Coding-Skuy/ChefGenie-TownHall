@@ -120,8 +120,10 @@ Kerapian bukan ukurannya. Lihat perubahan kecil: Anda tidak lagi menelepon rumah
 
 Kalau setelah sebulan tidak ada yang berubah, ganti metodenya. Ada pula rumah yang tidak membutuhkan catatan, misalnya karena belanja harian sedikit dan selalu habis. Tidak perlu menambah pekerjaan demi terlihat teratur.
 
-## Pertanyaan yang masih kami kerjakan
+## Telur tengah malam yang tidak tercatat
 
-Kesulitan yang sama menjadi tantangan terbesar dalam merancang Pedaree: bagaimana mencatat stok tanpa menambah pekerjaan rumah. Rancangannya sederhana. Masukkan bahan sesudah belanja, kurangi saat memasak, lalu terima pengingat ketika stok menipis atau mendekati kedaluwarsa. Anjuran belanjanya tidak akan pernah berubah menjadi pesanan otomatis.
+Orang yang memasak mi tengah malam itu tidak bersalah. Ia lapar, dan daftar di kulkas tidak dibuat untuk orang yang lapar pada pukul sebelas.
 
-Bagian "kurangi saat memasak" adalah yang paling kami khawatirkan, karena di situlah banyak orang berhenti. Pedaree belum dibuka untuk umum, dan kami ingin tahu dulu cara Anda. Kalau pernah mencatat isi dapur lalu berhenti, ceritakan pada hari keberapa dan apa yang terjadi hari itu.
+Dari situ kami belajar bahwa catatan dapur gagal ketika meminta orang berubah terlalu banyak. ChefGenie sedang bergulat dengan soal yang sama saat merancang Pedaree. Di atas kertas alurnya mudah: masukkan bahan sesudah belanja, kurangi saat memasak, lalu terima pengingat. Anjuran belanjanya tidak akan pernah berubah menjadi pesanan otomatis. Bagian "kurangi saat memasak" adalah yang paling kami khawatirkan.
+
+Pedaree belum dibuka karena pertanyaan itu memang belum selesai. Orang yang pernah mencatat lalu berhenti mungkin memegang petunjuk terbaiknya. Pada hari keberapa Anda berhenti, dan apa yang sedang terjadi di dapur hari itu? Cerita gagal seperti ini lebih banyak mengajari kami daripada daftar yang selalu rapi.

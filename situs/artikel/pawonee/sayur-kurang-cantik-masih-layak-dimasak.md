@@ -109,8 +109,10 @@ Kalau Anda memasak untuk bayi, ibu hamil, orang lanjut usia, atau orang yang sed
 
 Bagi siapa pun, jangan mencicipi bahan yang meragukan untuk memastikan. Kalau Anda sudah berdiri lama di depan tempat sampah sambil menimbang-nimbang, buang saja.
 
-## Yang sedang kami siapkan
+## Keranjang di sudut itu layak dibicarakan
 
-Pawonee, asisten memasak dari ChefGenie, dirancang untuk mengutamakan bahan yang hampir kedaluwarsa dan bahan grade 2. Tahap awalnya disiapkan dengan 12 resep untuk bahan seperti ini. Pawonee belum dibuka untuk umum, dan keputusan layak atau tidaknya bahan tetap perlu Anda ambil dengan melihat langsung.
+Tomat penyok di sudut lapak sudah melewati perjalanan panjang. Petaninya sudah merawat, pedagangnya sudah mengangkut, lalu nasibnya ditentukan dalam dua detik oleh penampilannya.
 
-Lain kali melewati keranjang sortiran, berhentilah sebentar. Balik tomatnya, tekan pelan, dan bayangkan sambalnya. Kalau ketiganya cocok, bawa pulang.
+Mengapa barang yang masih baik begitu mudah ditolak? Mungkin pembeli tidak tahu cara membedakannya. Mungkin pedagang tidak sempat menjelaskan. ChefGenie mengajak kedua sisi membicarakannya, dan memilih dapur sebagai titik masuk. Pawonee dirancang mengutamakan bahan yang hampir kedaluwarsa dan bahan grade 2, dimulai dengan 12 resep.
+
+Asisten itu belum bisa dipakai, dan mata serta hidung Anda tetap penentu akhirnya. Tetapi percakapannya bisa terjadi di lapak mana saja. Tanyakan kepada pedagang, "Ini jelek rupanya saja, atau sudah rusak?" Jawabannya mungkin menyelamatkan satu kilo tomat, sekaligus sedikit penghasilannya.

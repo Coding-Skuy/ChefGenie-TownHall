@@ -101,6 +101,8 @@ Belilah ikan, tahu, dan sayur daun hanya untuk sekali masak, lalu masak segera s
 
 Saat menitip, Anda menyerahkan urusan melihat dan mencium ini kepada pedagang. Itulah sebabnya pedagangnya perlu orang yang Anda percaya. Sebutkan keinginan Anda dengan jelas, misalnya "tomat untuk tiga hari lagi", lalu periksa barangnya saat diterima.
 
-TitipO sedang kami siapkan dengan pegangan itu: pembeli memilih sendiri pedagangnya, dan setiap pedagang diperiksa sebelum boleh menerima titipan. Layanan ini belum dibuka.
+## Beberapa detik di depan gerobak
 
-Untuk besok pagi, coba satu hal saja. Buka sedikit ikatan bayamnya dan lihat bagian tengahnya sebelum membayar.
+Pedagang yang baik biasanya senang ditanya. Ia tahu ikan mana yang datang pagi ini dan tempe mana yang sebaiknya dimasak hari ini. Pembeli yang tahu apa yang diperiksa membuat obrolan singkat itu lebih berisi.
+
+Bisakah kepercayaan semacam ini bertahan ketika belanja dilakukan lewat titipan? Itu pertanyaan yang ChefGenie bawa saat merancang TitipO. Pegangan kami sejauh ini ada dua: pembeli memilih sendiri pedagangnya, dan setiap pedagang diperiksa sebelum boleh menerima titipan. Apakah dua hal itu cukup, kami belum bisa memastikan. TitipO belum dibuka, dan pengalaman di depan gerobak seperti milik Anda yang akan menguji jawabannya.

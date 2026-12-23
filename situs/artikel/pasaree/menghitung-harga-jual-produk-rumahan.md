@@ -126,10 +126,10 @@ Dengan harga Rp28.000 dan bagian warung 20 persen, Anda menerima Rp22.400. Untun
 
 Hitung ulang ketika harga bahan utama berubah cukup besar, kemasan diganti, atau tempat berjualan mengubah potongannya. Kalau cabai contoh kita naik sehingga biaya bahan bertambah Rp57.000, modal per botol naik Rp3.000. Pada harga lama, lebih dari separuh untung Anda hilang.
 
-## Potongan di Pasaree
+## Setelah tahu angkanya, lalu apa?
 
-Pasaree adalah pasar digital yang sedang kami siapkan dan belum dibuka. Pendapatannya direncanakan dari komisi penjualan, tetapi besarnya belum ditetapkan. Angka 8 persen di tulisan ini hanya contoh hitungan.
+Teka-teki di awal terjawab. Sambalnya laku, tetapi uang belanja cabai terasa kurang karena ada biaya yang selama ini dibayar diam-diam oleh pembuatnya.
 
-Di mana pun Anda berjualan, kalau ada komisi murah untuk lapak baru, tetaplah menghitung harga dengan komisi normal. Dengan begitu, harga tidak perlu naik mendadak saat masa promonya habis.
+Mengetahui angka itu kadang tidak enak. Harga harus naik, padahal pembeli terbiasa dengan harga lama. Komisi harus dimasukkan, padahal untungnya sudah tipis. ChefGenie membuka pembicaraannya dari titik ini: berapa potongan yang masih wajar bagi pembuat sambal rumahan? Pasaree direncanakan hidup dari komisi penjualan, dan besarnya belum ditetapkan. Angka 8 persen tadi hanya contoh hitungan.
 
-Untuk hari ini, ambil satu produk yang paling laku dan isi tabel pada Langkah 1. Kalau ada angka yang belum Anda ketahui, mulailah mencatatnya saat belanja berikutnya.
+Kami lebih suka mendengar hitungan seperti milik Anda sebelum menentukan angka dan membuka layanannya. Sampai saat itu, satu pegangan berlaku di mana pun Anda berjualan: hitung dengan komisi normal, bukan komisi promo. Pemilik lapak yang tahu batasnya bisa ikut berunding, tidak hanya menerima.

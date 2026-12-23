@@ -96,8 +96,10 @@ Kebiasaan ini membantu karena keputusan terberat sudah selesai sebelum pagi yang
 
 Kalau di rumah ada anak yang sudah besar, ajak bergantian memilih. Tawarkan dua masakan dari bahan yang sama, misalnya terong balado atau terong kecap. Pilihannya tetap ada, bahannya tetap terpakai.
 
-## Yang sedang kami siapkan
+## Pertanyaan kecil yang tidak perlu dijawab sendirian
 
-Pawonee dirancang untuk menyarankan masakan dari bahan yang tersedia, dengan mendahulukan yang harus segera dipakai. Resep yang memuat alergi atau pantangan keluarga dirancang agar tidak ditampilkan. Tahap awalnya dimulai dari 12 resep, dengan paling banyak lima saran setiap kali.
+"Masak apa hari ini?" akan datang lagi besok. Biasanya pertanyaan itu jatuh kepada orang yang sama, yang juga harus mengingat isi kulkas, sisa uang, dan siapa yang tidak suka terong.
 
-Pawonee belum dibuka untuk umum. Sambil menunggu, selembar kertas di pintu kulkas sudah bisa mengerjakan sebagian tugasnya. Coba mulai malam ini, dengan satu bahan saja.
+Kami di ChefGenie melihatnya sebagai urusan serumah. Kalau isi dapur terlihat oleh semua orang, anak bisa mengusulkan, yang pulang lebih dulu bisa memulai, dan bahan yang hampir layu punya lebih banyak pembela. Dari pemikiran itu Pawonee dirancang: menyarankan masakan dari bahan yang ada, mendahulukan yang harus segera dipakai, dan tidak menampilkan resep yang memuat alergi atau pantangan keluarga.
+
+Rancangan awalnya sederhana, 12 resep dengan paling banyak lima saran sekali tampil, dan belum dibuka untuk umum. Selembar kertas di pintu kulkas sudah cukup untuk menguji gagasannya. Tulis bahan yang paling cepat layu, lalu lihat siapa yang pertama kali mengusulkan masakan.

@@ -127,8 +127,10 @@ Porsi sisa jangan dijual lagi keesokan harinya sebagai masakan baru. Kesehatan p
 - **Mengikuti harga tetangga.** Mereka mungkin tidak membayar sewa atau memakai potongan ayam yang berbeda.
 - **Lupa makan sendiri.** Lauk yang dimakan keluarga tetap keluar dari modal. Catat sebagai belanja rumah.
 
-## Yang sedang kami siapkan
+## Warung ramai seharusnya terasa di laci
 
-Pawonee juga disiapkan untuk pelaku usaha kuliner kecil, terutama dalam memilih menu dan takaran yang hemat bahan. Tahap awalnya dibatasi sampai delapan porsi. Hitungan modal per porsi seperti di atas belum masuk tahap itu dan belum dijadwalkan, jadi buku catatan masih menjadi alat terbaik.
+Setelah gas, upah, dan porsi sisa ikut dihitung, laci yang tidak bertambah tadi mulai masuk akal. Namun, satu pertanyaan tetap berat: kalau modal naik, apakah harga harus ikut naik, porsinya dikecilkan, atau untungnya direlakan?
 
-Mulailah dengan satu menu yang paling laris. Catat selama tujuh hari: belanja, porsi yang dimasak, dan porsi yang terjual. Dari tiga catatan itu, Anda sudah bisa mengetahui modal sebenarnya.
+Setiap warung menjawabnya sendiri-sendiri, sambil melirik harga sebelah. ChefGenie ingin hitungan seperti ini lebih sering dibuka bersama, karena dua warung yang bertetangga mungkin sedang memikul masalah yang sama. Pawonee juga disiapkan untuk usaha kuliner kecil, terutama dalam memilih menu dan takaran yang hemat bahan.
+
+Jujur saja, tahap awalnya baru sampai delapan porsi. Hitungan modal per porsi belum termasuk dan belum dijadwalkan. Untuk urusan ini, buku catatan Anda selangkah di depan kami. Catatan tujuh hari dari satu menu terlaris akan lebih berguna bagi obrolan antarwarung daripada tebakan siapa pun.

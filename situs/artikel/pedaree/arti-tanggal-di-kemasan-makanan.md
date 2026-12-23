@@ -98,8 +98,10 @@ Kalau menemukan barang lewat tanggal di rak, beri tahu petugas toko. Orang berik
 
 Tulisan ini panduan umum untuk di rumah. Bila Anda memproduksi makanan dan perlu menulis label, periksa aturan label pangan yang berlaku di BPOM, karena ketentuannya lebih rinci dan dapat berubah.
 
-## Tanggal yang diingatkan, sedang kami siapkan
+## Dari deretan angka ke keputusan di dapur
 
-Membaca tanggal hanya berguna kalau Anda mengingatnya pada waktu yang tepat. Pedaree dirancang untuk menyimpan tanggal kedaluwarsa bahan di dapur, lalu memberi kabar sebelum tanggal itu tiba. Layanannya belum dibuka untuk umum. Keputusan memakai atau membuang tetap ada pada Anda, setelah melihat keadaan bahannya.
+Sekarang 140326 tidak lagi terlihat seperti sandi. Masalahnya berpindah: siapa yang masih ingat angka itu tiga bulan kemudian, ketika biskuitnya sudah terselip di belakang kaleng?
 
-Untuk sekarang, ambil tiga kemasan dari rak Anda. Kalau Anda bisa menunjukkan tanggal kedaluwarsa di ketiganya, separuh pekerjaan sudah selesai.
+Label dibuat oleh pabrik, dibaca di toko, lalu dilupakan di rumah. Rantai itu putus di bagian terakhir. ChefGenie ingin membahas bagian yang jarang disentuh ini, yaitu bagaimana informasi di kemasan tetap berguna sampai makanannya habis. Salah satu gagasannya adalah Pedaree, yang dirancang menyimpan tanggal kedaluwarsa bahan dapur dan memberi kabar sebelum harinya tiba.
+
+Gagasan itu masih dikerjakan dan belum dibuka. Pengingat pun tidak akan memutuskan untuk Anda, karena keadaan bahan tetap harus dilihat langsung. Pertanyaan yang bisa dijawab malam ini cukup sederhana: di antara semua orang di rumah, siapa yang tahu apa yang paling cepat kedaluwarsa di rak?

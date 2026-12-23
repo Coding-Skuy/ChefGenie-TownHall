@@ -114,8 +114,10 @@ Catat biaya, berat panen, dan keadaan tanah setelah hujan. Dalam satu musim, per
 
 Sambil berjalan, kurangi kebiasaan yang membuat tanah kembali lelah. Jangan membakar jerami sehat, jangan membiarkan tanah telanjang terlalu lama, dan hindari mengolahnya saat sangat basah.
 
-## Biaya tanah ikut masuk harga panen
+## Siapa yang membayar masa istirahat tanah?
 
-Kompos, kapur, dan masa istirahat lahan adalah biaya. Kalau harga jual tidak menutupnya, perawatan tanah akan selalu ditunda. Itu sebabnya Lumbung, layanan hasil panen yang sedang kami siapkan, ingin membantu petani melihat biaya tanam sebelum menentukan harga. Layanan ini belum dibuka untuk umum.
+Kita sudah melihat caranya: periksa, beri kompos, atur giliran tanam. Banyak petani sebenarnya sudah tahu. Yang membuatnya tertunda sering kali uang. Tanah butuh waktu untuk pulih, sedangkan cicilan tetap datang tiap bulan.
 
-Minggu ini, gali satu lubang di petak terbaik dan satu di petak terburuk. Letakkan tanahnya berdampingan. Perbedaan yang Anda lihat adalah catatan pertama untuk memulihkannya.
+Di titik itu, perawatan tanah berubah menjadi persoalan harga panen. Kalau harga jual tidak pernah memasukkan kompos, kapur, dan masa istirahat lahan, tanahnya yang diam-diam menanggung kekurangannya.
+
+ChefGenie mengangkat hal ini supaya pembicaraan tentang harga tidak berhenti di hari panen. Dalam rancangan Lumbung, petani lebih dulu melihat biaya tanamnya, baru membicarakan harga. Rancangan itu belum menjadi layanan yang bisa dipakai. Pertanyaannya sudah pantas diajukan kepada siapa pun yang makan dari hasil kebun: berapa harga yang cukup agar tanahnya masih subur sepuluh tahun lagi?

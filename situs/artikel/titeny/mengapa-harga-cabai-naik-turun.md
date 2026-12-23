@@ -106,8 +106,10 @@ Tabel ini hanya pembuka penyelidikan. Dua sebab bisa terjadi sekaligus.
 
 Tidak satu pun langkah ini menghapus naik turunnya harga. Gunanya untuk mengecilkan akibatnya bagi Anda.
 
-## Bagian yang sedang disiapkan Titeny
+## Pembeli dan petani mengeluh bergantian
 
-Titeny dirancang untuk membaca harga, perkiraan panen, dan permintaan secara berdampingan, termasuk untuk cabai merah dan cabai rawit pada tahap awal. Harapannya, tanda kelebihan atau kekurangan pasokan bisa terlihat lebih dini. Layanan ini belum dibuka, dan ketepatannya masih harus dibuktikan di lapangan.
+Bulan ini pembeli, beberapa bulan lagi petani. Keduanya mengeluhkan ayunan yang sama dari ujung yang berbeda, tetapi hampir tidak pernah pada waktu yang sama. Mungkin itu sebabnya keduanya jarang merasa sedang menghadapi satu masalah.
 
-Lain kali harga cabai melonjak, mulailah dengan satu pertanyaan: apa yang terjadi di kebun beberapa bulan yang lalu?
+Kalau petani tahu berapa banyak orang yang sedang menanam, dan pembeli tahu apa yang terjadi di kebun, ayunannya bisa lebih cepat terbaca. ChefGenie mencoba mempertemukan dua kabar itu. Titeny dirancang membaca harga, perkiraan panen, dan permintaan secara berdampingan, dengan cabai merah dan cabai rawit termasuk yang didahulukan.
+
+Kami tidak menjanjikan harga yang tenang. Titeny belum dibuka, dan ketepatannya masih harus dibuktikan di lapangan. Yang ingin kami ubah lebih dulu adalah pertanyaannya. Saat harga melonjak, "siapa yang bermain?" bisa diganti dengan "apa yang terjadi di kebun tiga bulan lalu?"

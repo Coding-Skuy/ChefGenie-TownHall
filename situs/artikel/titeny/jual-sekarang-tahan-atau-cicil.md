@@ -111,8 +111,10 @@ Harga cukup naik sekitar 8 persen supaya impas. Lebih ringan daripada cabai tadi
 4. **Tidak menentukan batas berhenti.** Tulis sebelumnya, misalnya "Jumat dijual, berapa pun harganya."
 5. **Hanya menghitung harapan terbaik.** Selalu isi baris harga turun.
 
-## Yang sedang dirancang di Titeny
+## Menjawab teman yang berkata "tahan dulu"
 
-Titeny dirancang untuk memberi perkiraan harga sampai tujuh hari ke depan beserta rentangnya. Anda bisa memakai batas bawahnya untuk mengisi baris harga turun, lalu membandingkannya dengan harga impas. Layanan ini masih disiapkan dan belum dibuka.
+Teman Anda mungkin benar. Harganya bisa saja naik. Sekarang Anda bisa menjawabnya dengan pertanyaan yang lebih tajam: naik berapa, setelah susut berapa, dan bagaimana dengan cicilan yang jatuh tempo besok?
 
-Rumusnya tidak perlu menunggu. Pada petikan berikutnya, sisihkan 5 kilogram untuk uji simpan. Angka susut dari gudang Anda sendiri lebih berguna daripada contoh mana pun di tulisan ini.
+Keputusan menjual sering diambil sendirian, di pinggir kebun, dengan pembeli yang menunggu jawaban. Suasana itu yang coba diubah ChefGenie. Harapannya, petani datang ke percakapan dengan hitungan di tangan, dan pembeli pun paham mengapa harganya sekian. Titeny dirancang membantu dengan perkiraan harga sampai tujuh hari beserta rentangnya, sehingga baris "harga turun" di tabel tadi punya isi yang lebih berdasar.
+
+Perkiraan itu belum bisa Anda pakai, karena layanannya masih disiapkan. Rumusnya sudah bisa. Sisihkan 5 kilogram pada petikan berikutnya untuk uji simpan, lalu bandingkan susutnya dengan milik teman yang menyuruh menahan tadi.

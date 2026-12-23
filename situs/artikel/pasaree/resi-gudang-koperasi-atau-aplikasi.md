@@ -93,11 +93,13 @@ Sebelum ikut salah satunya, empat pertanyaan ini bisa membantu:
 3. Kalau barang rusak atau harganya turun, siapa yang menanggung?
 4. Apakah catatan harga dan potongannya boleh saya lihat?
 
-## Pelajaran untuk Pasaree
+## Usulan keempat: belajar dari tiga yang pertama
 
-Pasaree sedang disiapkan sebagai pasar digital, jadi pelajaran TaniHub berlaku juga untuk kami. Rancangannya memulai dari jangkauan antar yang terbatas, mengikuti perjalanan milik Lumbung. Ongkos kirim ditulis terpisah supaya biayanya terlihat. Apakah itu cukup? Kami belum tahu, karena layanannya belum dibuka dan belum teruji.
+Lain kali harga panen jatuh, usulannya mungkin tetap sama: gudang, koperasi, aplikasi. Setelah melihat jejak ketiganya, saya lebih tertarik pada pertanyaan yang menyertainya. Siapa yang mengurus? Siapa yang menanggung kalau gagal? Apakah petani ikut memutuskan?
 
-Kalau tiga solusi ini bergantung pada orang yang menjalankannya, adakah tempat yang sudah berhasil? Bagian terakhir pergi ke Jepang, Thailand, Amerika, dan Kalimantan.
+ChefGenie juga harus menjawabnya, karena Pasaree sedang disiapkan sebagai pasar digital. Pelajaran TaniHub berlaku untuk kami. Jangkauan antarnya dirancang terbatas dulu, mengikuti perjalanan milik Lumbung, dan ongkos kirim ditulis terpisah supaya kelihatan. Apakah itu cukup? Kami belum tahu. Layanannya belum dibuka dan belum teruji, jadi rancangannya masih boleh dibantah.
+
+Kalau semuanya bergantung pada orang yang menjalankan, adakah tempat yang sudah berhasil? Bagian terakhir pergi ke Jepang, Thailand, Amerika, dan Kalimantan.
 
 ## Sumber utama
 

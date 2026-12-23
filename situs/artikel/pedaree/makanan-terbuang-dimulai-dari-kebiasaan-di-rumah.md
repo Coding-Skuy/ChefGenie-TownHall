@@ -101,8 +101,10 @@ Sering kali satu orang memasak, orang lain berbelanja, dan semua orang makan. Pe
 
 Coba sepakati satu kebiasaan kecil bersama, seperti memberi kabar sebelum sore kalau tidak makan di rumah. Pesan singkat itu bisa mencegah satu porsi terbuang tanpa biaya apa pun. Untuk acara keluarga, tanyakan jumlah tamu sehari sebelumnya dan siapkan wadah bagi yang ingin membawa pulang.
 
-## Bagian yang ingin dibantu Pedaree
+## Mengganti rasa bersalah dengan obrolan
 
-Dua penyebab tadi, yaitu belanja tanpa tahu isi dapur dan bahan yang terlupa, menjadi alasan Pedaree dirancang. Layanan ini kami siapkan untuk menunjukkan apa yang masih ada dan mengingatkan bahan yang perlu didahulukan. Pedaree belum dibuka, dan kami belum memiliki hasil yang bisa diklaim.
+Bayam yang menghitam dan opor yang tidak habis sering berakhir dengan teguran, atau rasa bersalah yang disimpan sendiri. Keduanya jarang mengubah minggu berikutnya.
 
-Kertas di dekat tempat sampah tetap menjadi awal yang baik. Setelah tujuh hari, Anda akan tahu satu hal yang tidak bisa dijawab statistik mana pun: apa yang paling sering terbuang di rumah Anda sendiri.
+Catatan tujuh hari memberi bahan bicara yang lebih baik. Keluarga bisa melihat bahwa penyebabnya mungkin belanja tanpa tahu isi dapur, atau bahan yang terlupa di belakang. Dua penyebab itulah yang sedang ChefGenie coba urai lewat Pedaree. Rancangannya menunjukkan apa yang masih ada dan mengingatkan bahan yang perlu didahulukan.
+
+Kami belum punya hasil yang bisa diklaim, karena Pedaree belum dibuka. Kami juga tidak yakin satu alat bisa menyelesaikan kebiasaan serumah. Karena itu, kami memulainya dari pertanyaan yang tidak bisa dijawab statistik mana pun: apa yang paling sering terbuang di rumah Anda, dan apa kata orang serumah tentang sebabnya?

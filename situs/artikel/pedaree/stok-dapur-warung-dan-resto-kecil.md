@@ -125,8 +125,10 @@ Bahan yang sudah tidak layak tidak boleh diolah kembali demi menurunkan angka te
 
 **Harga lama terus dipakai.** Harga cabai mudah berubah. Perbarui harga di catatan sesuai nota terakhir.
 
-## Posisi Pedaree saat ini
+## Pukul 11.30, besok
 
-Pedaree dirancang untuk rumah tangga serta resto dan usaha makanan. Namun tahap awalnya kami siapkan untuk rumah tangga, dan fitur dapur usaha belum memiliki jadwal. Jadi, jangan menunggu kami untuk mulai menghitung.
+Antrean yang sama akan datang lagi besok. Bedanya, sekarang ada angka minimum untuk telur, ada kartu stok, dan kangkung yang menguning sudah punya nilai rupiah.
 
-Buku tulis sudah memadai. Pilih satu bahan yang paling sering habis mendadak, hitung stok minimumnya malam ini, lalu tempel angkanya di tempat bahan itu disimpan.
+Angka itu baru bekerja kalau juru masak, pelayan, dan orang yang berbelanja melihat hal yang sama. Di banyak dapur kecil, ketiganya hanya bertemu saat sudah repot. Persoalan sunyi seperti ini sengaja kami angkat di ChefGenie, karena kerugian warung sering tersembunyi di antara orang-orang yang sama-sama bekerja keras.
+
+Kami belum bisa menawarkan alat untuk dapur usaha. Pedaree memang dirancang juga untuk resto, tetapi tahap awalnya untuk rumah tangga, belum dibuka, dan fitur dapur usahanya belum memiliki jadwal. Pengalaman warung akan menentukan apakah fitur itu nanti berguna atau hanya menambah pekerjaan. Jadi, percakapan lima menit sebelum warung buka tetap menjadi langkah yang paling masuk akal.

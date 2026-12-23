@@ -95,8 +95,10 @@ Kesalahan kedua adalah memindahkan isi ke stoples cantik, lalu membuang bungkusn
 
 Kesalahan ketiga adalah hanya satu orang yang tahu aturannya. Beri tahu anggota keluarga lain dengan kalimat pendek: ambil dari depan, taruh dari belakang.
 
-## Yang sedang kami siapkan
+## Yang terdorong ke belakang
 
-Pedaree dirancang untuk mencatat apa yang ada di dapur dan menyarankan bahan yang paling cepat kedaluwarsa agar dipakai lebih dulu. Ada juga pengingat sebelum bahan habis atau kedaluwarsa. Tahap awalnya untuk dapur rumah tangga, sedangkan dapur resto menyusul. Pedaree belum dibuka untuk umum.
+Barang lama di belakang rak tidak hilang karena kita ceroboh. Rak, kulkas, dan kebiasaan belanja kita memang membuat yang baru selalu terlihat lebih dulu.
 
-Sambil menunggu, spidol dan satu rak sudah cukup. Malam ini, coba tarik barang yang paling belakang dan baca tanggalnya.
+Kalau penyebabnya ada pada susunan, penyelesaiannya juga bisa dirancang bersama. Toko sudah lama mengatur giliran barangnya. Mengapa di rumah hal ini hanya diingat oleh satu orang? ChefGenie membawa pertanyaan itu ke Pedaree, yang dirancang mencatat isi dapur, menyarankan bahan yang paling cepat kedaluwarsa, dan mengingatkan sebelum bahannya habis atau lewat tanggal. Dapur rumah didahulukan, dapur resto menyusul.
+
+Selama Pedaree belum dibuka, spidol dan satu rak sudah cukup untuk mencoba. Tarik barang yang paling belakang, baca tanggalnya, lalu ceritakan temuannya di meja makan. Biasanya semua orang punya cerita tentang kaleng yang terlupa.

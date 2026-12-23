@@ -111,8 +111,10 @@ Nomor lima sebaiknya diputuskan saat tenang. Di depan pembeli yang sudah membawa
 
 Lalu, kapan perasaan boleh menang? Boleh saja, selama akibatnya sudah dilihat. Petani bisa memilih harga sedikit lebih rendah untuk pelanggan setia, atau bertahan di harga tinggi karena yakin mutunya. Setelah hitungannya terbuka, pilihan itu menjadi risiko yang diambil dengan sadar.
 
-## Peran Titeny yang kami bayangkan
+## Sebelum berkata "itu hanya gengsi"
 
-Titeny sedang kami siapkan untuk mendampingi langkah ini: memperlihatkan perkiraan harga, rentang, dan risiko bila harga dipasang rendah, sedang, atau tinggi. Petani tetap memegang keputusan terakhir. Layanannya belum dibuka, dan cara kerjanya masih bisa berubah.
+Petani yang memasang harga tinggi di awal tulisan ini mungkin punya alasan yang tidak pernah ia ceritakan. Mungkin juga hitungannya memang keliru. Selama tidak ada yang bertanya, kita tidak akan pernah tahu.
 
-Untuk panen terdekat, lembar lima pertanyaan di atas bisa disalin ke buku tulis. Ajak anggota keluarga mengisinya bersama, karena merekalah yang ikut menanggung hasilnya.
+ChefGenie memberi tempat bagi pertanyaan itu, supaya harga bisa dibahas tanpa merendahkan orangnya. Utang pupuk, tanaman yang disulam, dan keyakinan pada mutu semuanya layak masuk pembicaraan, berdampingan dengan harga pasar. Titeny kami bayangkan sebagai teman menimbang: ia memperlihatkan perkiraan harga, rentang, dan risiko bila harga dipasang rendah, sedang, atau tinggi. Keputusan terakhir tetap di tangan petani.
+
+Cara kerjanya masih bisa berubah karena belum dibuka. Lembar lima pertanyaan tadi tidak perlu menunggu. Isilah bersama keluarga, sebab merekalah yang ikut menanggung hasilnya.

@@ -107,8 +107,10 @@ Kalau semua petunjuk ini terasa banyak, kerjakan menurut urutan bahaya. Masukkan
 
 Beri tanggal pada wadah yang isinya tidak mudah dikenali, terutama bumbu halus dan bahan beku.
 
-## Hubungannya dengan Pedaree
+## Kulkas penuh, lalu siapa yang tahu isinya?
 
-Pedaree sedang kami siapkan untuk mencatat bahan beserta tempat simpan dan tanggalnya. Satuan dapur seperti ikat dan siung dirancang agar bisa langsung dipakai. Tahap awalnya untuk rumah tangga, dan belum dibuka untuk umum.
+Belanjaan di meja tadi sudah menemukan tempatnya. Tempe tidak ditumpuk, cabai kering, santan tahu gilirannya. Tantangan berikutnya muncul tiga hari kemudian, saat orang lain membuka kulkas dan tidak tahu mana yang harus dipakai dulu.
 
-Panduan tadi tetap berjalan tanpa itu semua. Mulailah dari bahan yang paling sering Anda buang, lalu perbaiki satu tempat simpannya dulu.
+Pengetahuan menyimpan sering melekat pada satu orang. Kalau ia sedang pergi, aturannya ikut pergi. ChefGenie ingin pengetahuan itu dibagikan, baik antaranggota keluarga maupun antarrumah, karena dapur di pesisir dan di pegunungan tentu punya kebiasaan yang berbeda. Pedaree disiapkan untuk mencatat bahan beserta tempat simpan dan tanggalnya, memakai satuan dapur seperti ikat dan siung.
+
+Pedaree belum dibuka, dan dimulai dari rumah tangga lebih dulu. Ringkasan di pintu kulkas sudah bisa membuka percakapannya. Biarkan orang rumah menambahkan caranya, termasuk yang tidak ada di tulisan ini.

@@ -91,11 +91,13 @@ Memutus hubungan mendadak bisa berbahaya. Orang yang sama mungkin satu-satunya y
 
 Mengurangi pinjaman sedikit demi sedikit juga membantu. Kalau musim ini meminjam Rp3.000.000, coba musim depan Rp2.500.000. Selisih kecil itu bisa datang dari tabungan bersama, yang akan kita bahas di bagian terakhir.
 
-## Yang ingin dicoba Lumbung
+## Yang perlu dibicarakan sebelum bicara harga
 
-Lumbung sedang disiapkan sebagai jalur jual tambahan, dengan papan harga yang terbuka. Pinjaman modal tidak termasuk dalam rencananya, dan layanannya belum dibuka. Jadi, Lumbung belum menjawab persoalan modal di tulisan ini. Saya merasa hal itu perlu dikatakan terus terang.
+Tadinya saya kira petani cukup diberi pembeli yang lebih banyak. Sekarang saya ragu. Untuk apa sepuluh pembeli, kalau panennya sudah dijanjikan kepada satu orang sejak pupuk dibeli?
 
-Ada petani yang punya cara lain mendapat uang tunai tanpa menjanjikan panennya. Alatnya sedang menganggur di gudang. Ceritanya ada di bagian ketiga.
+Keraguan ini penting bagi ChefGenie. Lumbung sedang disiapkan sebagai jalur jual tambahan dengan harga yang terbuka, tetapi pinjaman modal tidak ada dalam rencananya. Artinya, rancangan itu belum menyentuh ikatan yang kita bahas di sini. Lebih baik hal itu diakui sekarang, lalu dicari jalan keluarnya bersama petani, pemberi pinjaman, dan koperasi, daripada membuka layanan yang tidak bisa dipakai oleh orang yang paling membutuhkannya.
+
+Sebagian petani ternyata sudah menemukan cara mendapat uang tunai tanpa menjanjikan panen. Alatnya sedang menganggur di gudang. Ceritanya ada di bagian ketiga.
 
 ## Sumber utama
 

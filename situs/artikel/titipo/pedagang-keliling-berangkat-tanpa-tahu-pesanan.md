@@ -85,8 +85,10 @@ Belanja harian menyangkut selera dan rasa percaya. Ada pedagang yang hafal tingk
 
 Karena itu, TitipO kami rancang agar pembeli memilih sendiri pedagangnya. Teknologi membantu mencatat dan menyarankan, tetapi tidak pernah memesan atas nama Anda.
 
-## Yang sedang kami siapkan
+## Satu kabar sebelum gelap berganti pagi
 
-Pada tahap awal, titipan ditulis paling lambat pukul 20.00, lalu diantar keesokan paginya antara pukul 06.00 dan 08.00. Barangnya berasal dari Lumbung, dan pedagangnya berada di sekitar rumah pembeli. Setiap pedagang diperiksa dulu sebelum bisa menerima titipan.
+Pedagang menebak isi gerobak pada dini hari. Pada malam sebelumnya, beberapa rumah di jalurnya sebenarnya sudah tahu akan memasak apa. Dua pengetahuan itu hanya terpisah beberapa gang dan beberapa jam.
 
-TitipO belum dibuka untuk umum, jadi rencana ini masih bisa berubah. Kami juga belum punya hasil yang bisa ditunjukkan. Bagaimana cara Anda menitip belanja selama ini, dan bagian mana yang paling sering kacau? Cerita Anda akan membantu kami merancangnya.
+ChefGenie berangkat dari jarak yang kecil itu. Lewat TitipO, titipan dirancang ditulis paling lambat pukul 20.00, lalu diantar keesokan paginya antara pukul 06.00 dan 08.00. Barangnya berasal dari Lumbung, dan setiap pedagang diperiksa dulu sebelum menerima titipan.
+
+Rencananya terdengar rapi, dan karena itu kami curiga ada yang terlewat. Bagaimana kalau pembeli batal? Bagaimana dengan pedagang yang tidak nyaman memakai ponsel? TitipO belum dibuka dan masih bisa berubah. Kami ingin jawaban atas pertanyaan seperti ini datang dari orang yang mendorong gerobaknya dan orang yang menunggu di pagar.

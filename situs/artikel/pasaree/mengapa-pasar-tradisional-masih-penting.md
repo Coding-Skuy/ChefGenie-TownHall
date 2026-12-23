@@ -86,8 +86,10 @@ Bawa uang pas dan tas sendiri. Tawar dengan wajar. Kalau sebuah kios melayani de
 
 Kalau ada masalah pada lorong, sampah, atau penerangan, sampaikan kepada pengelola pasar. Pedagang sering sudah mengeluhkannya. Suara pembeli bisa menambah bobotnya.
 
-## Tempat Pasaree dalam cerita ini
+## Mencari jalan tanpa kehilangan "besok ya, Bu"
 
-Pasaree sedang kami siapkan sebagai pasar digital, termasuk untuk pedagang pasar tradisional. Tujuannya memberi etalase tambahan agar mereka bisa dijangkau pembeli di luar pasar.
+Kalimat "Kurangnya besok ya, Bu" tidak punya tombol di aplikasi mana pun. Ia hidup karena penjual dan pembeli saling mengenal. Jadi, ketika orang mengusulkan agar pedagang pasar pindah ke ponsel, ada yang perlu ditanyakan dulu: bagian mana yang tertolong, dan bagian mana yang bisa hilang?
 
-Ada batas yang perlu kami sampaikan. Tahap awalnya diutamakan untuk produsen lokal. Alur khusus untuk kios pasar belum dirancang dan belum dijadwalkan. Etalase digital juga tidak akan memperbaiki atap bocor atau lorong yang tergenang. Pekerjaan itu tetap membutuhkan pengelola pasar dan pemerintah.
+ChefGenie mencoba membicarakan keduanya sekaligus. Pasaree disiapkan sebagai etalase tambahan agar pedagang bisa dijangkau pembeli di luar pasar. Namun, tahap awalnya mengutamakan produsen lokal. Alur untuk kios pasar belum dirancang dan belum dijadwalkan, karena kami tidak ingin menebak kebutuhan orang yang belum kami dengar.
+
+Atap bocor dan lorong tergenang tetap memerlukan pengelola pasar dan pemerintah. Pembeli yang ikut bersuara, pedagang yang ikut merancang, dan pengelola yang mau mendengar mungkin terdengar lambat. Pasar sendiri tumbuh dengan cara seperti itu.

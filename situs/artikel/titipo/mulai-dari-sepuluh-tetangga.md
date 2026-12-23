@@ -85,17 +85,13 @@ Kalau ingin mencoba, pertemuan pertama cukup menyepakati ini:
 
 Bacakan catatan kasnya setiap bertemu. Kebiasaan kecil ini mencegah banyak prasangka.
 
-## Hubungannya dengan TitipO
+## Kembali ke teras
 
-TitipO sedang disiapkan untuk urusan yang berbeda, yaitu titip belanja lewat pedagang keliling yang dipilih sendiri oleh pembelinya. TitipO tidak menyediakan simpan pinjam, dan layanannya belum dibuka. Seri ini ditutup di sini karena dasarnya sama: orang lebih mudah bekerja sama dengan orang yang sudah dikenalnya.
+Saya memulai seri ini dari pertanyaan soal menjual panen, dan berakhir pada soal kepercayaan. Petani butuh modal yang tidak merampas haknya memilih pembeli, tempat menyimpan gabah, dan teman untuk menawar bersama. Tidak satu pun bisa ia bangun sendirian.
 
-## Mulai dari yang kecil
+Enam bagian ini juga tidak memberi satu jawaban yang bisa disalin. Yang ingin saya bawa lewat ChefGenie adalah ruang untuk membicarakannya dengan jujur, termasuk mengakui bagian yang belum kami sentuh. TitipO, misalnya, hanya disiapkan untuk titip belanja lewat pedagang keliling pilihan pembeli. Ia tidak menyediakan simpan pinjam dan belum dibuka. Yang sama hanya dasarnya: orang lebih mudah bekerja sama dengan orang yang sudah dikenalnya.
 
-Saya memulai dari pertanyaan soal menjual panen, dan berakhir pada soal kepercayaan. Petani butuh modal yang tidak merampas haknya memilih pembeli, tempat menyimpan gabah, dan teman untuk menawar bersama.
-
-Tidak perlu menunggu lembaga besar. Sepuluh petani yang mau menabung bersama, mencatat dengan jujur, dan menepati janji sudah merupakan awal yang baik.
-
-Kalau di desamu sudah ada yang mencoba, ceritakan. Apa yang berhasil, dan apa yang membuatnya berhenti?
+Jadi, bayangkan lagi sepuluh orang di teras itu, dengan Rp50.000 masing-masing dan satu buku catatan. Belum ada gedung, belum ada papan nama. Mungkin percakapan pertama mereka lebih penting daripada keduanya. Kalau di desamu sudah ada yang mencoba, apa yang berhasil, dan apa yang membuatnya berhenti?
 
 ## Sumber utama
 

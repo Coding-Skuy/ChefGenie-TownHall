@@ -106,8 +106,10 @@ Perlu diingat, uji ini hanya menjawab apakah benih bisa tumbuh. Kemurnian variet
 
 Kelompok tani bisa meringankan pekerjaan ini. Satu orang menguji satu lot, lalu hasilnya dibagikan. Beberapa petani juga bisa memesan lebih awal bersama-sama.
 
-## Kaitannya dengan Lumbung
+## Barisan yang bolong itu urusan banyak orang
 
-Lumbung adalah layanan hasil panen yang sedang kami siapkan. Layanan ini dirancang untuk mengumpulkan, menyortir, dan mengantar panen. Penyediaan benih belum ada dalam rencananya. Kami tetap membahas benih karena mutu yang disortir di ujung berawal dari pilihan di persemaian. Lumbung belum dibuka untuk umum.
+Persemaian yang bolong tampak seperti nasib buruk satu petani. Padahal akibatnya berjalan jauh: panennya berkurang, mutunya campur, dan pembeli di ujung jalan menerima barang yang tidak seragam.
 
-Sebelum musim tanam berikutnya, sisihkan sedikit benih, selembar tisu, dan satu wadah bekas yang bersih. Hasilnya bisa menyelamatkan pekerjaan berminggu-minggu.
+Karena itu, ChefGenie ikut membicarakan benih walaupun tidak menjualnya. Lumbung, layanan hasil panen yang masih kami siapkan, kelak menyortir barang yang sudah dipetik. Penyortiran sebaik apa pun tidak bisa memperbaiki benih yang salah sejak awal. Kami ingin pengalaman petani tentang benih ikut terdengar ketika orang membahas mutu panen.
+
+Uji tisu basah bisa menjadi pembuka obrolannya. Bawa hasilnya ke pertemuan kelompok, sebutkan lotnya, lalu bandingkan dengan milik tetangga. Satu keluhan mudah dianggap kebetulan. Sepuluh catatan yang sama jauh lebih sulit diabaikan.

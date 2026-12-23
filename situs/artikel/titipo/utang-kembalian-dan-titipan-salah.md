@@ -115,8 +115,10 @@ Tidak perlu surat perjanjian. Ditulis di halaman depan buku pedagang, atau dikir
 
 Kesalahan yang sesekali terjadi itu wajar. Lain halnya bila timbangan berulang kali kurang, atau janji membayar berkali-kali dilanggar, padahal sudah dibicarakan. Anda boleh berhenti. Selesaikan dulu utang dan kembalian yang tersisa, lalu tetaplah bertegur sapa. Anda masih akan bertemu di gang yang sama.
 
-## Yang kami pelajari untuk TitipO
+## Yang mengganjal lebih baik dibicarakan
 
-TitipO sedang kami siapkan agar pembeli bisa menitip kepada pedagang pilihannya dengan daftar tertulis dan jadwal antar yang jelas. Harapannya, salah paham soal pesanan bisa berkurang. Layanannya belum dibuka, dan urusan rasa percaya tetap berada di tangan Anda berdua.
+Kembalian yang tertinggal itu sebenarnya soal kecil. Ia menjadi besar karena disimpan seminggu, oleh dua orang yang sama-sama sungkan.
 
-Kalau hari ini ada kembalian atau utang kecil yang masih mengganjal, besok pagi adalah waktu yang baik untuk membereskannya. Biasanya cukup satu menit di depan pagar.
+Aturan yang disepakati di depan bisa mengurangi rasa sungkan tersebut. Siapa mencatat, kapan dilunasi, dan apa yang terjadi kalau titipan salah menjadi hal biasa untuk dibahas. ChefGenie memakai pelajaran ini saat menyiapkan TitipO, dengan daftar titipan yang tertulis dan jadwal antar yang jelas. Tujuannya agar pesanan tidak lagi bergantung pada ingatan salah satu pihak.
+
+Namun, tulisan di layar tidak bisa meminta maaf atau memaafkan. Bagian itu tetap milik pembeli dan pedagang, baik sebelum maupun sesudah TitipO dibuka. Kalau masih ada yang mengganjal hari ini, satu menit di depan pagar besok pagi mungkin sudah cukup.

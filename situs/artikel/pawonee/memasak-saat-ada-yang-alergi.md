@@ -106,8 +106,10 @@ Sampaikan bahan yang harus dihindari dengan jelas, sebelum memesan. Tanyakan bum
 
 Untuk acara sekolah atau hajatan, membawa bekal sendiri sering lebih tenang. Beri nama pada wadahnya dan beri tahu orang dewasa yang mendampingi.
 
-## Yang sedang kami siapkan
+## Wajan itu dipakai bersama
 
-Pawonee dirancang untuk menyaring saran resep menurut alergi dan pantangan yang dicatat, tanpa pengecualian. Layanan ini belum dibuka. Saat tersedia pun, label kemasan dan arahan dokter tetap harus diperiksa, karena aplikasi tidak dapat melihat apa yang sebenarnya masuk ke wajan.
+Mencuci wajan bekas udang hanya butuh sebentar. Yang lebih sulit adalah membuat semua orang di rumah ingat mengapa itu harus dilakukan, termasuk nenek yang menginap dan tetangga yang membantu saat hajatan.
 
-Langkah kecil untuk hari ini: ambil tiga bumbu yang paling sering Anda pakai, lalu baca labelnya sampai baris terakhir.
+Keamanan bagi satu orang bergantung pada pengetahuan semua yang memasak untuknya. Itu sebabnya ChefGenie membawa soal alergi ke meja bersama, tidak membiarkannya menjadi beban satu orang yang terus mengingatkan. Pawonee kami rancang untuk menyaring saran resep menurut alergi dan pantangan yang dicatat, tanpa pengecualian.
+
+Ada batas yang tidak akan kami kaburkan. Pawonee belum dibuka, dan saat tersedia pun ia tidak dapat melihat apa yang benar-benar masuk ke wajan. Label kemasan dan arahan dokter tetap didahulukan. Bagian yang bisa dimulai lebih awal adalah percakapannya: siapa yang memasak besok, dan apakah ia sudah tahu?

@@ -117,8 +117,10 @@ Anda tidak perlu menunggu aplikasi apa pun. Siapkan buku dengan empat kolom: tan
 
 Setelah sebulan, hitung rata-rata selisih setiap sumber. Anda akan tahu siapa yang paling sering mendekati kenyataan untuk barang dan pasar Anda.
 
-## Rencana kami di Titeny
+## Prediksi yang mau ditanya balik
 
-Titeny dirancang untuk menampilkan perkiraan harga sampai tujuh hari ke depan, lengkap dengan rentang, alasan, dan tingkat ketepatannya. Saat datanya sedikit atau hasilnya sering meleset, prediksi akan diberi tanda "Akurasi terbatas". Petani dan pedagang tetap yang memutuskan.
+"Harga cabai tiga hari lagi Rp45.000." Setelah membaca sejauh ini, Anda mungkin langsung ingin bertanya: harga di mana, rentangnya berapa, dan minggu lalu melesetnya seberapa jauh?
 
-Layanan ini masih kami siapkan dan belum dibuka untuk umum. Sementara itu, buku empat kolom tadi sudah bisa menjadi alat uji yang baik, termasuk untuk menguji Titeny nanti.
+Itu reaksi yang kami harapkan. Prediksi menjadi berbahaya ketika diterima dalam diam. ChefGenie ingin petani dan pedagang terbiasa memperdebatkannya, termasuk prediksi yang datang dari kami. Titeny dirancang menampilkan perkiraan sampai tujuh hari lengkap dengan rentang, alasan, dan tingkat ketepatannya. Saat datanya sedikit atau sering meleset, ada tanda "Akurasi terbatas". Keputusan tetap milik petani dan pedagang.
+
+Titeny belum dibuka, jadi belum ada rapor yang bisa diperiksa. Buku empat kolom Anda boleh berjalan lebih dulu. Kelak, kalau angka kami bertentangan dengan catatan Anda, jangan buru-buru mengalah. Di situlah pembicaraan yang berguna dimulai.

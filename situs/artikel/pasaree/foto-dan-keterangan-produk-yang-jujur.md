@@ -112,8 +112,10 @@ Perbarui foto dan tulisannya pada hari yang sama. Sebutkan perubahan beratnya de
 
 Kalau ada pembeli yang mengeluh "beda dengan foto", minta ia mengirim gambarnya. Bandingkan dengan foto Anda. Kalau memang berbeda, perbaiki etalasenya sebelum menerima pesanan berikutnya.
 
-## Pemeriksaan sebelum tayang di Pasaree
+## Agar tidak ada lagi "Kok beda?"
 
-Pasaree, pasar digital yang sedang kami siapkan, dirancang agar lapak dan produk diperiksa sebelum tampil. Tujuannya menjaga supaya foto, keterangan, dan barangnya sesuai. Layanannya belum dibuka, jadi belum ada yang perlu Anda daftarkan sekarang.
+Kalimat itu pendek, tetapi merugikan dua orang. Pembeli merasa tertipu. Penjual yang tidak berniat menipu kehilangan pelanggan, kadang tanpa tahu sebabnya.
 
-Pemeriksaan paling sederhana bisa Anda lakukan hari ini. Tunjukkan foto dan keterangan produk kepada seseorang yang belum pernah membelinya. Minta ia menebak ukuran, rasa, dan isi paketnya. Setelah itu, perlihatkan barangnya. Setiap tebakan yang meleset adalah bagian yang perlu Anda perbaiki.
+Lalu, di mana batas foto yang menarik dan foto yang menyesatkan? Penjual, pembeli, dan pengelola pasar digital bisa punya jawaban berbeda. ChefGenie mengajak ketiganya bersepakat sebelum barang dikirim. Karena itu, dalam rancangan Pasaree, lapak dan produk diperiksa dulu sebelum tampil. Aturan pemeriksaannya hanya akan adil kalau penjual kecil juga merasa sanggup memenuhinya.
+
+Pasaree sendiri belum dibuka. Sementara aturannya kami pikirkan, ada penguji yang selalu tersedia: orang yang belum pernah membeli produk Anda. Perlihatkan fotonya, minta ia menebak isinya, lalu buka toplesnya. Dari tebakan yang meleset, obrolan yang jujur biasanya dimulai.

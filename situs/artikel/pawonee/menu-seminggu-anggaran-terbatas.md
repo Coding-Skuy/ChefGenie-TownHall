@@ -109,8 +109,10 @@ Ayam dan ikan beku sebaiknya dicairkan di dalam kulkas, pada wadah yang menampun
 - Tidak memperhitungkan hari sibuk. Taruh menu tercepat pada hari Anda pulang paling malam.
 - Merasa gagal karena bertukar hari. Menu Kamis dan Jumat boleh ditukar, selama bahan yang cepat rusak tetap didahulukan.
 
-## Yang sedang kami siapkan
+## Supaya hari Sabtu tidak lagi menebak
 
-Pawonee dirancang untuk menyarankan masakan dari bahan yang tersedia, dengan mendahulukan yang hampir kedaluwarsa. Takaran tahap awalnya untuk 1 sampai 8 orang. Layanan ini belum dibuka.
+Rencana di atas tidak menambah isi dompet. Yang berubah adalah saat keputusannya dibuat: pada hari Minggu dengan kepala tenang, tidak pada hari Kamis ketika uangnya mulai dihitung.
 
-Untuk minggu depan, Anda hanya memerlukan kertas dan sepuluh menit. Tulis dulu isi dapur, lalu tiga masakan yang pasti disukai orang rumah. Empat hari sisanya biasanya lebih mudah diisi.
+Cara tiap keluarga menyiasatinya pasti berbeda. Ada yang menyelamatkan anggaran dengan tempe, ada yang dengan memasak sekali untuk dua hari. Cara-cara itu layak dikumpulkan dan dibicarakan, dan ChefGenie mencoba memulainya, sebab nasihat berhemat paling masuk akal biasanya datang dari orang yang menjalaninya. Pawonee dirancang untuk membantu di satu sudut kecil, yaitu menyarankan masakan dari bahan yang masih ada sebelum Anda belanja lagi. Layanannya belum dibuka.
+
+Kalau tabel Rp300.000 tadi tidak cocok di daerah Anda, coret dan tulis versi Anda. Tabel yang penuh coretan lebih jujur daripada menu sempurna yang tidak pernah dimasak.

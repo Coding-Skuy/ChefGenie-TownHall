@@ -92,11 +92,11 @@ Pemilik penggilingan biasanya tetangga sendiri. Kalimat seperti "Pak, kalau saya
 
 Penggilingan yang terbuka bisa menulis dua pilihan di papan: giling tunai sekian, giling barter dedak. Pelanggan yang tahu pilihannya biasanya lebih tenang.
 
-## Peran data, dan rencana Titeny
+## Menimbang tanpa bermusuhan
 
-Keputusan sekecil ini butuh tiga angka: berat dedak, harga dedak, dan ongkos giling. Tidak perlu aplikasi untuk menghitungnya.
+Hitungan ini tidak menyuruh siapa pun pindah penggilingan. Pemiliknya sering kali tetangga sendiri, mesinnya menolong orang banyak, dan barternya bisa saja adil. Yang perlu berubah hanya satu: kedua pihak sama-sama tahu apa yang ditukar.
 
-Titeny, layanan data yang sedang disiapkan di ChefGenie, dirancang untuk membantu keputusan harga pangan. Harga dedak dan ongkos giling belum termasuk dalam rencananya, dan layanannya belum dibuka. Untuk sementara, timbangan dan buku tulis masih yang paling bisa diandalkan.
+Perubahan kecil seperti itu yang ingin didorong ChefGenie: angka dipakai untuk membuka obrolan, bukan untuk memenangkan pertengkaran. Titeny, bagian yang mengurus data, disiapkan untuk membantu keputusan harga pangan. Harga dedak dan ongkos giling belum termasuk dalam rencananya, dan layanannya belum dibuka. Jadi, untuk urusan ini, timbangan dan buku tulis masih lebih maju daripada kami.
 
 Satu dua petani yang menghitung sendiri memang belum mengubah keadaan. Bagian kelima melihat tiga solusi yang pernah dicoba dalam ukuran lebih besar, dan mengapa hasilnya sering tidak seindah rencananya.
 

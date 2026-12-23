@@ -111,8 +111,10 @@ Pembagian kerja yang sehat cukup sederhana. Program mengolah banyak catatan deng
 
 Kalau keduanya bertentangan, jangan buru-buru memilih pemenang. Cari tahu apa yang diketahui satu pihak, tetapi belum diketahui pihak lain.
 
-## Bagaimana dengan Titeny?
+## Antara cangkul dan mesin
 
-Titeny adalah bagian ChefGenie yang sedang disiapkan untuk mengubah data harga, panen, dan penjualan menjadi wawasan dan prediksi. Untuk harga, rancangan awalnya memakai hitungan yang relatif sederhana, seperti pola harga beberapa minggu terakhir dan perubahan stok. Tingkat ketepatan akan diukur dan ditampilkan, termasuk tanda khusus saat akurasinya terbatas.
+Di awal ada dua pilihan: langsung menahan panen, atau menutup aplikasinya. Menurut kami, ada pilihan ketiga, yaitu bertanya balik.
 
-Titeny belum dibuka untuk umum, sehingga belum ada hasil yang bisa kami banggakan. Ketika nanti tersedia, ajukan tujuh pertanyaan tadi kepada kami juga.
+AI membaca pola dari data. Petani membaca daun, hujan, dan kabar dari kebun sebelah. Mempertemukan keduanya memerlukan percakapan yang bahasanya dimengerti semua orang, dan itu yang sedang ChefGenie usahakan. Titeny disiapkan untuk mengubah data harga, panen, dan penjualan menjadi wawasan serta prediksi. Hitungan harga awalnya relatif sederhana, dari pola beberapa minggu terakhir dan perubahan stok. Ketepatannya akan diukur dan ditampilkan, termasuk saat akurasinya terbatas.
+
+Karena belum dibuka, Titeny belum berhak dipercaya. Ketika waktunya tiba, ajukan tujuh pertanyaan tadi kepada kami juga. Alat yang baik semestinya sanggup diperiksa oleh orang yang akan menanggung akibatnya.

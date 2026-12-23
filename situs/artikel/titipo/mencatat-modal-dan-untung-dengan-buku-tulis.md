@@ -141,8 +141,10 @@ Angka rata-rata juga membantu menentukan uang yang boleh diambil untuk rumah. Am
 - **Dagangan yang dimakan sendiri tidak ditulis.** Tempe yang dimasak di rumah tetap memakai modal. Catat sebagai belanja rumah.
 - **Tenaga sendiri dianggap gratis.** Bandingkan untung dengan jam kerja Anda, supaya tahu apakah rute itu masih layak.
 
-## Tentang TitipO
+## Laci penuh, sekarang ada penjelasannya
 
-TitipO sedang kami siapkan agar titipan pembeli sampai ke pedagang sebagai daftar yang jelas sebelum berangkat. Layanannya belum dibuka, dan buku tulis Anda tetap berguna, sekarang maupun nanti.
+Uang di laci tadi ternyata milik banyak urusan: modal besok, bensin, utang pelanggan, dan baru sisanya untung. Dengan buku tulis, pedagang tidak lagi menebak ke mana perginya.
 
-Nanti sore, coba tulis tiga angka dulu: belanja, biaya, dan uang masuk. Besok tambahkan sisa barang. Dalam seminggu, Anda sudah punya gambaran yang tidak bisa diberikan oleh isi laci.
+Masih ada satu kebocoran yang tidak bisa ditutup oleh catatan sore hari, yaitu barang yang telanjur dibeli tetapi tidak laku. Penyebabnya terjadi dini hari, saat pedagang belanja tanpa kabar dari pembeli. ChefGenie mengajak kedua pihak melihat masalah ini sebagai urusan bersama. TitipO dirancang agar titipan pembeli sampai kepada pedagang sebagai daftar yang jelas sebelum ia berangkat.
+
+Kami belum membukanya, dan belum tahu berapa besar bantuannya bagi untung harian. Catatan pedagang bisa menjadi pembandingnya nanti. Tanpa angka dari sebelum dan sesudahnya, siapa pun, termasuk kami, hanya bisa mengaku-ngaku membantu.

@@ -114,8 +114,10 @@ Kalau Senin ternyata habis Rp145.000, Anda sudah tahu ada Rp15.000 yang perlu di
 - **Lupa menghitung bekal.** Kalau dua orang membawa bekal, porsi memasak bertambah walaupun di meja makan hanya terlihat empat piring.
 - **Daftar hanya ada di kepala.** Tempel di pintu kulkas supaya anggota keluarga lain bisa menambah atau mencoret.
 
-## Kalau nanti memakai TitipO
+## Ketika gerobak berhenti lagi besok
 
-TitipO sedang kami siapkan untuk urusan ini: memilih pedagang keliling yang Anda percaya, menulis daftar titipan, lalu menerimanya besok pagi. Pada tahap awal, barangnya terbatas pada yang tersedia di Lumbung, dan titipan ditutup pukul 20.00. Layanan ini belum dibuka.
+Kali ini Anda keluar rumah dengan daftar. Wortel tidak terbeli dua kali, dan bawang merah tidak terlupa. Pedagangnya pun terbantu, karena ia tahu apa yang dicari sebelum Anda sempat menunjuk.
 
-Sementara itu, selembar kertas dan nomor WhatsApp pedagang langganan sudah cukup. Coba dulu untuk satu minggu dengan tiga menu saja. Sisanya bisa menyusul setelah Anda menemukan irama yang pas di rumah.
+Sebuah daftar ternyata berguna bagi dua orang. Sayangnya, ia sering berhenti di pintu kulkas, padahal pedagang sudah berbelanja berjam-jam sebelumnya. ChefGenie ingin mencari cara agar kabar itu sampai lebih awal tanpa menghilangkan obrolan di depan pagar. Bentuknya masih rancangan di atas kertas, namanya TitipO: pilih pedagang yang Anda percaya, tulis titipan sebelum pukul 20.00, terima besok pagi. Barangnya terbatas pada yang tersedia di Lumbung.
+
+Layanannya belum dibuka, dan pesan singkat kepada pedagang langganan bisa menjadi percobaan pertamanya. Tanyakan juga kepadanya, pukul berapa daftar itu paling berguna. Jawabannya mungkin berbeda dari perkiraan kita.

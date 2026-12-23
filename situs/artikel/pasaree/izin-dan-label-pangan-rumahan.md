@@ -119,12 +119,6 @@ Produk dari bahan yang diharamkan dikecualikan dari kewajiban sertifikat halal, 
 - **Menulis janji menyembuhkan.** Klaim kesehatan punya aturan sendiri.
 - **Memercayai jasa yang menjanjikan semuanya beres tanpa memeriksa produk.** Tanyakan rincian biaya dan pastikan akun OSS tetap Anda kuasai.
 
-## Hubungannya dengan Pasaree
-
-Pasaree sedang kami siapkan sebagai pasar digital untuk penjual kecil. Lapak dan produk dirancang untuk diperiksa sebelum tayang, termasuk demi menjaga keamanan pangan. Pemeriksaan itu tidak menggantikan izin dari pemerintah.
-
-Kalau ingin memulai minggu ini, tulis satu halaman berisi bahan, cara membuat, kemasan, dan umur simpan satu produk. Bawa catatan itu ke dinas kesehatan. Percakapannya akan jauh lebih mudah.
-
 ## Tempat memeriksa ketentuan terbaru
 
 Kami belum mencocokkan tulisan ini dengan naskah peraturannya satu per satu. Untuk keputusan yang menyangkut izin, pakailah sumber resmi berikut:
@@ -133,3 +127,11 @@ Kami belum mencocokkan tulisan ini dengan naskah peraturannya satu per satu. Unt
 - **OSS**, sistem perizinan usaha pemerintah, untuk NIB
 - **BPOM**, untuk izin edar dan aturan label
 - **BPJPH**, untuk sertifikat halal
+
+## "Saya cuma bikin keripik di dapur"
+
+Kata "cuma" di kalimat itu menyimpan rasa takut yang wajar: takut salah, takut mahal, takut disuruh bolak-balik. Akibatnya, banyak pertanyaan berhenti di dapur dan tidak pernah sampai ke petugas yang bisa menjawabnya.
+
+Tulisan ini kami buat agar pertanyaan itu berani keluar. Di ChefGenie, kami juga sedang memikirkan sisi pasarnya: bagaimana menjaga keamanan pangan tanpa menutup pintu bagi usaha rumahan yang baru belajar? Pasaree dirancang memeriksa lapak dan produk sebelum tayang, tetapi pemeriksaan itu tidak menggantikan izin pemerintah. Seberapa ketat dan seberapa banyak pendampingannya masih menjadi bahan pembicaraan, karena layanannya belum dibuka.
+
+Bagian Anda bisa dimulai dengan satu halaman berisi bahan, cara membuat, kemasan, dan umur simpan. Bawa ke dinas kesehatan. Percakapan yang tadinya menakutkan akan punya pegangan.
