@@ -1,75 +1,66 @@
-import { divisi, induk as d, alamat, dokumen, kontak } from '../divisi.js'
-import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tombol } from '../komponen/dasar.jsx'
-import { Diorama, Ekosistem } from '../ilustrasi/adegan.jsx'
+import { divisi, induk as d, alamat } from '../divisi.js'
+import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
+import hero from '../aset/hero.webp'
+import sawah from '../aset/sawah.webp'
 
-const nama = Object.fromEntries(Object.entries(divisi).map(([k, o]) => [k, o.nama]))
+const gambar = import.meta.glob('../aset/kartu-*.webp', { eager: true, import: 'default' })
+// Letak kartu nama di dalam gambar hero, dalam piksel gambar asli 688 x 450: kiri, atas, lebar, tinggi.
+const titik = { lumbung: [131, 128, 84, 84], pasaree: [258, 63, 85, 84], titipo: [394, 123, 86, 85], pawonee: [139, 325, 85, 85], pedaree: [265, 351, 82, 83], titeny: [386, 325, 84, 84] }
 
 export default function Induk() {
   return (
     <>
-      <Navbar nama={d.nama} ajakan={['#kolaborasi', 'Ikut membangun']} menu={[['#nilai', 'Nilai'], ['#layanan', 'Layanan'], ['#perjalanan', 'Perjalanan pangan'], ['#dampak', 'Dampak']]} />
+      <Navbar nama={d.nama} ajakan={['#ajakan', 'Ikut Membangun']} menu={[['#perjalanan', 'Ekosistem'], ['#dampak', 'Dampak'], ['#tanya', 'FAQ']]} />
       <main>
-        <section className="hero-induk" id="awal">
-          <div className="wadah">
-            <div className="hero-teks">
-              <h1>{d.judul}</h1>
-              <p className="pembuka-teks">{d.ringkas}</p>
-              <div className="deret"><Tombol href="#layanan">Jelajahi enam layanan</Tombol><Tombol jenis="kedua" href="#perjalanan">Lihat cara terhubungnya</Tombol></div>
+        <section className="hero" id="awal">
+          <div className="hero-foto">
+            <div>
+              <img src={hero} width="2064" height="1350" fetchPriority="high" alt="Petani membawa peti sayur, dikelilingi enam layanan ChefGenie, sementara seorang ibu dan anaknya melihat lewat ponsel" />
+              {Object.entries(titik).map(([k, [x, y, w, h]]) => <a key={k} href={alamat(divisi[k])} aria-label={`Buka ${divisi[k].nama}`} style={{ left: `${x / 6.88}%`, top: `${y / 4.5}%`, width: `${w / 6.88}%`, height: `${h / 4.5}%` }} />)}
             </div>
-            <Ekosistem nama={nama} label="Peta ilustrasi enam layanan ChefGenie yang terhubung dalam satu putaran: Lumbung, Pasaree, TitipO, Pedaree, Pawonee, dan Titeny" />
           </div>
+          <div className="wadah"><div className="hero-teks">
+            <Lencana>{d.kategori}</Lencana>
+            <h1>{d.judul} <em>ChefGenie</em></h1>
+            <p className="pembuka-teks">{d.ringkas}</p>
+            <div className="deret"><Tombol href="#layanan">Jelajahi Ekosistem</Tombol><Tombol jenis="kedua" panah={false} href="#perjalanan">Lihat Cara Terhubung</Tombol></div>
+          </div></div>
         </section>
-
-        <section id="nilai" aria-labelledby="j-nilai">
-          <div className="wadah nilai">
-            <KepalaBagian id="j-nilai" judul="Adil di kebun, stabil di dapur">{d.cerita}</KepalaBagian>
-            <ul>{d.nilai.map(([i, a, b]) => <li key={i}><Ikon n={i} /><h3>{a}</h3><p>{b}</p></li>)}</ul>
-          </div>
-        </section>
+        <div className="wadah"><ul className="nilai">{d.nilai.map(([i, t]) => <li key={i}><Ikon n={i} /><span>{t}</span></li>)}</ul></div>
 
         <section className="bagian-layanan" id="layanan" aria-labelledby="j-layanan">
           <div className="wadah">
-            <KepalaBagian id="j-layanan" judul="Enam layanan dalam satu ekosistem">Masing-masing menyelesaikan masalahnya sendiri, dan dirancang bisa berjalan tanpa menunggu yang lain.</KepalaBagian>
+            <KepalaBagian id="j-layanan" label="Enam Layanan dalam Satu Ekosistem" judul="Solusi Lengkap untuk Rantai Pangan Indonesia" />
             <ul className="layanan">
               {Object.entries(divisi).map(([k, o]) => (
                 <li key={k} style={{ '--accent': o.aksen }}>
-                  <div className="panel"><Diorama slug={k} label={`Ilustrasi ${o.nama}`} /></div>
-                  <div className="kartu-isi">
-                    <Lencana>{o.kategori}</Lencana>
-                    <h3>{o.nama}</h3>
-                    <p>{o.ringkas}</p>
-                    <p className="untuk">{o.untuk}</p>
-                    <a className="tautan" href={`${alamat(o)}#cara`}>{o.cta}</a>
-                  </div>
+                  <img src={gambar[`../aset/kartu-${k}.webp`]} alt="" width="680" height="700" loading="lazy" />
+                  <div><h3><span className="bulat"><Ikon n={k} /></span>{o.nama}</h3><p>{o.kartu}</p><Tautan href={alamat(o)}>Buka {o.nama}</Tautan></div>
                 </li>
               ))}
             </ul>
           </div>
         </section>
 
-        <PerjalananPangan judul="Mengapa harus satu ekosistem" teks="Hasil dari satu layanan menjadi bekal layanan berikutnya. Tanpa sambungan ini, petani menebak permintaan dan dapur menebak pasokan." />
+        <PerjalananPangan judul="Dari Ladang ke Meja Makan, dalam Satu Ekosistem" />
 
-        <section id="dampak" aria-labelledby="j-dampak">
+        <section className="dampak" id="dampak" aria-labelledby="j-dampak">
+          <img className="sawah" src={sawah} alt="" loading="lazy" />
           <div className="wadah">
-            <KepalaBagian id="j-dampak" judul="Dampak yang kami tuju, dan cara mengukurnya">Layanan kami belum berjalan, jadi belum ada angka yang bisa kami klaim. Inilah yang akan kami ukur dan buka hasilnya.</KepalaBagian>
-            <table className="dampak">
-              <thead><tr><th scope="col">Bidang</th><th scope="col">Yang ingin dicapai</th><th scope="col">Yang akan diukur</th></tr></thead>
-              <tbody>{d.dampak.map(([a, b, c]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td><td data-label="Yang akan diukur">{c}</td></tr>)}</tbody>
-            </table>
+            <div><Lencana ikon="perisai">Dampak yang Dituju</Lencana><h2 id="j-dampak">Bersama ChefGenie, kita wujudkan ekosistem pangan yang lebih baik untuk Indonesia.</h2><Tombol href="#tanya">Lihat Cara Kami Mengukur</Tombol></div>
+            <ul>{d.dampak.map(([i, t]) => <li key={i}><Ikon n={i} /><span>{t}</span></li>)}</ul>
           </div>
         </section>
 
-        <section className="kolaborasi" id="kolaborasi" aria-labelledby="j-kolaborasi">
+        <section className="tanya" id="tanya" aria-labelledby="j-tanya">
           <div className="wadah">
-            <KepalaBagian id="j-kolaborasi" judul="Dibangun bersama yang menjalaninya">Kami mencari orang yang sehari-hari menanam, menjual, dan memasak untuk ikut menguji ide ini.</KepalaBagian>
-            <ul>{d.mitra.map(([a, b, k]) => <li key={a} style={{ '--accent': divisi[k].aksen }}><h3>{a}</h3><p>{b}</p><a className="tautan" href={`${alamat(divisi[k])}#ajakan`}>Mulai dari {divisi[k].nama}</a></li>)}</ul>
+            <KepalaBagian id="j-tanya" judul="Yang sering ditanyakan" />
+            <div>{d.tanya.map(([t, [j, daftar]], i) => <details key={t} open={i === 0 || i === 2}><summary>{t}</summary><p>{j}</p>{daftar && <ul>{daftar.map((x) => <li key={x}>{x}</li>)}</ul>}</details>)}</div>
           </div>
         </section>
 
-        <BagianAjakan judul="Mari bangun pangan yang lebih baik" teks="Ceritakan masalah yang Anda hadapi atau peran yang ingin Anda ambil. Kiriman lewat GitHub bersifat publik dan memerlukan akun.">
-          <Tombol jenis="emas" href={kontak(d)}>Sampaikan lewat GitHub</Tombol><Tombol jenis="garis" href={dokumen(d)}>Baca dokumen ChefGenie</Tombol>
-        </BagianAjakan>
+        <BagianAjakan d={d} judul="Bergabung dengan Ekosistem ChefGenie" teks="Mari bersama membangun masa depan pangan Indonesia yang lebih baik." />
       </main>
       <Footer d={d} />
     </>

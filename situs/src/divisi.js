@@ -3,8 +3,9 @@
 export const divisi = {
   lumbung: {
     nama: 'Lumbung', repo: 'Lumbung-TownHall', kategori: 'Supply & Distribution',
+    kartu: 'Hasil panen petani dikumpulkan, disortir, dan didistribusikan dengan lebih baik.',
     aksen: '#DCEACD',
-    cta: 'Pahami jalur panennya', untuk: 'Untuk petani dan dapur',
+    cta: 'Pahami jalur panennya',
     ajakan: ['Petani, dapur, atau pedagang?', 'Ceritakan panen yang Anda punya atau pasokan yang Anda butuhkan.'],
     judul: 'Panen petani kecil, sampai ke pembeli dengan harga terbuka',
     ringkas: 'Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya.',
@@ -20,8 +21,9 @@ export const divisi = {
   },
   titipo: {
     nama: 'TitipO', repo: 'TitipO-TownHall', kategori: 'Community Commerce',
+    kartu: 'Titip belanja ke pedagang keliling pilihan, lalu terima di rumah.',
     aksen: '#D8ECE3',
-    cta: 'Lihat cara menitip', untuk: 'Untuk keluarga dan pedagang keliling',
+    cta: 'Lihat cara menitip',
     ajakan: ['Punya pedagang langganan?', 'Ceritakan cara Anda belanja harian. Masukan itu membantu kami merancang TitipO.'],
     judul: 'Titip belanja ke pedagang keliling langganan',
     ringkas: 'TitipO menghubungkan rumah tangga dengan pedagang keliling yang disukai dan dipercaya untuk titip belanja.',
@@ -37,8 +39,9 @@ export const divisi = {
   },
   pasaree: {
     nama: 'Pasaree', repo: 'Pasaree-TownHall', kategori: 'Marketplace & Commerce',
+    kartu: 'Pembeli dan pedagang bertemu di pasar digital untuk produk lokal.',
     aksen: '#F5DED0',
-    cta: 'Lihat cara buka lapak', untuk: 'Untuk penjual kecil dan produsen lokal',
+    cta: 'Lihat cara buka lapak',
     ajakan: ['Punya produk lokal?', 'Ceritakan apa yang Anda jual dan apa yang paling menyulitkan saat berjualan.'],
     judul: 'Pasar tradisional yang bisa dibuka dari rumah',
     ringkas: 'Pasaree adalah pasar digital untuk pedagang keliling, pedagang pasar tradisional, dan produsen lokal.',
@@ -54,8 +57,9 @@ export const divisi = {
   },
   pawonee: {
     nama: 'Pawonee', repo: 'Pawonee-TownHall', kategori: 'AI Cooking Assistant',
+    kartu: 'Ide masakan dari bahan yang ada, untuk keluarga dan usaha kuliner kecil.',
     aksen: '#F8E2C9',
-    cta: 'Lihat cara memilih menu', untuk: 'Untuk yang memasak setiap hari',
+    cta: 'Lihat cara memilih menu',
     ajakan: ['Masak apa hari ini?', 'Ceritakan masakan harian Anda dan bahan yang paling sering tersisa.'],
     judul: 'Bingung masak apa? Mulai dari bahan yang ada',
     ringkas: 'Pawonee adalah asisten memasak untuk keluarga dan pelaku usaha kuliner kecil.',
@@ -71,8 +75,9 @@ export const divisi = {
   },
   pedaree: {
     nama: 'Pedaree', repo: 'Pedaree-TownHall', kategori: 'Smart Pantry',
+    kartu: 'Kelola persediaan bahan makanan di dapur dengan lebih teratur.',
     aksen: '#E8E8D8',
-    cta: 'Lihat cara mencatat stok', untuk: 'Untuk dapur rumah dan usaha makanan',
+    cta: 'Lihat cara mencatat stok',
     ajakan: ['Bagaimana Anda mencatat isi dapur?', 'Ceritakan cara Anda sekarang, termasuk kalau belum pernah mencatatnya.'],
     judul: 'Tahu isi dapur sebelum bahan habis atau basi',
     ringkas: 'Pedaree membantu mengelola stok dapur rumah tangga, resto, dan usaha makanan.',
@@ -88,8 +93,9 @@ export const divisi = {
   },
   titeny: {
     nama: 'Titeny', repo: 'Titeny-TownHall', kategori: 'AI Insight Platform',
+    kartu: 'Wawasan harga dan tren pangan untuk keputusan yang lebih cerdas.',
     aksen: '#F2E8BF',
-    cta: 'Lihat cara membaca pola', untuk: 'Untuk pengambil keputusan di rantai pangan',
+    cta: 'Lihat cara membaca pola',
     ajakan: ['Punya data atau pertanyaan soal harga pangan?', 'Ceritakan keputusan apa yang paling sering harus Anda tebak.'],
     judul: 'Membaca pola pasar, agar keputusan tidak asal tebak',
     ringkas: 'Titeny mengubah data menjadi wawasan dan prediksi untuk dipakai lima divisi ChefGenie lainnya.',
@@ -111,36 +117,25 @@ export const kontak = (d) => `${dokumen(d)}/issues/new`
 
 // Urutan perjalanan pangan. Setelah Titeny, putaran kembali ke Lumbung.
 export const perjalanan = [
-  ['lumbung', 'Panen dan pengumpulan', 'Hasil panen dikumpulkan, disortir, dan didistribusikan.'],
-  ['pasaree', 'Pasar digital', 'Produk ditawarkan kepada pembeli lewat etalase digital.'],
-  ['titipo', 'Titip dan antar', 'Pesanan keluarga dihubungkan dengan pedagang keliling.'],
-  ['pedaree', 'Stok dapur', 'Persediaan bahan dicatat dan dipantau.'],
-  ['pawonee', 'Memasak', 'Bahan yang ada dipakai untuk masakan sehari-hari.'],
-  ['titeny', 'Data dan wawasan', 'Harga dan aktivitas pangan menjadi bekal keputusan berikutnya.'],
+  ['lumbung', 'Panen & Koleksi'],
+  ['pasaree', 'Pasar Digital'],
+  ['titipo', 'Titip & Antar'],
+  ['pedaree', 'Manajemen Stok'],
+  ['pawonee', 'Memasak'],
+  ['titeny', 'Analitik & Prediksi'],
 ]
 
 // Halaman induk yang menyatukan keenam divisi.
 export const induk = {
-  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem pangan Indonesia', aksen: '#FAF5E9',
-  judul: 'Satu ekosistem pangan, dari petani sampai meja makan',
-  ringkas: 'ChefGenie menghubungkan petani, pedagang, dan dapur keluarga lewat enam layanan yang saling meneruskan.',
-  cerita: 'Petani ingin harga yang adil. Keluarga ingin harga yang stabil. Di antara keduanya, masih banyak bahan makanan yang terbuang.',
-  nilai: [
-    ['adil', 'Pangan yang adil', 'Harga acuan terbuka, sehingga petani dan pembeli melihat angka yang sama.'],
-    ['hemat', 'Lebih sedikit terbuang', 'Panen disortir dan stok dapur dipantau supaya bahan terpakai pada waktunya.'],
-    ['lokal', 'Berpihak ke usaha lokal', 'Pedagang keliling, pasar tradisional, dan produsen kecil tetap menjadi pelaku utama.'],
-    ['inklusif', 'Teknologi untuk semua', 'AI bekerja dengan bahasa, takaran, dan kebiasaan yang sudah akrab di dapur kita.'],
-  ],
-  dampak: [
-    ['Ekonomi petani', 'Petani menerima bagian harga yang adil.', 'Harga yang diterima petani dibandingkan dengan harga acuan'],
-    ['Efisiensi distribusi', 'Panen kecil diantar bersama dalam satu perjalanan.', 'Muatan yang terisi di setiap perjalanan'],
-    ['Transparansi harga', 'Harga yang tampil sama dengan harga yang dibayar.', 'Selisih harga tampil dan harga bayar'],
-    ['Pengurangan limbah', 'Bahan yang layak dimakan sampai ke piring.', 'Berat bahan yang terbuang di gudang dan dapur'],
-  ],
-  mitra: [
-    ['Petani dan kelompok tani', 'Bawa hasil panen dan pengalaman lapangan.', 'lumbung'],
-    ['Pedagang dan produsen lokal', 'Bantu kami memahami cara berjualan yang sebenarnya.', 'pasaree'],
-    ['Keluarga dan usaha kuliner', 'Ceritakan masalah belanja, stok, dan memasak setiap hari.', 'pawonee'],
-    ['Mitra data dan teknologi', 'Bantu membuat prediksi pangan yang bisa dipercaya.', 'titeny'],
+  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem Pangan Indonesia', aksen: '#FAF5E9',
+  judul: 'Pangan Lebih Adil, Hidup Lebih Sehat Bersama',
+  ringkas: 'Menghubungkan petani, pedagang, dan keluarga melalui ekosistem pangan berbasis teknologi.',
+  nilai: [['lumbung', 'Mendukung Petani Lokal'], ['jabat', 'Menjaga Keterjangkauan Harga Pangan'], ['daur', 'Mengurangi Limbah Pangan'], ['perisai', 'Teknologi untuk Masa Depan']],
+  dampak: [['harga', 'Harga Lebih Transparan'], ['titipo', 'Distribusi Lebih Dekat'], ['pedaree', 'Stok Lebih Terpantau']],
+  tanya: [
+    ['Apakah layanannya sudah bisa dipakai?', ['Belum. Keenam layanan masih kami siapkan. Kami mulai dari Lumbung, karena pasokan yang adil menjadi dasar layanan lainnya.']],
+    ['Apakah saya harus memakai keenamnya?', ['Tidak. Setiap layanan dirancang untuk menyelesaikan masalahnya sendiri. Manfaatnya bertambah saat terhubung dengan yang lain.']],
+    ['Bagaimana dampaknya akan diukur?', ['Belum ada angka yang bisa kami klaim. Setelah berjalan, inilah yang akan kami ukur:', ['Selisih harga yang tampil dan harga yang dibayar', 'Harga yang diterima petani dibandingkan dengan harga acuan', 'Muatan yang terisi di setiap perjalanan', 'Berat bahan yang terbuang di gudang dan dapur']]],
+    ['Bagaimana cara ikut membangun?', ['Kami mencari petani, pedagang, keluarga yang memasak, dan mitra teknologi untuk menguji ide ini. Sampaikan lewat GitHub. Kiriman di sana bersifat publik dan memerlukan akun.']],
   ],
 }

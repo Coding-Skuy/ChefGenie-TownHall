@@ -3,13 +3,15 @@
 Halaman ide bisnis ChefGenie dan enam divisinya. React + Vite, satu kode untuk
 tujuh situs.
 
-## ChefGenie Design System v1.0: Modern Nusantara
+## ChefGenie Design System v1.1: Modern Nusantara
 
 - Token: `src/tokens/` (`warna.css`, `tipografi.css`, `ruang.css`). Ubah nilai di
   sini, jangan menulis warna baru di komponen.
 - Komponen bersama: `src/komponen/dasar.jsx`. Susunan halaman: `src/bagian/`.
-- Ilustrasi isometrik: `src/ilustrasi/iso.jsx` (alat gambar) dan `adegan.jsx`
-  (enam adegan). Semua asli dan berupa SVG, tanpa foto atau aset pihak lain.
+- Gambar: `src/aset/`, dipotong dari rancangan visual pemilik proyek
+  (dibuat dengan AI) lalu dipertajam 4x. Untuk mengganti, simpan berkas dengan
+  nama yang sama. Ukuran asli yang disarankan: hero 2064 x 1350, kartu minimal
+  1400 x 1400.
 - Isi teks, aksen divisi, dan tautan kontak: `src/divisi.js`.
 - Hijau hutan untuk tombol dan judul, krem untuk latar, emas untuk sorotan.
   Aksen divisi hanya untuk bidang latar, bukan warna teks. Satu komponen
