@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { bacaArtikel } from './skrip/artikel.mjs'
+import { bacaArtikel, urutan } from './skrip/artikel.mjs'
 import { alamat, divisi, induk } from './src/divisi.js'
 
 // Pilih divisi: DIVISI=lumbung npm run dev
@@ -26,7 +26,7 @@ export default defineConfig({
         if (id !== '\0artikel') return null
         const sendiri = bacaArtikel(slug)
         const lain = slug === 'chefgenie' ? Object.keys(divisi).flatMap((k) => bacaArtikel(k)).map(({ html, ...a }) => a) : []
-        return `export default ${JSON.stringify([...sendiri, ...lain].sort((a, b) => b.tanggal.localeCompare(a.tanggal)))}`
+        return `export default ${JSON.stringify([...sendiri, ...lain].sort(urutan))}`
       },
     },
     {

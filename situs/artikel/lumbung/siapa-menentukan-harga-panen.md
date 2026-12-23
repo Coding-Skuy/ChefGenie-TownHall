@@ -3,7 +3,7 @@ judul: Siapa yang seharusnya menentukan harga panen?
 ringkas: Petani menanggung bibit, lahan, dan pupuk. Namun saat panen, harganya sering ditaksir orang lain.
 kategori: Cerita Petani
 tanggal: 2026-12-23
-draf: true
+urut: 1
 ---
 
 Menjelang panen, tengkulak datang ke kebun. Hasil bumi dilihat sebentar, ditaksir, lalu ditawar. Bagi banyak petani, tawaran itu terasa jauh di bawah jerih payahnya. Menolaknya pun tidak mudah, karena cabai dan tomat tidak bisa menunggu lama.

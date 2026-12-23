@@ -3,6 +3,9 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { marked } from 'marked'
 
 const wajib = ['judul', 'ringkas', 'kategori', 'tanggal']
+/** Terbaru dulu. Pada tanggal yang sama, `urut` terkecil dulu, sehingga di halaman induk tiap divisi bergantian. */
+export const urutan = (a, b) => b.tanggal.localeCompare(a.tanggal) || (a.urut ?? 99) - (b.urut ?? 99)
+
 export function bacaArtikel(slug, denganDraf = process.env.DRAF === '1') {
   const map = new URL(`../artikel/${slug}/`, import.meta.url)
   if (!existsSync(map)) return []
@@ -14,5 +17,5 @@ export function bacaArtikel(slug, denganDraf = process.env.DRAF === '1') {
     if (kurang.length) throw new Error(`${slug}/${f} belum punya: ${kurang.join(', ')}`)
     if (!/^[a-z0-9-]+\.md$/.test(f) || !/^\d{4}-\d\d-\d\d$/.test(a.tanggal)) throw new Error(`Nama berkas atau tanggal salah: ${slug}/${f}`)
     return { ...a, draf: a.draf === 'true', id: f.slice(0, -3), situs: slug, menit: Math.max(1, Math.round(isi.split(/\s+/).length / 200)), html: marked.parse(isi) }
-  }).filter((a) => denganDraf || !a.draf).sort((a, b) => b.tanggal.localeCompare(a.tanggal))
+  }).filter((a) => denganDraf || !a.draf).sort(urutan)
 }

@@ -10,13 +10,14 @@ const pemilik = (a) => divisi[a.situs] ?? induk
 export const adaArtikel = semua.length > 0
 
 /** Daftar artikel di beranda. Tidak tampil selama belum ada artikel yang terbit. */
-export function BagianArtikel({ d }) {
-  if (!adaArtikel) return null
+export function BagianArtikel({ d, kecuali }) {
+  const daftar = kecuali ? semua.filter((a) => a !== kecuali).slice(0, 3) : d === induk ? semua.slice(0, 6) : semua
+  if (!daftar.length) return null
   return (
-    <section className="artikel-daftar" id="artikel" aria-labelledby="j-artikel">
+    <section className="artikel-daftar" id={kecuali ? undefined : "artikel"} aria-labelledby="j-artikel">
       <div className="wadah">
-        <KepalaBagian id="j-artikel" judul={d === induk ? 'Cerita dan pengetahuan dari ekosistem' : `Artikel ${d.nama}`} />
-        <ul>{(d === induk ? semua.slice(0, 6) : semua).map((a) => (
+        <KepalaBagian id="j-artikel" judul={kecuali ? 'Baca juga' : d === induk ? 'Cerita dan pengetahuan dari ekosistem' : `Artikel ${d.nama}`} />
+        <ul>{daftar.map((a) => (
           <li key={a.situs + a.id} style={{ '--accent': pemilik(a).aksen }}>
             <p className="artikel-info"><b>{a.kategori}</b>{d === induk && a.situs !== 'chefgenie' ? `${pemilik(a).nama}, ` : ''}{tanggal(a.tanggal)}</p>
             <h3>{a.judul}</h3><p>{a.ringkas}</p>
@@ -56,8 +57,9 @@ export default function Artikel({ d, id }) {
           </header>
           <div className="prosa" ref={isi} dangerouslySetInnerHTML={{ __html: a.html }} />
           <p className="petunjuk">Sorot satu kalimat untuk membagikannya sebagai gambar.</p>
-          <Tautan href="#artikel">Artikel lainnya</Tautan>
+          {semua.length > 1 || <Tautan href="#awal">Kembali ke {d.nama}</Tautan>}
         </article>
+        <BagianArtikel d={d} kecuali={a} />
         <BagianAjakan d={d} judul={d === induk ? 'Bergabung dengan Ekosistem ChefGenie' : d.ajakan[0]} teks={d === induk ? 'Mari bersama membangun masa depan pangan Indonesia yang lebih baik.' : d.ajakan[1]} />
       </main>
       <Footer d={d} />

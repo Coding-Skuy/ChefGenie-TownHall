@@ -34,6 +34,7 @@ di `<alamat situs>/artikel/<judul-pendek>/`. Bagian Artikel di beranda baru munc
 setelah ada artikel yang terbit; beranda ChefGenie menampilkan enam terbaru dari
 semua divisi, jadi bangun dan terbitkan juga ChefGenie setiap ada artikel baru.
 
+- `urut` (angka, boleh kosong) mengatur urutan artikel yang tanggalnya sama.
 - `draf: true` menahan artikel dari situs. Lihat draf dengan `DRAF=1 npm run build`.
 - Hapus baris `draf` untuk menerbitkan, setelah isinya disetujui.
 - Jalankan `node skrip/gambar-bagikan.cjs` agar pratinjau tautannya ikut dibuat.
