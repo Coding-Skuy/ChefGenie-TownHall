@@ -8,39 +8,91 @@ urut: 1
 
 Menjelang panen, tengkulak datang ke kebun. Hasil bumi dilihat sebentar, ditaksir, lalu ditawar. Bagi banyak petani, tawaran itu terasa jauh di bawah jerih payahnya. Menolaknya pun tidak mudah, karena cabai dan tomat tidak bisa menunggu lama.
 
-## Biaya yang sering tidak ikut dihitung
+Di titik itu, semua pekerjaan berbulan-bulan diringkas menjadi satu angka. Anehnya, orang yang paling tahu berapa biayanya justru sering menjadi orang terakhir yang berbicara soal harga.
 
-Sebelum panen, petani sudah mengeluarkan uang untuk banyak hal:
+## Biaya yang sudah keluar sebelum ada pembeli
+
+Saat tawaran datang, petani sudah lebih dulu mengeluarkan uang untuk banyak hal:
 
 - bibit yang baik,
 - pengolahan dan peremajaan lahan,
 - pupuk dan kompos,
 - tenaga saat menanam, merawat, dan memanen.
 
-Hasil panen harus menutup semua itu, sekaligus menjadi modal musim berikutnya. Kalau harga jual hanya cukup untuk hari ini, musim depan dimulai dengan utang.
+Hasil panen harus menutup semua itu, sekaligus menjadi modal musim berikutnya. Kalau harga jual hanya cukup untuk kebutuhan hari ini, musim depan dimulai dengan utang. Yang pertama dikurangi biasanya kompos dan perawatan tanah, karena akibatnya tidak langsung kelihatan. Beberapa musim kemudian, hasil kebun ikut turun.
 
-> Harga panen seharusnya dimulai dari biaya petani, bukan dari taksiran pembeli.
+Karena itu, harga panen menyangkut lebih dari untung hari ini. Harga menentukan apakah lahan yang sama masih sanggup ditanami dengan baik tahun depan.
 
-## Mengapa tengkulak tetap dipilih
+> Harga panen seharusnya dimulai dari biaya petani, baru kemudian bertemu dengan kemampuan pasar.
 
-Tengkulak bertahan bukan tanpa alasan. Biasanya mereka datang langsung ke kebun, membayar tunai, dan mau memborong. Ada juga yang meminjamkan modal. Jalan keluar bagi petani harus menjawab kebutuhan itu juga, bukan hanya menjanjikan harga yang lebih baik.
+## Mengapa taksiran pembeli sering menang
+
+Tengkulak bertahan karena mengerjakan hal yang memang dibutuhkan. Biasanya mereka datang langsung ke kebun, membayar tunai, dan mau memborong. Ada juga yang meminjamkan modal. Mereka pun menanggung risiko: barang bisa rusak di jalan, dan harga di pasar bisa turun sebelum barangnya laku.
+
+Masalahnya ada pada informasi yang tidak seimbang. Pembeli baru saja dari pasar dan tahu harga pagi itu. Petani mungkin hanya tahu harga dari tetangga, atau dari penjualan minggu lalu. Pembeli juga bisa pindah ke kebun lain, sedangkan cabai yang sudah merah harus segera dipetik.
+
+Jadi, meminta petani "lebih berani menawar" saja belum cukup. Keberanian perlu ditemani catatan biaya, kabar harga, dan pilihan pembeli lain.
+
+## Tiga angka yang perlu dipegang petani
+
+**Harga impas.** Ini biaya per kilogram, yaitu seluruh biaya dibagi berat yang benar-benar laku. Menjual di bawah angka ini berarti rugi.
+
+**Harga yang diharapkan.** Ini harga impas ditambah penghasilan dan simpanan modal musim depan. Angka ini milik Anda sendiri, karena kebutuhan setiap keluarga berbeda.
+
+**Harga pasar.** Ini harga yang sedang dibayar orang. Bandingkan mutu yang sama dan tempat jual yang sama. Harga eceran di kota tidak bisa langsung dibandingkan dengan harga di kebun, karena ada ongkos angkut, susut, dan upah penjual di antaranya.
+
+Kalau harga pasar lebih tinggi daripada harga yang diharapkan, keputusannya lebih mudah. Yang sulit adalah ketika harga pasar berada di antara impas dan harapan, atau malah di bawah keduanya.
+
+## Harga lebih tinggi, belum tentu uang lebih banyak
+
+Menentukan harga sendiri tetap membawa risiko. Mari lihat dengan angka contoh. Seorang petani punya 500 kilogram cabai. Seluruh biayanya Rp10.000.000, jadi harga impasnya Rp20.000 per kilogram kalau semua laku. Harga pasar sedang Rp26.000.
+
+Perkiraan jumlah yang laku di bawah ini juga rekaan, supaya perbedaannya terlihat:
+
+| Harga per kg | Terjual | Hasil setelah biaya |
+|---|---|---|
+| Rp22.000 | 500 kg | untung Rp1.000.000 |
+| Rp26.000 | 450 kg | untung Rp1.700.000 |
+| Rp32.000 | 250 kg | rugi Rp2.000.000 |
+
+Harga Rp32.000 terlihat paling menguntungkan di atas kertas. Namun, separuh panen tidak laku dan biaya tanamnya telanjur keluar. Harga Rp22.000 paling cepat habis, tetapi ada uang yang tidak terambil. Pilihan tengah menang dalam contoh ini. Di kebun yang sebenarnya, jawabannya bisa berbeda.
+
+Petani yang sedang butuh uang sekolah anak besok pagi boleh saja memilih harga yang lebih rendah. Itu keputusan yang masuk akal, selama diambil dengan sadar dan ia tahu berapa yang dilepaskan.
+
+## Saat rasa ikut menentukan harga
+
+Harga yang lahir dari lelah atau kesal sangat bisa dimengerti. "Pokoknya jangan di bawah harga tahun lalu" adalah kalimat yang wajar. Hanya saja, pembeli hari ini tidak ikut merasakan harga tahun lalu.
+
+Sebelum menyebut angka, coba jawab beberapa pertanyaan ini:
+
+1. Berapa harga impas saya untuk panen ini?
+2. Dari mana saya tahu harga pasar, dan kapan kabar itu didapat?
+3. Kalau tidak laku hari ini, berapa hari barangnya masih bagus?
+4. Berapa yang harus terjual supaya kebutuhan mendesak tertutup?
+5. Kalau ditolak, siapa pembeli berikutnya yang bisa dihubungi?
+
+Pertanyaan ketiga sering menjadi penentu. Bawang merah yang sudah kering memberi waktu lebih panjang untuk berpikir. Kangkung hampir tidak memberi waktu sama sekali.
+
+Anda juga tidak harus menjual semuanya di satu harga. Sebagian bisa dilepas cepat untuk menutup kebutuhan, sebagian lagi ditawarkan lebih tinggi kepada pembeli yang mencari mutu terbaik.
 
 ## Petani memutuskan, data mendampingi
 
-Menentukan harga sendiri tidak berarti memasang harga setinggi mungkin. Kalau terlalu tinggi, panen bisa tidak laku. Kalau terlalu rendah, biayanya tidak kembali.
-
-Karena itu, kami sedang merancang cara kerja seperti ini:
+Di ChefGenie, kami sedang merancang cara kerja seperti ini:
 
 1. Petani mencatat biaya tanam, lalu melihat biaya per kilogramnya.
-2. Titeny menampilkan harga pasar dan perkiraan beberapa hari ke depan.
+2. Titeny menampilkan harga pasar dan perkiraan sampai tujuh hari ke depan.
 3. Titeny menjelaskan risikonya bila harga dipasang rendah, sedang, atau tinggi.
 4. Petani memilih harganya sendiri.
 5. Lumbung mencarikan pembeli di harga itu.
 
-Contoh perhitungannya, dengan angka rekaan: biaya tanam Rp20.000 per kilogram dan harga pasar Rp26.000. Harga di bawah Rp20.000 berarti rugi. Harga Rp35.000 berisiko tidak laku. Di antara keduanya, petani punya ruang untuk memilih dengan sadar.
+Titeny adalah layanan data kami. Tugasnya memaparkan dan memberi saran. Perkiraannya bisa meleset, jadi tingkat ketepatannya juga dirancang untuk ditampilkan. Lumbung sendiri menyiapkan papan harga mingguan yang bisa dilihat semua pihak sebagai acuan. Pendapatan Lumbung direncanakan dari biaya angkut yang ditagih ke pembeli, dan tidak diambil dari selisih harga.
 
-## Masih kami rancang
+## Yang belum kami putuskan
 
-Lumbung belum dibuka untuk umum, dan cara kerja di atas masih bisa berubah. Salah satu pertanyaan yang belum terjawab: siapa yang menanggung selisihnya ketika harga pasar jatuh di bawah biaya tanam?
+Ada pertanyaan besar yang belum terjawab: siapa yang menanggung selisihnya ketika harga pasar jatuh di bawah biaya tanam?
 
-Kalau Anda petani, atau pernah mendampingi petani, kami ingin mendengar pengalaman Anda.
+Pakai contoh tadi. Harga impas Rp20.000, lalu harga pasar jatuh ke Rp15.000. Untuk 500 kilogram, ada kekurangan Rp2.500.000. Kalau petani yang menanggung, musim depannya terancam. Kalau pembeli yang diminta membayar lebih, ia bisa pindah. Kalau penyalur yang menutup, usahanya bisa ikut goyah. Dana cadangan bersama mungkin membantu, tetapi harus jelas siapa yang mengisinya dan kapan boleh dipakai.
+
+Kami belum memilih salah satunya. Cara mempertemukan harga pilihan petani dengan papan harga mingguan juga masih kami rancang. Lumbung belum dibuka untuk umum, jadi seluruh rencana di atas masih bisa berubah.
+
+Sambil menunggu, satu hal bisa dimulai malam ini: tulis semua biaya tanam yang masih Anda ingat. Angka itu akan berguna kepada siapa pun panen Anda nanti dijual.

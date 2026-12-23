@@ -131,6 +131,10 @@ summary::-webkit-details-marker { display: none; }
 .prosa li { margin-top: 8px; padding-left: 4px; }
 .prosa li::marker { color: var(--daun-2); font-weight: 600; }
 .prosa blockquote { margin: 34px 0; padding: 24px 28px; border-radius: var(--radius-lg); background: var(--accent); font: 650 22px/1.45 var(--font-heading); color: var(--cg-deep); }
+.prosa a { color: var(--text-link); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.prosa table { display: block; width: 100%; margin-block: 28px; overflow-x: auto; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.prosa th, .prosa td { min-width: 104px; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--border-subtle); text-align: left; vertical-align: top; }
+.prosa th { color: var(--cg-deep); font-weight: 600; border-bottom: 2px solid var(--cg-leaf); }
 .prosa img { border-radius: var(--radius-lg); }
 .sorot { position: absolute; z-index: 6; transform: translateX(-50%); min-height: 44px; white-space: nowrap; box-shadow: var(--shadow-hover); }
 
