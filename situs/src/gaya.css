@@ -150,6 +150,7 @@ summary::-webkit-details-marker { display: none; }
 .artikel > .petunjuk { margin-block: 32px 16px; }
 .prosa { font-size: 18px; line-height: 1.75; overflow-wrap: break-word; }
 .prosa > * { margin-top: 20px; }
+.blok-tabel { margin-block: 28px; }
 .prosa h2 { margin-top: 44px; font-size: 27px; }
 .prosa h3 { margin-top: 32px; }
 .prosa ul, .prosa ol { padding-left: 26px; }
@@ -165,6 +166,13 @@ summary::-webkit-details-marker { display: none; }
 .prosa img { border-radius: var(--radius-lg); }
 .ilustrasi { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); }
 .artikel > .ilustrasi { margin-top: 28px; }
+
+.bagikan-blok { display: flex; align-items: center; gap: 8px; width: fit-content; min-height: 44px; margin: 14px 0 -10px -12px; padding: 0 12px; border: 0; border-radius: var(--radius-pill); background: none; font: 600 15px/1 var(--font-body, inherit); color: var(--cg-forest); cursor: pointer; user-select: none; }
+.bagikan-blok:hover { background: rgba(23, 75, 61, .09); }
+.bagikan-blok svg { width: 17px; height: 17px; }
+.blok-tabel table { margin-bottom: 0; }
+.blok-tabel .bagikan-blok { margin: 6px 0 0 -12px; }
+.baca-saja { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Visual artikel (skrip/visual.mjs). Tiga warna data sudah diuji untuk buta warna di atas --surface-card. */
 .visual { --data-1: #1f7d4f; --data-2: #c98a12; --data-3: #a4502a; margin: 32px 0; padding: 24px 26px; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-card); font-size: 16px; line-height: 1.45; }

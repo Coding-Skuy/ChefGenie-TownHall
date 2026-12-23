@@ -114,13 +114,21 @@ export default function Artikel({ d, id }) {
   useEffect(() => {
     const cek = () => {
       const s = getSelection(), teks = s.toString().replace(/\s+/g, ' ').trim()
-      if (s.isCollapsed || !isi.current?.contains(s.anchorNode) || !isi.current.contains(s.focusNode) || teks.length < 12 || teks.length > 280) return setPilih(null)
+      if (s.isCollapsed || !isi.current?.contains(s.anchorNode) || !isi.current.contains(s.focusNode) || teks.length < 12) return setPilih(null)
       const r = s.getRangeAt(0).getBoundingClientRect()
       setPilih({ teks, x: Math.min(Math.max(r.left + r.width / 2, 100), innerWidth - 100) + scrollX, y: r.bottom + scrollY + 12 })
     }
     document.addEventListener('selectionchange', cek)
     return () => document.removeEventListener('selectionchange', cek)
   }, [])
+  const bagikanBlok = (e) => {
+    const blok = e.target.closest('.bagikan-blok')?.parentElement
+    if (!blok) return
+    if (blok.matches('blockquote')) return setStudio(bahan(d, a, { kutipan: blok.querySelector('p').innerText.trim() }))
+    let j = blok
+    if (!blok.matches('.visual')) while (j && !/^H[23]$/.test(j.tagName)) j = j.previousElementSibling
+    setStudio(bahan(d, a, { blok: blok.querySelector('table') ?? blok, judulBlok: (j === blok ? blok.querySelector('figcaption') : j)?.innerText ?? a.judul }))
+  }
   return (
     <>
       <Navbar d={d} artikel={a} kini="./artikel/" ajakan={ajakan(d)} menu={menu} />
@@ -134,8 +142,8 @@ export default function Artikel({ d, id }) {
             <div className="artikel-alat"><p>{tanggal(a.tanggal)}, {a.menit} menit baca</p><Bagikan d={d} artikel={a} kelas="tombol kedua">Bagikan artikel</Bagikan></div>
           </header>
           <Ilustrasi a={a} />
-          <div className="prosa" ref={isi} dangerouslySetInnerHTML={{ __html: a.html }} />
-          <p className="petunjuk">Sorot satu kalimat untuk membagikannya sebagai gambar.</p>
+          <p className="petunjuk">Sorot satu kalimat untuk membagikannya sebagai gambar, atau tekan Bagikan di bawah gambar, tabel, dan kutipan.</p>
+          <div className="prosa" ref={isi} onClick={bagikanBlok} dangerouslySetInnerHTML={{ __html: a.html }} />
           {a.seri && <Seri a={a} d={d} />}
           {semua.length > 1 || <Tautan href="#awal">Kembali ke {d.nama}</Tautan>}
         </article>
@@ -143,7 +151,7 @@ export default function Artikel({ d, id }) {
         <Penutup d={d} />
       </main>
       <Footer d={d} />
-      {pilih && !studio && <button type="button" className="tombol utama sorot" style={{ left: pilih.x, top: pilih.y }} onMouseDown={(e) => e.preventDefault()} onClick={() => setStudio(bahan(d, a, pilih.teks))}>Bagikan kutipan</button>}
+      {pilih && !studio && <button type="button" className="tombol utama sorot" style={{ left: pilih.x, top: pilih.y }} onMouseDown={(e) => e.preventDefault()} disabled={pilih.teks.length > 280} onClick={() => setStudio(bahan(d, a, { kutipan: pilih.teks }))}>{pilih.teks.length > 280 ? 'Terlalu panjang, paling banyak 280 huruf' : 'Bagikan kutipan'}</button>}
       {studio && <Studio it={studio} tutup={() => { setStudio(null); setPilih(null) }} />}
     </>
   )

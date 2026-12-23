@@ -51,6 +51,9 @@ ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, 
   ```
   ````
 
+  Tiap visual, tabel, dan kutipan otomatis mendapat tombol Bagikan yang memotretnya
+  menjadi poster (`src/studio/potret.js`).
+
   Bentuk isi tiap jenis tertulis di `skrip/visual.mjs`. Ikon memakai nama dari lucide.dev.
 - `draf: true` menahan artikel dari situs. Lihat draf dengan `DRAF=1 npm run build`.
 - Hapus baris `draf` untuk menerbitkan, setelah isinya disetujui.

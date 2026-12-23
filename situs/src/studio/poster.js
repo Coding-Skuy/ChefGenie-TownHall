@@ -1,5 +1,7 @@
 // Menggambar poster bermerek di kanvas. Setiap teks mengecil sampai muat di kotaknya.
 export const UKURAN = { cerita: [1080, 1920], feed: [1080, 1350], kartu: [1200, 630] }
+/** Ruang untuk potret blok artikel di tiap bentuk poster. */
+export const RUANG = { cerita: { w: 960, h: 1010 }, feed: { w: 960, h: 960 } }
 export const TATA = [['foto', 'Foto'], ['kartu', 'Kartu'], ['belah', 'Belah'], ['poster', 'Poster'], ['kutipan', 'Kutipan'], ['minimal', 'Minimal']]
 export const WARNA = [
   { id: 'krem', nama: 'Krem', bg: '#FAF5E9', judul: '#10372F', teks: '#33443C', aksen: '#EABF62', pil: '#DCEACD', diPil: '#10372F' },
@@ -109,7 +111,14 @@ export async function gambar(o, warna, format, tata) {
   c.fillStyle = p.bg; c.fillRect(0, 0, W, H)
   const kakiBiasa = (w = A.w) => kaki(c, o, p, sisi, yKaki, w, s)
 
-  if (tata === 'foto') {
+  if (o.blok) {
+    const r = RUANG[format], k = Math.min(r.w / o.blok.width, r.h / o.blok.height), w = o.blok.width * k, h = o.blok.height * k
+    const y0 = atas - (cerita ? 0 : 20), x = (W - w) / 2, y = y0 + (r.h - h) / 2
+    c.save(); c.shadowColor = 'rgba(16,55,47,.16)'; c.shadowBlur = 40; c.shadowOffsetY = 12; c.fillStyle = '#FFFCF5'; kotak(c, x + 2, y + 2, w - 4, h - 4, 20 * k * 2.5); c.fill(); c.restore()
+    c.drawImage(o.blok, x, y, w, h)
+    const f = pas(c, `Dari: ${o.sumber}`, fTebal, A.w, 100 * s, 34 * s, 24, 1.3)
+    c.fillStyle = p.teks; c.font = fTebal(f.s); tulis(c, f.b, sisi, y0 + r.h + 34, f.s, 1.3); kakiBiasa()
+  } else if (tata === 'foto') {
     const h = cerita ? 960 : 660, x0 = W * .54
     foto(c, img, lebar ? x0 : 0, 0, lebar ? W - x0 : W, lebar ? H : h)
     const g = lebar ? c.createLinearGradient(x0, 0, x0 + 150, 0) : c.createLinearGradient(0, h - 200, 0, h)

@@ -36,6 +36,10 @@ const jenis = {
   hitung: (b) => b.map(([i, n, dari, ket]) => `<div class="deret" aria-hidden="true">${Array.from({ length: angka(dari) }, (_, x) => `<span${x < angka(n) ? ' class="isi"' : ''}>${ikon(i)}</span>`).join('')}</div><p class="deret-ket">${aman(ket)}</p>`).join(''),
 }
 
+const tombol = (apa) => `<button type="button" class="bagikan-blok">${ikon('share-2')}<span>Bagikan<span class="baca-saja"> ${apa}</span></span></button>`
+/** Tabel dan kutipan juga mendapat tombol bagikan. */
+export const beriTombol = (html) => html.replaceAll('<table>', '<div class="blok-tabel"><table>').replaceAll('</table>', `</table>${tombol('tabel ini sebagai gambar')}</div>`).replaceAll('</blockquote>', `${tombol('kutipan ini')}</blockquote>`)
+
 /** Penggambar blok kode untuk marked. */
 export const penggambar = {
   code({ text, lang }) {
@@ -46,6 +50,6 @@ export const penggambar = {
       else k[g.slice(0, g.indexOf(':')).trim()] = g.slice(g.indexOf(':') + 1).trim()
     }
     if (!k.judul || !b.length) throw new Error(`Visual ${lang} belum punya judul atau isi`)
-    return `<figure class="visual v-${lang}"><figcaption>${aman(k.judul)}</figcaption>${jenis[lang](b, k)}${k.catatan ? `<p class="visual-catatan">${aman(k.catatan)}</p>` : ''}</figure>\n`
+    return `<figure class="visual v-${lang}"><figcaption>${aman(k.judul)}</figcaption>${jenis[lang](b, k)}${k.catatan ? `<p class="visual-catatan">${aman(k.catatan)}</p>` : ''}${tombol('gambar ini')}</figure>\n`
   },
 }
