@@ -1,0 +1,10 @@
+:root {
+  --font-heading: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter Variable', Inter, system-ui, sans-serif;
+  --text-hero: clamp(36px, 4.6vw, 60px);
+  --text-section: clamp(28px, 3vw, 40px);
+  --text-card: 22px;
+  --text-lead: 18px;
+  --text-base: 16px;
+  --text-nav: 14px;
+}

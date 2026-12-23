@@ -8,9 +8,9 @@ const d = slug === 'chefgenie' ? induk : divisi[slug]
 if (!d) throw new Error(`Divisi tidak dikenal: ${slug}`)
 
 const ikon = encodeURIComponent(
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="${d.warna.utama}"/><text x="16" y="23" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">${d.nama[0]}</text></svg>`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#174B3D"/><text x="16" y="23" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#fff">${d.nama[0]}</text></svg>`,
 )
-const isi = { JUDUL: `${d.nama}: ${d.kategori}`, RINGKAS: d.ringkas, WARNA: d.warna.utama, IKON: ikon }
+const isi = { JUDUL: `${d.nama}: ${d.kategori}`, RINGKAS: d.ringkas, WARNA: '#FAF5E9', IKON: ikon }
 
 export default defineConfig({
   base: './', // alamat relatif: jalan di alamat GitHub Pages mana pun

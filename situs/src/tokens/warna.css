@@ -1,0 +1,20 @@
+/* ChefGenie Design System v1.0: Modern Nusantara */
+:root {
+  --cg-forest: #174b3d;
+  --cg-deep: #10372f;
+  --cg-cream: #faf5e9;
+  --cg-leaf: #8baa65;
+  --cg-gold: #eabf62;
+  --cg-brown: #94704c;
+
+  --surface-primary: var(--cg-cream);
+  --surface-card: #fffcf5;
+  --surface-tint: #f3ebd8;
+  --border-subtle: #e8ddc8;
+  --text-body: #33443c;
+  --text-muted: #5a665d;
+  --text-link: #7a5630; /* cokelat tanah yang digelapkan agar terbaca di atas krem */
+
+  /* Aksen divisi. Satu komponen hanya memakai satu aksen. */
+  --accent: var(--surface-tint);
+}

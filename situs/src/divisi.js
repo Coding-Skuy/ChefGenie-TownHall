@@ -3,7 +3,9 @@
 export const divisi = {
   lumbung: {
     nama: 'Lumbung', repo: 'Lumbung-TownHall', kategori: 'Supply & Distribution',
-    warna: { utama: '#2E7D32', gelap: '#1B4D1F', aksen: '#F9A825', muda: '#E3F0DC' },
+    aksen: '#DCEACD',
+    cta: 'Pahami jalur panennya', untuk: 'Untuk petani dan dapur',
+    ajakan: ['Petani, dapur, atau pedagang?', 'Ceritakan panen yang Anda punya atau pasokan yang Anda butuhkan.'],
     judul: 'Panen petani kecil, sampai ke pembeli dengan harga terbuka',
     ringkas: 'Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya.',
     cerita: 'Petani kecil sering menjual panen tanpa tahu harga yang wajar. Di sisi lain, dapur dan pedagang butuh pasokan yang mutunya jelas dan datang tepat waktu.',
@@ -18,7 +20,9 @@ export const divisi = {
   },
   titipo: {
     nama: 'TitipO', repo: 'TitipO-TownHall', kategori: 'Community Commerce',
-    warna: { utama: '#0E7C5A', gelap: '#084936', aksen: '#F5A524', muda: '#DCF0E7' },
+    aksen: '#D8ECE3',
+    cta: 'Lihat cara menitip', untuk: 'Untuk keluarga dan pedagang keliling',
+    ajakan: ['Punya pedagang langganan?', 'Ceritakan cara Anda belanja harian. Masukan itu membantu kami merancang TitipO.'],
     judul: 'Titip belanja ke pedagang keliling langganan',
     ringkas: 'TitipO menghubungkan rumah tangga dengan pedagang keliling yang disukai dan dipercaya untuk titip belanja.',
     cerita: 'Banyak keluarga punya pedagang sayur langganan, tetapi tidak tahu barang yang dicari masih ada atau tidak. Pedagangnya juga berangkat tanpa tahu apa yang akan dibeli hari itu.',
@@ -33,7 +37,9 @@ export const divisi = {
   },
   pasaree: {
     nama: 'Pasaree', repo: 'Pasaree-TownHall', kategori: 'Marketplace & Commerce',
-    warna: { utama: '#B04A31', gelap: '#6B2919', aksen: '#E0A100', muda: '#F8E6DC' },
+    aksen: '#F5DED0',
+    cta: 'Lihat cara buka lapak', untuk: 'Untuk penjual kecil dan produsen lokal',
+    ajakan: ['Punya produk lokal?', 'Ceritakan apa yang Anda jual dan apa yang paling menyulitkan saat berjualan.'],
     judul: 'Pasar tradisional yang bisa dibuka dari rumah',
     ringkas: 'Pasaree adalah pasar digital untuk pedagang keliling, pedagang pasar tradisional, dan produsen lokal.',
     cerita: 'Banyak penjual kecil punya barang bagus, tetapi pembelinya hanya orang yang lewat. Pembeli pun sulit menemukan produk lokal yang mutu dan harganya jujur.',
@@ -48,7 +54,9 @@ export const divisi = {
   },
   pawonee: {
     nama: 'Pawonee', repo: 'Pawonee-TownHall', kategori: 'AI Cooking Assistant',
-    warna: { utama: '#C2470A', gelap: '#6E2A08', aksen: '#2F9E44', muda: '#FFE9D6' },
+    aksen: '#F8E2C9',
+    cta: 'Lihat cara memilih menu', untuk: 'Untuk yang memasak setiap hari',
+    ajakan: ['Masak apa hari ini?', 'Ceritakan masakan harian Anda dan bahan yang paling sering tersisa.'],
     judul: 'Bingung masak apa? Mulai dari bahan yang ada',
     ringkas: 'Pawonee adalah asisten memasak untuk keluarga dan pelaku usaha kuliner kecil.',
     cerita: 'Setiap hari orang yang memasak harus memutuskan menu dengan bahan, waktu, dan uang yang terbatas. Bahan yang terlupa akhirnya terbuang.',
@@ -63,7 +71,9 @@ export const divisi = {
   },
   pedaree: {
     nama: 'Pedaree', repo: 'Pedaree-TownHall', kategori: 'Smart Pantry',
-    warna: { utama: '#1A7F37', gelap: '#1F2328', aksen: '#D99A1C', muda: '#EDF0E6' },
+    aksen: '#E8E8D8',
+    cta: 'Lihat cara mencatat stok', untuk: 'Untuk dapur rumah dan usaha makanan',
+    ajakan: ['Bagaimana Anda mencatat isi dapur?', 'Ceritakan cara Anda sekarang, termasuk kalau belum pernah mencatatnya.'],
     judul: 'Tahu isi dapur sebelum bahan habis atau basi',
     ringkas: 'Pedaree membantu mengelola stok dapur rumah tangga, resto, dan usaha makanan.',
     cerita: 'Isi dapur mudah terlupa. Yang masih ada dibeli lagi, yang habis baru ketahuan saat memasak, dan yang di belakang rak lewat tanggalnya.',
@@ -78,7 +88,9 @@ export const divisi = {
   },
   titeny: {
     nama: 'Titeny', repo: 'Titeny-TownHall', kategori: 'AI Insight Platform',
-    warna: { utama: '#946600', gelap: '#4A3300', aksen: '#1B7A3D', muda: '#F6EBCB' },
+    aksen: '#F2E8BF',
+    cta: 'Lihat cara membaca pola', untuk: 'Untuk pengambil keputusan di rantai pangan',
+    ajakan: ['Punya data atau pertanyaan soal harga pangan?', 'Ceritakan keputusan apa yang paling sering harus Anda tebak.'],
     judul: 'Membaca pola pasar, agar keputusan tidak asal tebak',
     ringkas: 'Titeny mengubah data menjadi wawasan dan prediksi untuk dipakai lima divisi ChefGenie lainnya.',
     cerita: 'Kapan sebaiknya menjual? Berapa stok untuk besok? Pertanyaan ini muncul setiap hari, dan jawabannya masih sering mengandalkan perkiraan.',
@@ -93,21 +105,42 @@ export const divisi = {
   },
 }
 export const alamat = (d) => `https://coding-skuy.github.io/${d.repo}/`
+export const dokumen = (d) => `https://github.com/Coding-Skuy/${d.repo}`
+// Satu-satunya saluran umum saat ini. Ganti di sini bila sudah ada WhatsApp atau formulir.
+export const kontak = (d) => `${dokumen(d)}/issues/new`
+
+// Urutan perjalanan pangan. Setelah Titeny, putaran kembali ke Lumbung.
+export const perjalanan = [
+  ['lumbung', 'Panen dan pengumpulan', 'Hasil panen dikumpulkan, disortir, dan didistribusikan.'],
+  ['pasaree', 'Pasar digital', 'Produk ditawarkan kepada pembeli lewat etalase digital.'],
+  ['titipo', 'Titip dan antar', 'Pesanan keluarga dihubungkan dengan pedagang keliling.'],
+  ['pedaree', 'Stok dapur', 'Persediaan bahan dicatat dan dipantau.'],
+  ['pawonee', 'Memasak', 'Bahan yang ada dipakai untuk masakan sehari-hari.'],
+  ['titeny', 'Data dan wawasan', 'Harga dan aktivitas pangan menjadi bekal keputusan berikutnya.'],
+]
 
 // Halaman induk yang menyatukan keenam divisi.
 export const induk = {
-  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Dari kebun sampai dapur',
-  warna: { utama: '#1F5F7D', gelap: '#17384A', aksen: '#E9A23B', muda: '#DCEBF1' },
-  judul: 'Enam usaha untuk pangan yang lebih adil dan tidak terbuang',
-  ringkas: 'ChefGenie menyatukan enam usaha yang membantu petani, pedagang, dan dapur keluarga.',
-  cerita: 'Petani ingin harga yang adil. Keluarga ingin harga yang stabil. Di antara keduanya, masih banyak bahan makanan yang terbuang. Satu usaha saja tidak cukup untuk menyelesaikan semuanya.',
-  // Perjalanan satu bahan melewati keenam divisi.
-  perjalanan: [
-    ['lumbung', 'Dipanen dan disortir', 'Kangkung dari petani dikumpulkan, dipilah, lalu diantar.'],
-    ['pasaree', 'Dijual di pasar digital', 'Penjual kecil menawarkannya ke lebih banyak pembeli.'],
-    ['titipo', 'Dititip ke langganan', 'Keluarga bisa menitipnya ke pedagang keliling yang dipercaya.'],
-    ['pedaree', 'Dicatat di dapur', 'Ada pengingat sebelum kangkungnya layu.'],
-    ['pawonee', 'Dimasak', 'Ada saran masakan dari bahan yang tersedia.'],
-    ['titeny', 'Menjadi pelajaran', 'Data harga dan penjualan membantu keputusan berikutnya.'],
+  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem pangan Indonesia', aksen: '#FAF5E9',
+  judul: 'Satu ekosistem pangan, dari petani sampai meja makan',
+  ringkas: 'ChefGenie menghubungkan petani, pedagang, dan dapur keluarga lewat enam layanan yang saling meneruskan.',
+  cerita: 'Petani ingin harga yang adil. Keluarga ingin harga yang stabil. Di antara keduanya, masih banyak bahan makanan yang terbuang.',
+  nilai: [
+    ['adil', 'Pangan yang adil', 'Harga acuan terbuka, sehingga petani dan pembeli melihat angka yang sama.'],
+    ['hemat', 'Lebih sedikit terbuang', 'Panen disortir dan stok dapur dipantau supaya bahan terpakai pada waktunya.'],
+    ['lokal', 'Berpihak ke usaha lokal', 'Pedagang keliling, pasar tradisional, dan produsen kecil tetap menjadi pelaku utama.'],
+    ['inklusif', 'Teknologi untuk semua', 'AI bekerja dengan bahasa, takaran, dan kebiasaan yang sudah akrab di dapur kita.'],
+  ],
+  dampak: [
+    ['Ekonomi petani', 'Petani menerima bagian harga yang adil.', 'Harga yang diterima petani dibandingkan dengan harga acuan'],
+    ['Efisiensi distribusi', 'Panen kecil diantar bersama dalam satu perjalanan.', 'Muatan yang terisi di setiap perjalanan'],
+    ['Transparansi harga', 'Harga yang tampil sama dengan harga yang dibayar.', 'Selisih harga tampil dan harga bayar'],
+    ['Pengurangan limbah', 'Bahan yang layak dimakan sampai ke piring.', 'Berat bahan yang terbuang di gudang dan dapur'],
+  ],
+  mitra: [
+    ['Petani dan kelompok tani', 'Bawa hasil panen dan pengalaman lapangan.', 'lumbung'],
+    ['Pedagang dan produsen lokal', 'Bantu kami memahami cara berjualan yang sebenarnya.', 'pasaree'],
+    ['Keluarga dan usaha kuliner', 'Ceritakan masalah belanja, stok, dan memasak setiap hari.', 'pawonee'],
+    ['Mitra data dan teknologi', 'Bantu membuat prediksi pangan yang bisa dipercaya.', 'titeny'],
   ],
 }

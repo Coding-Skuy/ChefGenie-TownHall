@@ -3,9 +3,20 @@
 Halaman ide bisnis ChefGenie dan enam divisinya. React + Vite, satu kode untuk
 tujuh situs.
 
-- Isi teks dan warna: `src/divisi.js` (sumber: VISI-MISI dan BRD 00 v1.0.1).
-- Halaman induk ChefGenie: `src/Induk.jsx`.
-- Gambar: `src/Gambar.jsx`. Tampilan: `src/gaya.css`.
+## ChefGenie Design System v1.0: Modern Nusantara
+
+- Token: `src/tokens/` (`warna.css`, `tipografi.css`, `ruang.css`). Ubah nilai di
+  sini, jangan menulis warna baru di komponen.
+- Komponen bersama: `src/komponen/dasar.jsx`. Susunan halaman: `src/bagian/`.
+- Ilustrasi isometrik: `src/ilustrasi/iso.jsx` (alat gambar) dan `adegan.jsx`
+  (enam adegan). Semua asli dan berupa SVG, tanpa foto atau aset pihak lain.
+- Isi teks, aksen divisi, dan tautan kontak: `src/divisi.js`.
+- Hijau hutan untuk tombol dan judul, krem untuk latar, emas untuk sorotan.
+  Aksen divisi hanya untuk bidang latar, bukan warna teks. Satu komponen
+  memakai satu aksen.
+
+React dipakai khusus untuk situs ini. Aplikasi web divisi tetap mengikuti stack
+di dokumen divisi.
 
 ```sh
 npm ci
