@@ -99,6 +99,14 @@ const adegan = {
     <Cabai x={398} y={262} r={18} /><Cabai x={426} y={266} r={-6} />
   </>,
 }
+// Suasana pasar untuk halaman induk: lapak, gerobak, dan peti panen.
+export function GambarPasar({ divisi, c, label }) {
+  const taruh = (slug, x, y, w) => {
+    const Adegan = adegan[slug], warna = divisi[slug].warna
+    return <svg x={x} y={y} width={w} height={(w * 330) / 420} viewBox="40 30 420 330"><Lantai c={c} /><Adegan c={warna} /></svg>
+  }
+  return <svg viewBox="0 0 560 430" role="img" aria-label={label}>{taruh('pasaree', 0, 0, 340)}{taruh('titipo', 250, 66, 310)}{taruh('lumbung', 90, 216, 270)}</svg>
+}
 export default function Gambar({ slug, c, label }) {
   const Adegan = adegan[slug]
   return <svg viewBox="40 30 420 330" role="img" aria-label={label}><Lantai c={c} /><Adegan c={c} /></svg>

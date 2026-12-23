@@ -1,10 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { divisi } from './src/divisi.js'
+import { divisi, induk } from './src/divisi.js'
 
 // Pilih divisi: DIVISI=lumbung npm run dev
 const slug = process.env.DIVISI || 'lumbung'
-const d = divisi[slug]
+const d = slug === 'chefgenie' ? induk : divisi[slug]
 if (!d) throw new Error(`Divisi tidak dikenal: ${slug}`)
 
 const ikon = encodeURIComponent(

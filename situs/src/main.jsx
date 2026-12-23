@@ -1,11 +1,13 @@
 import { createRoot } from 'react-dom/client'
 import '@fontsource-variable/plus-jakarta-sans'
 import './gaya.css'
-import { divisi, alamat } from './divisi.js'
+import { divisi, induk, alamat } from './divisi.js'
 import Gambar from './Gambar.jsx'
+import Induk from './Induk.jsx'
 
 const slug = __DIVISI__
-const d = divisi[slug]
+const adalahInduk = slug === 'chefgenie'
+const d = adalahInduk ? induk : divisi[slug]
 for (const [k, v] of Object.entries(d.warna)) document.documentElement.style.setProperty(`--${k}`, v)
 
 function Situs() {
@@ -71,7 +73,7 @@ function Situs() {
 
         <section className="pita lembut">
           <div className="isi">
-            <h2>Bagian dari ChefGenie</h2>
+            <h2>Bagian dari <a href={alamat(induk)}>ChefGenie</a></h2>
             <p className="besar">ChefGenie terdiri dari enam usaha. Masing-masing menyelesaikan masalahnya sendiri, dan makin kuat saat terhubung.</p>
             <ul className="saudara">
               {Object.entries(divisi).filter(([k]) => k !== slug).map(([k, o]) => (
@@ -81,8 +83,8 @@ function Situs() {
           </div>
         </section>
       </main>
-      <footer className="pita kaki"><div className="isi">{d.nama}, bagian dari ChefGenie oleh Coding Skuy</div></footer>
+      <footer className="pita kaki"><div className="isi">{d.nama}, bagian dari <a href={alamat(induk)}>ChefGenie</a> oleh Coding Skuy</div></footer>
     </>
   )
 }
-createRoot(document.getElementById('root')).render(<Situs />)
+createRoot(document.getElementById('root')).render(adalahInduk ? <Induk /> : <Situs />)

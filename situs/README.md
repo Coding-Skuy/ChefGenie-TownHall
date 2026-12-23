@@ -1,14 +1,16 @@
 # Situs divisi ChefGenie
 
-Halaman ide bisnis untuk enam divisi. React + Vite, satu kode untuk enam situs.
+Halaman ide bisnis ChefGenie dan enam divisinya. React + Vite, satu kode untuk
+tujuh situs.
 
 - Isi teks dan warna: `src/divisi.js` (sumber: VISI-MISI dan BRD 00 v1.0.1).
+- Halaman induk ChefGenie: `src/Induk.jsx`.
 - Gambar: `src/Gambar.jsx`. Tampilan: `src/gaya.css`.
 
 ```sh
 npm ci
-DIVISI=pawonee npm run dev   # lihat satu divisi
-npm run build                # hasil: dist/<divisi>/
+DIVISI=pawonee npm run dev   # lihat satu divisi (atau DIVISI=chefgenie)
+npm run build                # hasil: dist/<nama>/
 ```
 
 ## Menerbitkan

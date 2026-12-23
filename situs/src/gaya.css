@@ -58,8 +58,21 @@ aside a { font-weight: 600; color: var(--gelap); }
 .saudara span { color: var(--redup); }
 .kaki { background: var(--gelap); color: #fff; padding-block: 28px; font-size: 15px; }
 
+/* Halaman induk */
+.tua .besar { color: #fff; opacity: .88; }
+.tua .oleh { font-weight: 650; opacity: 1; }
+.enam { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 36px; }
+.enam a { display: flex; flex-direction: column; height: 100%; padding: 22px 24px 26px; border-radius: 16px; background: var(--muda); text-decoration: none; }
+.enam svg { width: 78%; margin: 0 auto 14px; display: block; }
+.enam h3 { font-size: 25px; font-weight: 750; color: var(--gelap); }
+.enam .masalah { font-weight: 600; margin-block: 4px 8px; }
+.enam p { line-height: 1.5; }
+.enam span { margin-top: auto; padding-top: 16px; font-weight: 600; color: var(--gelap); text-decoration: underline; text-underline-offset: 4px; }
+.enam a:hover span { text-decoration-thickness: 2px; }
+
+@media (min-width: 761px) and (max-width: 1000px) { .enam { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
-  .dua, .satu, ol, .saudara li { grid-template-columns: minmax(0, 1fr); }
+  .dua, .satu, ol, .enam, .saudara li { grid-template-columns: minmax(0, 1fr); }
   .kepala { display: none; }
   nav { gap: 18px; font-size: 15px; }
   .pembuka svg { max-width: 440px; margin-inline: auto; }

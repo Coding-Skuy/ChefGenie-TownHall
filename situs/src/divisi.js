@@ -93,3 +93,21 @@ export const divisi = {
   },
 }
 export const alamat = (d) => `https://coding-skuy.github.io/${d.repo}/`
+
+// Halaman induk yang menyatukan keenam divisi.
+export const induk = {
+  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Dari kebun sampai dapur',
+  warna: { utama: '#1F5F7D', gelap: '#17384A', aksen: '#E9A23B', muda: '#DCEBF1' },
+  judul: 'Enam usaha untuk pangan yang lebih adil dan tidak terbuang',
+  ringkas: 'ChefGenie menyatukan enam usaha yang membantu petani, pedagang, dan dapur keluarga.',
+  cerita: 'Petani ingin harga yang adil. Keluarga ingin harga yang stabil. Di antara keduanya, masih banyak bahan makanan yang terbuang. Satu usaha saja tidak cukup untuk menyelesaikan semuanya.',
+  // Perjalanan satu bahan melewati keenam divisi.
+  perjalanan: [
+    ['lumbung', 'Dipanen dan disortir', 'Kangkung dari petani dikumpulkan, dipilah, lalu diantar.'],
+    ['pasaree', 'Dijual di pasar digital', 'Penjual kecil menawarkannya ke lebih banyak pembeli.'],
+    ['titipo', 'Dititip ke langganan', 'Keluarga bisa menitipnya ke pedagang keliling yang dipercaya.'],
+    ['pedaree', 'Dicatat di dapur', 'Ada pengingat sebelum kangkungnya layu.'],
+    ['pawonee', 'Dimasak', 'Ada saran masakan dari bahan yang tersedia.'],
+    ['titeny', 'Menjadi pelajaran', 'Data harga dan penjualan membantu keputusan berikutnya.'],
+  ],
+}
