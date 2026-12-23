@@ -45,7 +45,7 @@ Kalau harganya ternyata tetap Rp7.000, petani justru kehilangan Rp500 per kilo. 
 
 ### Di lapangan
 
-Di atas kertas ini bagus. Di lapangan, kajian [Bank Indonesia](https://www.bi.go.id/id/umkm/penelitian/Pages/Kajian-dan-Publkasi-Sektor-Riil.aspx) di Kuningan menemukan batas minimal 10 ton sulit dipenuhi petani, dan prosedur kreditnya dianggap rumit. Dalam simulasinya, untung petani hanya naik menjadi sekitar 5%, sedangkan pengelola gudang bisa jauh lebih besar. Karena itu, kajian tersebut menyarankan bagi hasil antara koperasi dan petani.
+Di atas kertas ini bagus. Di lapangan, kajian [Bank Indonesia](https://www.bi.go.id/id/umkm/penelitian/Pages/Kajian-dan-Publkasi-Sektor-Riil.aspx) di Kuningan menemukan batas minimal 10 ton sulit dipenuhi petani, dan prosedur kreditnya dianggap rumit. Dalam [simulasinya](<https://www.bi.go.id/id/umkm/penelitian/Documents/Buku%20BI%204_Kajian%20Peningkatan%20Resi%20Gudang.pdf>), untung petani tetap Rp118 per kilo, sama seperti tanpa resi gudang. Itu kira-kira 5% dari total untung, sedangkan pengelola gudang yang menggiling sendiri gabahnya mendapat sampai 75%. Karena itu, kajian tersebut menyarankan bagi hasil antara koperasi dan petani.
 
 Bayangkan petani yang panennya 1,5 ton. Ia perlu mengajak enam petani lain dengan hasil serupa untuk mencapai 10 ton. Mutu dan kadar air gabah mereka juga harus sesuai. Pada akhirnya, resi gudang untuk petani kecil tetap membutuhkan kelompok.
 
@@ -65,9 +65,11 @@ Pelajaran ini relevan sekarang, ketika pemerintah ingin memakai Koperasi Desa Me
 
 ## Platform digital: menjawab soal jarak
 
-TaniHub mencoba mempertemukan petani dan pembeli lewat aplikasi. Pada Maret 2022, layanan untuk konsumen rumahan dihentikan, gudang di Bandung dan Bali ditutup, dan fokusnya pindah ke pembeli bisnis. Akhir tahun itu, perusahaan menghadapi permohonan penundaan pembayaran utang di pengadilan ([Bisnis.com](https://teknologi.bisnis.com/read/20221220/266/1609933/bukan-phk-startup-tanihub-hadapi-permohonan-pkpu)).
+TaniHub mencoba mempertemukan petani dan pembeli lewat aplikasi. Pada Februari 2022, layanan untuk konsumen rumahan dihentikan, gudang di Bandung dan Bali ditutup, dan fokusnya pindah ke pembeli bisnis ([Katadata](https://katadata.co.id/desysetyowati/digital/621ad1ac22330/startup-tanihub-tutup-dua-gudang-dan-phk-karyawan)). Akhir tahun itu, perusahaan menghadapi permohonan penundaan pembayaran utang di pengadilan ([Bisnis.com](https://teknologi.bisnis.com/read/20221220/266/1609933/bukan-phk-startup-tanihub-hadapi-permohonan-pkpu)).
 
-Saya tidak tahu semua yang terjadi di dalam perusahaannya. Tetapi menurut saya, ada pelajaran yang jelas. Aplikasi bisa memotong perantara, tetapi tidak bisa memotong truk, gudang, sortir, dan risiko sayur busuk. Biaya itu hanya pindah tangan.
+Ceritanya bukan hanya soal ongkos. Pada Juni 2026, pengadilan tingkat pertama menjatuhkan vonis dalam perkara korupsi dana investasi di perusahaan itu ([Katadata](https://katadata.co.id/digital/startup/6a33ab7deb006/siapa-donald-dan-aldi-eks-bos-mdi-ventures-yang-divonis-penjara-soal-tanihub)). Jadi, kejatuhannya tidak bisa dijelaskan oleh satu sebab saja.
+
+Meski begitu, menurut saya ada satu pelajaran yang tetap berlaku. Aplikasi bisa memotong perantara, tetapi tidak bisa memotong truk, gudang, sortir, dan risiko sayur busuk. Biaya itu hanya pindah tangan.
 
 > Aplikasi bisa memotong perantara, tetapi tidak bisa memotong truk, gudang, sortir, dan risiko sayur busuk.
 
@@ -102,4 +104,6 @@ Kalau tiga solusi ini bergantung pada orang yang menjalankannya, adakah tempat y
 - [Bank Indonesia: Kajian Peningkatan Pemanfaatan Sistem Resi Gudang](https://www.bi.go.id/id/umkm/penelitian/Pages/Kajian-dan-Publkasi-Sektor-Riil.aspx)
 - [Jurnal Bandar Maulana: KUD Moyudan 1975–1998](https://e-journal.usd.ac.id/index.php/BandarMaulana/article/download/5805/3031)
 - [Katadata: rencana rantai pasok Koperasi Desa Merah Putih (2026)](https://katadata.co.id/berita/industri/6a6853dcdebe0/pangkas-rantai-pasok-pemerintah-akan-jadikan-kdmp-penyalur-produk-pertanian)
+- [Katadata: TaniHub menutup dua gudang, Februari 2022](https://katadata.co.id/desysetyowati/digital/621ad1ac22330/startup-tanihub-tutup-dua-gudang-dan-phk-karyawan)
+- [Katadata: vonis perkara investasi TaniHub, Juni 2026](https://katadata.co.id/digital/startup/6a33ab7deb006/siapa-donald-dan-aldi-eks-bos-mdi-ventures-yang-divonis-penjara-soal-tanihub)
 - [Bisnis.com: TaniHub, Desember 2022](https://teknologi.bisnis.com/read/20221220/266/1609933/bukan-phk-startup-tanihub-hadapi-permohonan-pkpu)

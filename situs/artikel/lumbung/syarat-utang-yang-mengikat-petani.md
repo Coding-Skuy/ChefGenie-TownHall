@@ -46,6 +46,8 @@ Kalau dipikir, itu dua hal yang memang paling dibutuhkan: uang hari ini, dan kep
 
 Berutang untuk usaha itu wajar. Yang menjerat adalah syaratnya. Kalau pinjaman mewajibkan panen dijual ke pemberi pinjaman, petani kehilangan hak memilih pembeli. Saat panen raya, ketika semua orang menjual bersamaan, ia hanya bisa menerima harga yang disebut. Uangnya dipakai melunasi utang, lalu musim berikutnya ia meminjam lagi.
 
+Pola ini tercatat di Kuningan, Jawa Barat. Menurut kajian [Bank Indonesia](<https://www.bi.go.id/id/umkm/penelitian/Documents/Buku%20BI%204_Kajian%20Peningkatan%20Resi%20Gudang.pdf>) tahun 2017, sebagian besar petani di sana sudah meminjam modal dari tengkulak sebelum mulai menanam, dan harus langsung menjual gabahnya kepada tengkulak itu.
+
 ```alur
 judul: Lingkaran utang yang mengikat panen
 putar: Musim berikutnya meminjam lagi
@@ -97,5 +99,6 @@ Ada petani yang punya cara lain mendapat uang tunai tanpa menjanjikan panennya. 
 
 ## Sumber utama
 
+- [Bank Indonesia: Kajian Peningkatan Pemanfaatan Sistem Resi Gudang, 2017](<https://www.bi.go.id/id/umkm/penelitian/Documents/Buku%20BI%204_Kajian%20Peningkatan%20Resi%20Gudang.pdf>)
 - [BPS: Sensus Pertanian 2023, petani gurem](https://sensus.bps.go.id/topik/tabular/st2023/215/98808/2)
 - [Bisnis.com: peran tengkulak dan margin petani, April 2026](https://ekonomi.bisnis.com/read/20260428/12/1969952/het-tekan-margin-produsen-problematik-harga-pangan-makin-dalam)

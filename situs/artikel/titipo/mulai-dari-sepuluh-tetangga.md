@@ -15,7 +15,7 @@ Menurut saya, solusi untuk utang petani bisa dimulai dari pemandangan sekecil it
 
 ## Jepang: satu lembaga untuk banyak urusan
 
-Jepang punya JA, jaringan koperasi petani yang juga menjalankan bank dan asuransi. Petani bisa menabung, meminjam, dan menjual lewat lembaga yang sama. Tetapi JA tumbuh dengan perlindungan negara, termasuk hak monopoli pengumpulan beras di masa awalnya. Labanya pun banyak bertumpu pada bank dan asuransi, bukan pada hasil tani ([FFTC](https://ap.fftc.org.tw/node/678)). Jadi, modelnya tidak bisa disalin begitu saja.
+Jepang punya JA, jaringan koperasi petani yang juga menjalankan bank dan asuransi. Petani bisa menabung, meminjam, dan menjual lewat lembaga yang sama. Tetapi JA tumbuh dengan perlindungan negara, termasuk hak monopoli pengumpulan beras di masa awalnya ([FFTC](https://ap.fftc.org.tw/article/678)). Labanya pun terutama datang dari bank dan asuransi, yang menutup kerugian usaha taninya ([FFTC](https://ap.fftc.org.tw/article/3615)). Jadi, modelnya tidak bisa disalin begitu saja.
 
 ## Thailand: tetangga menjadi jaminan
 
@@ -99,7 +99,9 @@ Kalau di desamu sudah ada yang mencoba, ceritakan. Apa yang berhasil, dan apa ya
 
 ## Sumber utama
 
-- [FFTC: sistem koperasi pertanian JA di Jepang](https://ap.fftc.org.tw/node/678)
+- [FFTC: sistem koperasi pertanian JA di Jepang](https://ap.fftc.org.tw/article/678)
+- [FFTC: JA dan melemahnya jati diri sebagai kelompok tani](https://ap.fftc.org.tw/article/3615)
 - [Riceland Foods: tentang koperasinya](https://riceland.com/about)
 - [Bisnis.com: Credit Union Keling Kumang (2021)](https://kabar24.bisnis.com/read/20211013/16/1453925/ketika-solidaritas-dinilai-sebagai-asuransi)
+- [Gesuri.id: anggota dan aset Credit Union di Kalimantan Barat (2021)](https://www.gesuri.id/kerakyatan/soal-credit-union-maskendari-kami-sepakat-dengan-mgr-agus-b2cAYZ3xI)
 - [Kontan: pengembangan usaha Keling Kumang Group](https://keuangan.kontan.co.id/news/ini-cara-koperasi-keling-kumang-group-meningkatkan-bisnis-tahun-ini)

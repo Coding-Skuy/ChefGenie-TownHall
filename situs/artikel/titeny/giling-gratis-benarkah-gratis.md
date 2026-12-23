@@ -26,7 +26,7 @@ Orang sering menyebut keduanya "kulit padi", padahal nilainya jauh berbeda. Kala
 
 ## Berapa banyak yang ditinggalkan?
 
-Menurut data [Kementerian Pertanian](https://repository.pertanian.go.id/bitstreams/fdc88fce-3799-4b51-b2ea-d3cb3ff3efc1/download), sekam sekitar 15–20% dari gabah kering giling, sedangkan dedak dan bekatul 8–12%. Jadi, dari 100 kilo gabah kering, penggilingan mendapat kira-kira 10 kilo dedak.
+Menurut data [Kementerian Pertanian](https://repository.pertanian.go.id/bitstreams/fdc88fce-3799-4b51-b2ea-d3cb3ff3efc1/download), sekam sekitar 15–20% dari gabah kering giling, sedangkan dedak dan bekatul 8–12%. [Materi Universitas Jenderal Soedirman](https://www.ppbri.or.id/17/MATERI%20PRODUK%20TURUNAN%20PADI.pdf) mencatat kisaran yang sama. Jadi, dari 100 kilo gabah kering, penggilingan mendapat kira-kira 10 kilo dedak.
 
 Artinya, giling itu tidak gratis. Kita membayar dengan dedak. Bagi petani kecil, cara ini membantu karena tidak perlu uang tunai. Masalah baru muncul ketika nilainya tidak pernah dibicarakan.
 
@@ -42,7 +42,7 @@ catatan: Sekam dan dedak: Kementerian Pertanian, digambar dengan nilai tengahnya
 
 ## Mengapa keterbukaan itu penting
 
-Penelitian di [Sukorejo, Ponorogo](https://ejournal.iainponorogo.ac.id/index.php/antologihukum/article/download/243/126), misalnya, menilai petani dirugikan ketika bekatul diambil sebagai tambahan upah tanpa keterbukaan.
+Penelitian di [Sukorejo, Ponorogo](https://ejournal.iainponorogo.ac.id/index.php/antologihukum/article/download/243/126), misalnya, meneliti jasa giling keliling di satu desa. Pengambilan bekatul sebagai tambahan upah, tanpa keterbukaan dan kerelaan petani, dinilai bisa merugikan petani.
 
 Yang dipersoalkan di sana adalah "tanpa keterbukaan". Barter sendiri tidak salah. Penggilingan punya mesin, listrik atau solar, pekerja, dan suku cadang. Semua itu perlu dibayar dari suatu tempat. Kalau tidak dari uang tunai, ya dari dedak.
 
@@ -103,4 +103,5 @@ Satu dua petani yang menghitung sendiri memang belum mengubah keadaan. Bagian ke
 ## Sumber utama
 
 - [Kementerian Pertanian: hasil samping penggilingan padi](https://repository.pertanian.go.id/bitstreams/fdc88fce-3799-4b51-b2ea-d3cb3ff3efc1/download)
-- [Antologi Hukum, IAIN Ponorogo: upah penggilingan padi di Sukorejo](https://ejournal.iainponorogo.ac.id/index.php/antologihukum/article/download/243/126)
+- [Universitas Jenderal Soedirman: produk turunan dan hasil samping padi](https://www.ppbri.or.id/17/MATERI%20PRODUK%20TURUNAN%20PADI.pdf)
+- [Antologi Hukum, IAIN Ponorogo: upah jasa penggilingan padi keliling di Sukorejo (2021)](https://ejournal.iainponorogo.ac.id/index.php/antologihukum/article/download/243/126)
