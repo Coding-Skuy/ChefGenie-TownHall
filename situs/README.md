@@ -86,3 +86,11 @@ GitHub menerbitkan ulang situs setiap ada push ke `main` di repo tersebut.
 
 Jangan menulis testimoni, hasil, atau angka yang belum terjadi. Bagian "Sampai
 mana sekarang" harus selalu sesuai keadaan sebenarnya.
+
+## Purwarupa
+
+`skrip/purwarupa.mjs` adalah satu-satunya sumber purwarupa keenam divisi. Situs membacanya lewat
+`vite.config.js` dan menampilkannya di bagian Purwarupa (`src/bagian/Purwarupa.jsx`).
+`node skrip/kanvas.mjs <folder>` menulis berkas yang sama untuk kanvas Claude Design. Perubahan yang
+dibuat langsung di kanvas tidak ikut ke situs, jadi pindahkan dulu ke sumber ini. Semua isinya data
+contoh dan tidak ada yang dikirim atau disimpan.

@@ -38,7 +38,7 @@ export default function Induk() {
               {Object.entries(divisi).map(([k, o]) => (
                 <li key={k} style={{ '--accent': o.aksen }}>
                   <img src={gambar[`../aset/kartu-${k}.webp`]} alt="" width="680" height="700" loading="lazy" />
-                  <div><h3><span className="bulat"><Ikon n={k} /></span>{o.nama}</h3><p>{o.kartu}</p><Tautan href={alamat(o)}>Buka {o.nama}</Tautan></div>
+                  <div><h3><span className="bulat"><Ikon n={k} /></span>{o.nama}</h3><p>{o.kartu}</p><Tautan href={alamat(o)}>Buka {o.nama}</Tautan><Tautan href={`${alamat(o)}#purwarupa`} aria-label={`Coba purwarupa ${o.nama}`}>Coba purwarupa</Tautan></div>
                 </li>
               ))}
             </ul>

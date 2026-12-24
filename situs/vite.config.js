@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { bacaArtikel, bacaSeri, urutan } from './skrip/artikel.mjs'
+import { pohon, purwarupa } from './skrip/purwarupa.mjs'
 import { alamat, divisi, induk } from './src/divisi.js'
 
 // Pilih divisi: DIVISI=lumbung npm run dev
@@ -38,6 +39,17 @@ export default defineConfig({
         const daftar = semuaArtikel().map(({ svg, html, ...a }) => (a.situs === slug ? { ...a, html } : a))
         const seri = bacaSeri(['chefgenie', ...Object.keys(divisi)])
         return `export default ${JSON.stringify(daftar.sort(urutan))}\nexport const seri = ${JSON.stringify(seri)}`
+      },
+    },
+    {
+      // Purwarupa divisi ini saja, dari sumber yang sama dengan kanvas Claude Design.
+      name: 'purwarupa',
+      resolveId: (id) => (id === 'virtual:purwarupa' ? '\0purwarupa' : null),
+      load(id) {
+        if (id !== '\0purwarupa') return null
+        const p = purwarupa[slug]
+        if (!p) return 'export default {}'
+        return `export default { judul: ${JSON.stringify(p.judul)}, coba: ${JSON.stringify(p.coba)}, pohon: ${JSON.stringify(pohon(p.templat))}, buat: (DCLogic) => {\n${p.skrip}\nreturn Component } }`
       },
     },
     {

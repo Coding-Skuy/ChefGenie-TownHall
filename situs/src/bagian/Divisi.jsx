@@ -3,6 +3,7 @@ import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tomb
 import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
 import Arah from './Arah.jsx'
+import Purwarupa from './Purwarupa.jsx'
 import Temuan from './Temuan.jsx'
 
 const gambar = import.meta.glob('../aset/kartu-*.webp', { eager: true, import: 'default' })
@@ -11,7 +12,7 @@ export default function Divisi({ slug }) {
   const d = divisi[slug]
   return (
     <>
-      <Navbar d={d} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#perjalanan', 'Ekosistem'], ...(adaArtikel ? [['#artikel', 'Artikel']] : [])]} />
+      <Navbar d={d} ajakan={['#ajakan', 'Beri Masukan']} menu={[['#masalah', 'Masalah'], ['#cara', 'Cara Kerja'], ['#purwarupa', 'Purwarupa'], ['#perjalanan', 'Ekosistem'], ...(adaArtikel ? [['#artikel', 'Artikel']] : [])]} />
       <main style={{ '--accent': d.aksen }}>
         <section className="hero hero-divisi" id="awal">
           <div className="hero-foto"><img src={gambar[`../aset/kartu-${slug}.webp`]} width="680" height="700" fetchPriority="high" alt={`Ilustrasi ${d.nama}`} /></div>
@@ -19,7 +20,7 @@ export default function Divisi({ slug }) {
             <Lencana ikon={slug}>{d.kategori}</Lencana>
             <h1>{d.judul}</h1>
             <p className="pembuka-teks">{d.ringkas}</p>
-            <div className="deret"><Tombol href="#cara">{d.cta}</Tombol><Tombol jenis="kedua" panah={false} href="#masalah">Masalah yang Diselesaikan</Tombol></div>
+            <div className="deret"><Tombol href="#cara">{d.cta}</Tombol><Tombol jenis="kedua" panah={false} href="#purwarupa">Coba Purwarupa</Tombol></div>
           </div></div>
         </section>
 
@@ -38,6 +39,8 @@ export default function Divisi({ slug }) {
             <ol>{d.langkah.map(([a, b], i) => <li key={a}><span className="nomor">{i + 1}</span><h3>{a}</h3><p>{b}</p></li>)}</ol>
           </div>
         </section>
+
+        <Purwarupa slug={slug} />
 
         <section className="pengguna" aria-labelledby="j-pengguna">
           <div className="wadah">
