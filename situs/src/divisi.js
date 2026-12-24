@@ -63,7 +63,7 @@ export const divisi = {
     ajakan: ['Masak apa hari ini?', 'Ceritakan masakan harian Anda dan bahan yang paling sering tersisa.'],
     judul: 'Bingung masak apa? Mulai dari bahan yang ada',
     ringkas: 'Pawonee adalah asisten memasak untuk keluarga dan pelaku usaha kuliner kecil.',
-    cerita: 'Setiap hari orang yang memasak harus memutuskan menu dengan bahan, waktu, dan uang yang terbatas. Bahan yang terlupa akhirnya terbuang.',
+    cerita: 'Setiap hari orang yang memasak harus memutuskan menu dengan bahan, waktu, dan uang yang terbatas. Kalau idenya terlambat datang, bahannya belum tentu masih ada di pedagang. Bahan yang terlupa di dapur pun akhirnya terbuang.',
     jawaban: [
       ['Setiap hari bingung mau masak apa', 'Pawonee menyarankan masakan dari bahan yang sudah ada.'],
       ['Bahan keburu layu sebelum dimasak', 'Bahan yang harus segera dipakai didahulukan.'],
@@ -124,6 +124,25 @@ export const perjalanan = [
   ['pawonee', 'Memasak'],
   ['titeny', 'Analitik & Prediksi'],
 ]
+
+// Temuan masalah dari cerita pemilik proyek (24 Des 2026). Tampil di ChefGenie, Pawonee, dan TitipO.
+// Baru pengamatan, jadi jangan menulis persentase atau hasil sebelum ada catatan lapangan.
+export const temuan = {
+  label: 'Temuan dari desa',
+  judul: 'Tukang sayur sudah tiba, ide masaknya baru dicari',
+  cerita: 'Di desa, banyak ibu yang rumahnya jauh dari pasar berbelanja pada pedagang sayur yang datang dengan motor, gerobak, atau pickup. Barangnya sudah diantar sampai dekat rumah. Yang sering terlambat adalah keputusan: besok masak apa?',
+  waktu: [
+    ['Sore', 'Ibu belum tahu besok mau masak apa.', 'Pawonee memberi beberapa ide masakan beserta perkiraan biayanya.'],
+    ['Malam', 'Pedagang sering tidak mendapat kabar dari pelanggannya.', 'Bahan yang belum ada di rumah dititipkan ke pedagang langganan lewat TitipO.'],
+    ['Subuh', 'Pedagang berbelanja sambil menebak apa yang akan dicari.', 'Pedagang berbelanja dengan daftar titipan di tangan.'],
+    ['Pagi', 'Ide muncul di depan dagangan. Bahannya bisa ada, tinggal sedikit, atau sudah habis.', 'Bahan yang dititipkan datang, dan ibu sudah tahu akan memasak apa.'],
+  ],
+  ibu: [
+    ['Sudah terbiasa memasak', 'Cukup diberi ide, karena cara memasaknya sudah di luar kepala.'],
+    ['Baru belajar memasak', 'Perlu takaran, langkah yang runtut, dan tips agar tidak ragu di depan kompor.'],
+  ],
+  catatan: 'Temuan ini berasal dari pengamatan awal, belum dari survei. Gagasannya juga belum tersedia sebagai layanan dan masih perlu diuji bersama ibu rumah tangga dan pedagang.',
+}
 
 // Halaman induk yang menyatukan keenam divisi.
 export const induk = {

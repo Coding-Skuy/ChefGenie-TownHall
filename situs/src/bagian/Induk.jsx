@@ -2,6 +2,7 @@ import { divisi, induk as d, alamat } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
 import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
+import Temuan from './Temuan.jsx'
 import hero from '../aset/hero.webp'
 import sawah from '../aset/sawah.webp'
 
@@ -43,6 +44,8 @@ export default function Induk() {
             </ul>
           </div>
         </section>
+
+        <Temuan />
 
         <PerjalananPangan judul="Dari Ladang ke Meja Makan, dalam Satu Ekosistem" />
 

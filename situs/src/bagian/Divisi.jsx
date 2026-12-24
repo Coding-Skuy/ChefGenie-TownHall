@@ -2,6 +2,7 @@ import { divisi, dokumen } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
 import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
+import Temuan from './Temuan.jsx'
 
 const gambar = import.meta.glob('../aset/kartu-*.webp', { eager: true, import: 'default' })
 
@@ -20,6 +21,8 @@ export default function Divisi({ slug }) {
             <div className="deret"><Tombol href="#cara">{d.cta}</Tombol><Tombol jenis="kedua" panah={false} href="#masalah">Masalah yang Diselesaikan</Tombol></div>
           </div></div>
         </section>
+
+        {['pawonee', 'titipo'].includes(slug) && <Temuan kecuali={slug} />}
 
         <section className="masalah" id="masalah" aria-labelledby="j-masalah">
           <div className="wadah">

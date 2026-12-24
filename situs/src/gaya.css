@@ -294,6 +294,20 @@ summary::-webkit-details-marker { display: none; }
 .tanya details p { max-width: 68ch; padding-bottom: 20px; }
 .tanya details ul { margin: -10px 0 20px 20px; list-style: disc; }
 
+/* Temuan masalah */
+.temuan { background: linear-gradient(180deg, #f3ecda, #eef0dd); }
+.temuan ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.temuan li { display: grid; grid-template-rows: subgrid; grid-row: span 3; gap: 0; border-radius: var(--radius-lg); background: #fffcf5; box-shadow: var(--shadow-card); overflow: hidden; }
+.temuan li h3 { padding: 22px 22px 0; font-size: 22px; }
+.temuan li p { padding: 12px 22px 20px; }
+.temuan li .nanti { padding-block: 16px 22px; background: #e3ecd2; color: var(--cg-deep); }
+.temuan b { display: block; margin-bottom: 3px; font-size: 14px; font-weight: 600; color: #8a4522; }
+.temuan .nanti b { color: var(--text-link); }
+.temuan-ibu { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 20px 40px; margin-top: 44px; }
+.temuan-ibu h3 { font-size: 22px; }
+.temuan-ibu dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; }
+.temuan-catatan { max-width: 72ch; margin-block: 32px 14px; font-size: 15px; }
+
 /* Halaman divisi */
 .masalah ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .masalah li { padding: 26px 26px 28px; border-radius: var(--radius-lg); background: linear-gradient(150deg, #fffcf5 45%, var(--accent)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 80%, var(--cg-brown)), var(--shadow-card); }
@@ -352,10 +366,12 @@ footer nav a:hover { text-decoration: underline; text-decoration-color: var(--cg
   .hero-divisi .hero-foto img { -webkit-mask: linear-gradient(transparent, #000 24%); mask: linear-gradient(transparent, #000 24%); }
   .alur { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 28px; }
   .alur li:nth-child(3)::after { content: none; }
-  .masalah ul, .pengguna .wadah { grid-template-columns: minmax(0, 1fr); }
+  .masalah ul, .pengguna .wadah, .temuan-ibu { grid-template-columns: minmax(0, 1fr); }
+  .temuan ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 681px) and (max-width: 940px) { .hero:not(.hero-divisi) .hero-foto { height: auto; } }
 @media (max-width: 680px) {
+  .temuan ol, .temuan-ibu dl { grid-template-columns: minmax(0, 1fr); }
   .navbar .wadah { gap: 6px; }
   .buka-bagikan span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .studio-isi { padding: 16px 16px 20px; }
