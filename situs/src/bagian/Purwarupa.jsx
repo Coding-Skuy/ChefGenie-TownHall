@@ -34,12 +34,13 @@ export default function Purwarupa({ slug }) {
   const hp = useRef(null)
   if (!Layar) return null
   // Tombol yang ditekan bisa hilang saat layar berganti. Kembalikan fokus ke dalam ponsel.
-  const jagaFokus = () => requestAnimationFrame(() => { if (document.activeElement === document.body) hp.current?.focus({ preventScroll: true }) })
+  const jagaFokus = (e) => e.nativeEvent.isTrusted && requestAnimationFrame(() => { if (document.activeElement === document.body) hp.current?.focus({ preventScroll: true }) })
   return (
     <section className="purwarupa" id="purwarupa" aria-labelledby="j-purwarupa">
       <div className="wadah">
         <div className="purwarupa-teks">
           <KepalaBagian id="j-purwarupa" label="Coba purwarupanya" judul={isi.judul} />
+          <p className="purwarupa-pembuka">Peraganya berjalan sendiri. Ketuk layarnya kapan saja untuk mencoba langsung.</p>
           <ol>{isi.coba.map((x) => <li key={x}>{x}</li>)}</ol>
           <p className="purwarupa-catatan">Ini contoh rancangan {divisi[slug].nama}, bukan layanan yang sudah dibuka. Nama, harga, dan jumlahnya contoh. Tidak ada yang dikirim atau disimpan.</p>
         </div>

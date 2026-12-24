@@ -317,6 +317,7 @@ summary::-webkit-details-marker { display: none; }
 .purwarupa .kepala-bagian .label { justify-content: flex-start; }
 .purwarupa .kepala-bagian .label::before { display: none; }
 .purwarupa ol { display: grid; gap: 12px; max-width: 46ch; padding-left: 22px; list-style: decimal; font-size: 18px; }
+.purwarupa-pembuka { max-width: 46ch; margin-bottom: 18px; font-size: 18px; }
 .purwarupa-catatan { max-width: 56ch; margin-top: 24px; font-size: 15px; }
 .hp { width: min(414px, 100%); overflow: hidden; border: 12px solid var(--cg-deep); border-radius: 46px; box-shadow: var(--shadow-hover); outline-offset: 4px; }
 .hp > div { width: 100% !important; height: min(844px, 92svh) !important; min-height: 600px; }

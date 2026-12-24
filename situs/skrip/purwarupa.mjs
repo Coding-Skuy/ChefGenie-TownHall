@@ -1,6 +1,7 @@
 // Purwarupa enam divisi. Satu sumber untuk dua keluaran: bagian Purwarupa di situs (lewat vite.config.js)
 // dan kanvas Claude Design (node skrip/kanvas.mjs <folder>). Sintaks: {{ nilai }}, <sc-if>, <sc-for>.
 // Semua nama, harga, dan jumlah adalah contoh.
+import { existsSync, readFileSync } from 'node:fs'
 import { benda } from './ilustrasi.mjs'
 
 const H = '#174b3d', D = '#10372f', G = '#4f5c54', KR = '#fffcf5', GR = '#e3d9c3'
@@ -32,12 +33,92 @@ const kecil = (t, s = '') => `<p style="margin: 0; font-size: 14px; line-height:
 const kiriKanan = (a, b, tebal) => `<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px${tebal ? `; font-weight: 700; font-size: 17px; color: ${D}` : ''}"><span>${a}</span><span style="flex: none">${b}</span></div>`
 const kertas = (isi, s = '') => `<div style="display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 18px; background: ${KR}${s && `; ${s}`}">${isi}</div>`
 const layar = (atas, isi, bawah, aksen) => `<div style="flex: 1 1 0; min-height: 0; display: flex; flex-direction: column"><div style="flex: 1 1 0; min-height: 0; overflow-y: auto"><div style="display: flex; flex-direction: column; gap: 10px; padding: 14px 20px 22px; background: ${aksen}">${atas}</div><div style="display: flex; flex-direction: column; gap: 14px; padding: 20px">${isi}</div></div>${bawah ? `<div style="display: flex; flex-direction: column; gap: 8px; padding: 12px 20px 18px; border-top: 1px solid ${GR}; background: ${KR}">${bawah}</div>` : ''}</div>`
-const bungkus = (nama, aksen, sprite, isi) => `<div style="position: relative; width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: #faf5e9; color: #33443c; font-family: 'Inter Variable', Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">${lambang(sprite)}<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px 0; background: ${aksen}"><span style="font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; font-size: 18px; color: ${D}">${nama}</span><span style="font-size: 13px; color: ${D}">Purwarupa, data contoh</span></div>${isi}</div>`
+// Logo tiap divisi dari folder logo/. Berkas png atau webp didahulukan supaya mudah ditimpa logo asli.
+const logo = (slug) => {
+  const jenis = { png: 'image/png', webp: 'image/webp', svg: 'image/svg+xml' }
+  const k = Object.keys(jenis).find((x) => existsSync(new URL(`../logo/${slug}.${x}`, import.meta.url)))
+  if (!k) throw new Error(`Logo belum ada: logo/${slug}.svg`)
+  return `data:${jenis[k]};base64,${readFileSync(new URL(`../logo/${slug}.${k}`, import.meta.url)).toString('base64')}`
+}
+const gambarLogo = (slug, u) => `<img src="${logo(slug)}" alt="" width="${u}" height="${u}" style="display: block; flex: none; width: ${u}px; height: ${u}px; object-fit: contain">`
+
+// Perkenalan setelah layar pembuka: [gambar, judul, teks].
+const kenalan = {
+  titipo: [['sayur', 'Bilang malam ini', 'Tulis sayur dan bumbu yang Anda perlukan besok, sebelum pedagang berangkat ke pasar.'], ['gerobak', 'Datang besok pagi', 'Pilih pedagang langganan Anda. Harganya terlihat sebelum Anda menitip.']],
+  pawonee: [['kulkas', 'Mulai dari yang ada', 'Pilih bahan yang tersisa di rumah. Tidak perlu belanja dulu untuk mendapat ide.'], ['wajan', 'Besok masak apa?', 'Dapatkan ide masakan, takarannya, dan langkah memasaknya.']],
+  pedaree: [['kulkas', 'Tahu isi dapur', 'Lihat bahan mana yang sebaiknya dimasak lebih dulu.'], ['buku', 'Belanja seperlunya', 'Bahan yang menipis masuk ke daftar belanja. Anda yang memutuskan membelinya.']],
+  lumbung: [['timbangan', 'Panen ditimbang', 'Berat dan mutunya dicatat di depan petani, bersama harganya.'], ['gudang', 'Lumbung milik desa', 'Hasil panen disiapkan untuk pedagang keliling yang sudah menitip.']],
+  pasaree: [['kios', 'Bandingkan lapak', 'Lihat harga, ongkos kirim, dan mutu sebelum memilih.'], ['petani', 'Tahu bagian petani', 'Setiap harga menunjukkan berapa yang diterima petaninya.']],
+  titeny: [['grafik', 'Baca arah harga', 'Lihat harga beberapa hari terakhir dan perkiraan berikutnya.'], ['cabai', 'Saran untuk peran Anda', 'Petani, pedagang, dan pembeli mendapat pertimbangan yang berbeda.']],
+}
+// Tombol yang ditekan peraga, dikenali dari tulisan atau labelnya.
+const langkah = {
+  titipo: ['Tambah Telur', 'Tambah Telur', 'Pilih pedagang', 'Pilih sendiri', 'Bu Narti', 'Titip ke', 'Lihat dari sisi', 'Kangkung', 'Tempe'],
+  pawonee: ['Telur', 'Masakan lain', 'Sambal goreng', 'Tambah porsi', 'Catat', 'Masakan lain', 'Tumis kangkung', 'Goreng tempe', 'Tumis bawang'],
+  pedaree: ['Kulkas', 'Kurangi Telur', 'Belanja', 'Telur', 'Masukkan', 'Rak', 'Kurangi Beras'],
+  lumbung: ['Bawang merah', 'Tambah berat', 'Tambah berat', 'Mutu B', 'Simpan', 'Lihat stok'],
+  pasaree: ['Bagian petani', 'Ongkir', 'Kios Bu Ratna', 'Tambah', 'Pesan'],
+  titeny: ['Hari ini', '3 hari lagi', 'Pedagang', 'Bawang', 'Pembeli', 'Tomat'],
+}
+
+const judulHuruf = `font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; color: ${D}`
+const pembuka = `<div style="flex: 1 1 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 0 24px 56px; text-align: center; opacity: {{ peraga.masuk }}; transform: {{ peraga.besar }}; transition: opacity .5s ease-out, transform .6s cubic-bezier(.2, .8, .3, 1)">LOGO<div><div style="${judulHuruf}; font-size: 42px; line-height: 1.1; letter-spacing: -.02em">NAMA</div><div style="margin-top: 6px; font-size: 16px; color: ${D}">oleh ChefGenie</div></div></div>`
+const bungkus = (nama, aksen, sprite, isi) => {
+  const slug = nama.toLowerCase(), k = kenalan[slug]
+  const kartu = k.map(([g, j, t], i) => jika(`peraga.k${i}`, `<div style="flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; padding: 0 24px 24px"><div style="flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center">${pic('#g-' + g, 210)}</div><div style="display: flex; flex-direction: column; gap: 10px; min-height: 176px; text-align: center"><h1 style="margin: 0; ${judulHuruf}; font-size: 30px; line-height: 1.15; letter-spacing: -.02em">${j}</h1><p style="margin: 0; font-size: 17px; color: ${D}; text-wrap: pretty">${t}</p></div><div aria-hidden="true" style="display: flex; justify-content: center; gap: 8px; margin-bottom: 20px">${k.map((_, m) => `<span style="width: ${m === i ? 24 : 8}px; height: 8px; border-radius: 4px; background: ${m === i ? H : 'rgba(16, 55, 47, .25)'}"></span>`).join('')}</div>${tombol('peraga.maju', i ? 'Mulai' : 'Lanjut')}</div>`, 'false')).join('')
+  return `<div ref="{{ peraga.akar }}" style="position: relative; width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; display: flex; flex-direction: column; background: {{ peraga.latar }}; color: #33443c; font-family: 'Inter Variable', Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.5">${lambang([...new Set([...sprite, ...k.map((x) => x[0])])])}<div style="flex: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 8px 0 20px; background: ${D}; color: #ffffff; font-size: 14px"><span>Purwarupa, data contoh</span><button type="button" data-peraga="1" onClick="{{ peraga.ganti }}" style="font: inherit; font-weight: 600; cursor: pointer; min-height: 44px; padding: 0 12px; border: 0; background: transparent; color: #f0cf82">{{ peraga.tombol }}</button></div>`
+    + jika('peraga.pembuka', pembuka.replace('LOGO', gambarLogo(slug, 128)).replace('NAMA', nama)) + kartu
+    + jika('peraga.aplikasi', `<div style="flex: none; display: flex; align-items: center; gap: 10px; padding: 14px 20px 0; background: ${aksen}">${gambarLogo(slug, 30)}<span style="${judulHuruf}; font-size: 18px">${nama}</span></div>${isi}`, 'false')
+    + `<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; box-sizing: border-box; border-radius: 50%; border: 3px solid #ffffff; background: rgba(217, 88, 59, .55); box-shadow: 0 2px 10px rgba(16, 55, 47, .45); pointer-events: none; opacity: {{ peraga.tampak }}; transform: {{ peraga.letak }}; transition: transform .5s cubic-bezier(.3, .7, .3, 1), opacity .25s"></div></div>`
+}
 const menuBawah = `<div style="display: flex; gap: 8px; padding: 8px 20px 14px; border-top: 1px solid ${GR}; background: ${KR}">${tiap('menu', 'm', `<button type="button" onClick="{{ m.klik }}" aria-pressed="{{ m.ya }}" style="font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; flex: 1 1 0; min-height: 46px; border: 0; border-radius: 12px; color: ${D}; background: {{ m.bg }}">{{ m.t }}</button>`, 2)}</div>`
 
 // Dipakai semua skrip: rupiah dan pilihan berjajar.
 const alat = `const rp = (n) => 'Rp' + Math.round(n).toString().replace(/\\B(?=(\\d{3})+(?!\\d))/g, '.')
 const pilih = (daftar, kini, ubah) => daftar.map(([id, t]) => ({ t, ya: id === kini, bg: id === kini ? '#fffcf5' : 'transparent', klik: () => ubah(id) }))`
+
+// Peraga: menekan tombol purwarupa sendiri, dari layar pembuka sampai akhir, lalu mengulang.
+// Berhenti saat dijeda, saat tidak terlihat di layar, dan saat orang mulai mencoba sendiri.
+const mesin = (slug, aksen) => `
+  pr = { tahap: 'pembuka', main: false, sendiri: false, masuk: false, x: 195, y: 700, tampak: false, tekan: false }
+  akar = (el) => { this.el = el }
+  atur = (x) => { this.pr = { ...this.pr, ...x }; this.setState({ pr: this.pr }) }
+  nanti = (ms, f) => { clearTimeout(this.jam); this.jam = setTimeout(() => { if (this.pr.main) this.diLayar ? f() : this.nanti(400, f) }, ms) }
+  componentDidMount() {
+    this.mula = { ...this.state }; this.no = 0; this.diLayar = true
+    this.klikOrang = (e) => { if (e.isTrusted && this.pr.main && !e.target.closest('[data-peraga]')) { clearTimeout(this.jam); this.atur({ main: false, sendiri: true, tampak: false, tekan: false, ...(this.pr.tahap === 'pembuka' ? { tahap: 0 } : {}) }) } }
+    this.el?.addEventListener('click', this.klikOrang, true)
+    if (this.el && typeof IntersectionObserver === 'function') { this.mata = new IntersectionObserver((e) => { this.diLayar = e[e.length - 1].isIntersecting }, { threshold: 0.3 }); this.mata.observe(this.el) }
+    if (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches) this.atur({ tahap: 0 })
+    else this.dariAwal()
+  }
+  componentWillUnmount() { clearTimeout(this.jam); this.mata?.disconnect(); this.el?.removeEventListener('click', this.klikOrang, true) }
+  dariAwal() { this.no = 0; this.setState(this.mula); this.atur({ tahap: 'pembuka', main: true, sendiri: false, masuk: false, tampak: false, tekan: false, x: 195, y: 700 }); this.nanti(80, () => { this.atur({ masuk: true }); this.nanti(2300, () => { this.atur({ tahap: 0 }); this.nanti(2200, () => this.jalan()) }) }) }
+  jalan() {
+    const daftar = ['Lanjut', 'Mulai', ...${JSON.stringify(langkah[slug])}], cari = daftar[this.no]
+    if (!cari) return this.dariAwal()
+    if (this.pr.tahap === 'pembuka') this.atur({ tahap: 0 })
+    const b = [...(this.el?.querySelectorAll('button:not([data-peraga])') ?? [])].find((x) => (x.getAttribute('aria-label') || '').startsWith(cari) || x.textContent.includes(cari))
+    if (!b) { this.no++; return this.nanti(50, () => this.jalan()) }
+    let w = b.parentElement
+    while (w && w !== this.el && w.scrollHeight <= w.clientHeight + 1) w = w.parentElement
+    if (w && w !== this.el) { const a = w.getBoundingClientRect(), c = b.getBoundingClientRect(); if (c.top < a.top || c.bottom > a.bottom) w.scrollTop += c.top - a.top - a.height / 2 }
+    const a = this.el.getBoundingClientRect(), c = b.getBoundingClientRect(), s = a.width / this.el.offsetWidth || 1
+    this.atur({ x: (c.left + c.width / 2 - a.left) / s, y: (c.top + c.height / 2 - a.top) / s, tampak: true })
+    this.nanti(650, () => { this.atur({ tekan: true }); this.nanti(200, () => {
+      this.no++; b.click(); this.atur({ tekan: false })
+      this.nanti(this.no >= daftar.length ? 4000 : this.no === 1 ? 2200 : 1300, () => this.jalan())
+    }) })
+  }
+  renderVals() {
+    const { tahap, main, sendiri, masuk, x, y, tampak, tekan } = this.pr, aplikasi = tahap === 'aplikasi'
+    return { ...this.isiLayar(), peraga: {
+      akar: this.akar, pembuka: tahap === 'pembuka', k0: tahap === 0, k1: tahap === 1, aplikasi, latar: aplikasi ? '#faf5e9' : '${aksen}',
+      masuk: masuk ? 1 : 0, besar: masuk ? 'scale(1)' : 'scale(.86)', tampak: tampak ? 1 : 0, letak: 'translate(' + x + 'px, ' + y + 'px) scale(' + (tekan ? .7 : 1) + ')',
+      tombol: main ? 'Jeda peraga' : sendiri ? 'Putar ulang peraga' : 'Putar peraga', maju: () => this.atur({ tahap: tahap === 0 ? 1 : 'aplikasi' }),
+      ganti: () => { if (main) { clearTimeout(this.jam); this.atur({ main: false, tampak: false, tekan: false, masuk: true }) } else if (sendiri || tahap === 'pembuka' || !this.no) this.dariAwal(); else { this.atur({ main: true }); this.nanti(300, () => this.jalan()) } },
+    } }
+  }`
 
 export const purwarupa = {
   titipo: {
@@ -60,9 +141,9 @@ export const purwarupa = {
     skrip: `${alat}
 const BARANG = [['kangkung', 'Kangkung', 'ikat', [3000, 2500, 3000], 9], ['tempe', 'Tempe', 'papan', [5000, 4500, 5000], 6], ['cabai', 'Cabai rawit', 'ons', [6000, 6500, 7000], 7], ['telur', 'Telur', 'butir', [2500, 2500, 2400], 20], ['bumbu', 'Bumbu kemasan', 'bungkus', [2500, 2500, 3000], 8]]
 const PEDAGANG = [['Pak Darmo', 'Sayur dan bumbu, naik motor', '06.30', 'pedagang'], ['Bu Narti', 'Sayur, tahu, dan tempe', '07.00', 'gerobak'], ['Mas Yoga', 'Sayur dan ikan, naik pikap', '07.30', 'truk']]
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.awal = { l: 1, q: [2, 1, 1, 0, 1], cara: 'cepat', v: 0, beli: [] }; this.state = this.awal }
-  renderVals() {
+  isiLayar() {
     const { l, q, cara, v, beli } = this.state, ke = (x) => () => this.setState(x)
     const total = (i) => BARANG.reduce((a, b, j) => a + b[3][i] * q[j], 0)
     const ubah = (j, d) => () => this.setState({ q: q.map((x, i) => i === j ? Math.max(0, Math.min(20, x + d)) : x) })
@@ -101,9 +182,9 @@ const RESEP = [
   ['Sambal goreng tempe', 25, 'tempe', { tempe: 2, cabai: 10, bawang: 6, tomat: 1 }, ['Potong tempe kecil-kecil, lalu goreng sampai kering.', 'Haluskan cabai, bawang, dan tomat, lalu tumis sampai matang.', 'Masukkan tempe dan aduk sampai bumbunya rata.']],
   ['Telur balado', 25, 'piring', { telur: 4, cabai: 10, tomat: 2, bawang: 6 }, ['Rebus telur sampai matang, lalu kupas.', 'Haluskan cabai, tomat, dan bawang, lalu tumis sampai matang.', 'Masukkan telur dan masak sampai bumbunya meresap.']],
 ]
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.state = { ada: ['kangkung', 'tempe', 'cabai', 'bawang'], hindari: false, r: null, porsi: 4, selesai: [], titip: false } }
-  renderVals() {
+  isiLayar() {
     const s = this.state, kurang = (r) => Object.keys(r[3]).filter((k) => !s.ada.includes(k)), ubah = (k) => this.setState(k)
     const r = RESEP[s.r ?? 0], kr = kurang(r), nama = (x) => x.map((k) => BAHAN[k][0].toLowerCase()).join(' dan ')
     const angka = (n) => { const x = Math.max(.5, Math.round(n * 2) / 2); return (Math.floor(x) || '') + (x % 1 ? '½' : '') }
@@ -133,9 +214,9 @@ class Component extends DCLogic {
     ].join('')),
     skrip: `${alat}
 const BAHAN = [['kangkung', 'Kangkung', 'ikat', 1, 2, 'kulkas', 1], ['tempe', 'Tempe', 'papan', 1, 2, 'kulkas', 2], ['telur', 'Telur', 'butir', 4, 10, 'kulkas', 12], ['cabai', 'Cabai rawit', 'ons', 1, 2, 'kulkas', 5], ['beras', 'Beras', 'kg', 2, 5, 'rak', 60], ['bumbu', 'Bumbu kemasan', 'bungkus', 1, 4, 'rak', 180]]
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.state = { q: [2, 2, 3, 3, 4, 3], l: 'isi', di: 'semua', tanda: [], baru: [] } }
-  renderVals() {
+  isiLayar() {
     const { q, l, di, tanda, baru } = this.state, ubah = (x) => this.setState(x)
     const ganti = (i, d) => () => ubah({ q: q.map((x, j) => i === j ? Math.max(0, Math.min(30, x + d)) : x) })
     const hari = (i) => baru.includes(i) ? BAHAN[i][6] + 3 : BAHAN[i][6]
@@ -172,9 +253,9 @@ class Component extends DCLogic {
     skrip: `${alat}
 const HASIL = [['cabai', 'Cabai rawit', 32000, 12, 30], ['bawang', 'Bawang merah', 28000, 18, 25], ['kangkung', 'Kangkung', 5000, 22, 40]]
 const MUTU = { A: [1, 'Segar, utuh, dan ukurannya seragam. Dibayar 100% harga papan.'], B: [.85, 'Masih segar, ukurannya campur. Dibayar 85% harga papan.'], C: [.65, 'Ada yang lecet, cocok untuk diolah. Dibayar 65% harga papan.'] }
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.state = { l: 1, i: 0, kg: 10, m: 'A', stok: HASIL.map((h) => h[3]), no: 1 } }
-  renderVals() {
+  isiLayar() {
     const { l, i, kg, m, stok, no } = this.state, ubah = (x) => this.setState(x), h = HASIL[i], harga = h[2] * MUTU[m][0]
     return {
       l1: l === 1, l2: l === 2, l3: l === 3, kg, m, g: '#g-' + h[0], n: h[1], harga: rp(harga), total: rp(harga * kg), lot: 'CTH-00' + no,
@@ -205,9 +286,9 @@ class Component extends DCLogic {
     skrip: `${alat}
 const LAPAK = [['Lumbung Desa Mekar', 'Beras medium, panen bulan ini', 13500, 10300, 12000, 'gudang'], ['Lumbung Tani Jaya', 'Beras medium, giling pekan ini', 14000, 11200, 8000, 'karung'], ['Kios Bu Ratna', 'Beras pulen, kemasan 5 kg', 14800, 11100, 6000, 'kios']]
 const LAYANAN = 2000
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.state = { l: 1, urut: 'harga', i: 1, kg: 5 } }
-  renderVals() {
+  isiLayar() {
     const { l, urut, i, kg } = this.state, ubah = (x) => this.setState(x), p = LAPAK[i], persen = (x) => Math.round(x[3] / x[2] * 100) + '%'
     const nilai = { harga: (x) => x[2], petani: (x) => -x[3] / x[2], ongkir: (x) => x[4] }[urut], total = p[2] * kg + p[4] + LAYANAN
     return {
@@ -237,9 +318,9 @@ const SARAN = {
   naik: { petani: 'Harganya cenderung naik. Kalau hasil panen tahan disimpan, menunggu sebentar bisa dipertimbangkan.', pedagang: 'Kabari pelanggan lebih awal bahwa harganya mungkin naik.', ibu: 'Beli secukupnya sekarang bila memang akan dipakai pekan ini.' },
   tetap: { petani: 'Harganya cenderung tetap. Pilih waktu jual menurut kesegaran panen.', pedagang: 'Belanja seperti biasa, lalu sesuaikan dengan titipan pelanggan.', ibu: 'Tidak perlu terburu-buru. Beli saat dibutuhkan.' },
 }
-class Component extends DCLogic {
+class Component extends DCLogic {MESIN
   constructor(p) { super(p); this.state = { b: 'cabai', h: 9, r: 'petani' } }
-  renderVals() {
+  isiLayar() {
     const { b, h, r } = this.state, ubah = (x) => this.setState(x), [nama, data, meleset] = DATA[b], beda = data[9] - data[6], arah = beda < 0 ? 'turun' : beda > 0 ? 'naik' : 'tetap', maks = Math.max(...data)
     const hari = (i) => i === 6 ? 'Hari ini' : i < 6 ? (6 - i) + ' hari lalu' : (i - 6) + ' hari lagi'
     return {
@@ -252,6 +333,9 @@ class Component extends DCLogic {
 }`,
   },
 }
+
+const latar = { titipo: '#d8ece3', pawonee: '#f8e2c9', pedaree: '#e8e8d8', lumbung: '#dcead0', pasaree: '#f5ded0', titeny: '#f2e8bf' }
+for (const [k, p] of Object.entries(purwarupa)) p.skrip = p.skrip.replace('{MESIN', () => '{' + mesin(k, latar[k]))
 
 /** Templat menjadi pohon: teks, atau [tag, atribut, anak]. Isi svg data-sprite dibiarkan mentah. */
 export function pohon(templat) {

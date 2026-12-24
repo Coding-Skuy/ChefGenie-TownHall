@@ -94,3 +94,8 @@ mana sekarang" harus selalu sesuai keadaan sebenarnya.
 `node skrip/kanvas.mjs <folder>` menulis berkas yang sama untuk kanvas Claude Design. Perubahan yang
 dibuat langsung di kanvas tidak ikut ke situs, jadi pindahkan dulu ke sumber ini. Semua isinya data
 contoh dan tidak ada yang dikirim atau disimpan.
+
+Purwarupa berjalan sendiri sebagai peraga: layar pembuka berlogo, dua kartu perkenalan (`kenalan`), lalu tombol
+ditekan satu per satu (`langkah`) dan diulang. Peraga berhenti saat dijeda, saat tidak terlihat, dan saat layarnya
+diketuk orang. Perangkat yang meminta gerak dikurangi mulai dari kartu perkenalan. Logonya ada di `logo/` dan
+masih sementara, lihat `logo/README.md`.
