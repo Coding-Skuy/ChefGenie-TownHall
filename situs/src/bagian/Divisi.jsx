@@ -2,6 +2,7 @@ import { divisi, dokumen } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
 import { adaArtikel, BagianArtikel } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
+import Arah from './Arah.jsx'
 import Temuan from './Temuan.jsx'
 
 const gambar = import.meta.glob('../aset/kartu-*.webp', { eager: true, import: 'default' })
@@ -45,6 +46,7 @@ export default function Divisi({ slug }) {
           </div>
         </section>
 
+        <Arah slug={slug} />
         <PerjalananPangan aktif={slug} judul={`${d.nama} dalam Ekosistem ChefGenie`} />
         <BagianArtikel d={d} />
         <BagianAjakan d={d} judul={d.ajakan[0]} teks={d.ajakan[1]} />

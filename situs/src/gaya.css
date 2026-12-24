@@ -309,6 +309,20 @@ summary::-webkit-details-marker { display: none; }
 .temuan-ibu dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 40px; }
 .temuan-catatan { max-width: 72ch; margin-block: 32px 14px; font-size: 15px; }
 
+/* Arah pengembangan */
+.arah-isi { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 32px 56px; align-items: start; }
+.arah-awal { padding: 32px; border-radius: var(--radius-lg); background: var(--accent); color: var(--cg-deep); }
+.arah-awal > p:first-child { margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+.arah-awal h3 { margin-bottom: 10px; font-size: 26px; text-wrap: balance; }
+.arah-awal ul { display: grid; gap: 8px; margin-top: 18px; padding-left: 20px; list-style: disc; }
+.arah-nanti h3, .arah-cara h3 { margin-bottom: 18px; font-size: 22px; }
+.arah-nanti dl { display: grid; gap: 18px; }
+.arah dt { font-weight: 600; color: var(--cg-deep); }
+.arah dd { margin: 2px 0 0; }
+.arah-cara { margin-top: 44px; }
+.arah-cara dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 56px; }
+.arah-catatan { max-width: 72ch; margin-top: 32px; font-size: 15px; }
+
 /* Halaman divisi */
 .masalah ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .masalah li { padding: 26px 26px 28px; border-radius: var(--radius-lg); background: linear-gradient(150deg, #fffcf5 45%, var(--accent)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 80%, var(--cg-brown)), var(--shadow-card); }
@@ -372,7 +386,8 @@ footer nav a:hover { text-decoration: underline; text-decoration-color: var(--cg
 }
 @media (min-width: 681px) and (max-width: 940px) { .hero:not(.hero-divisi) .hero-foto { height: auto; } }
 @media (max-width: 680px) {
-  .temuan ol, .temuan-ibu dl { grid-template-columns: minmax(0, 1fr); }
+  .temuan ol, .temuan-ibu dl, .arah-isi, .arah-cara dl { grid-template-columns: minmax(0, 1fr); }
+  .arah-awal { padding: 24px; }
   .navbar .wadah { gap: 6px; }
   .buka-bagikan span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .studio-isi { padding: 16px 16px 20px; }

@@ -35,7 +35,7 @@ export const divisi = {
     ],
     langkah: [['Pilih pedagang', 'Cari pedagang terpercaya di sekitar rumah.'], ['Titip belanjaan', 'Tulis yang dibutuhkan untuk besok.'], ['Terima di rumah', 'Belanjaan diantar pagi hari.']],
     pengguna: [['Ibu dan siapa pun yang memasak', 'Belanja tanpa harus meninggalkan rumah.'], ['Pedagang keliling', 'Berangkat dengan pesanan yang sudah pasti.'], ['Warung dan dapur rumahan', 'Ikut melayani tetangga di sekitarnya.']],
-    mulai: 'Tahap awal kami siapkan dengan barang dari Lumbung dan pedagang di sekitar rumah pembeli.',
+    mulai: 'Tahap awal kami siapkan bersama pedagang keliling di sekitar rumah pembeli, untuk sayur, bumbu, dan bahan dapur lain.',
   },
   pasaree: {
     nama: 'Pasaree', repo: 'Pasaree-TownHall', kategori: 'Marketplace & Commerce',
@@ -144,6 +144,42 @@ export const temuan = {
   catatan: 'Temuan ini berasal dari pengamatan awal, belum dari survei. Gagasannya juga belum tersedia sebagai layanan dan masih perlu diuji bersama ibu rumah tangga dan pedagang.',
 }
 
+// Arah pengembangan: yang didahulukan dan gagasan sesudahnya. Semuanya rencana, belum tersedia.
+export const arah = {
+  titipo: {
+    judul: 'Satu aplikasi, pekerjaan keliling yang beragam',
+    cerita: 'Kami membayangkan TitipO sebagai tempat orang yang bekerja berkeliling memilih layanannya sendiri. Semuanya dimulai dari pedagang yang paling dekat dengan dapur.',
+    awal: ['Sayur, bumbu, dan bahan dapur', 'Pedagang keliling menerima titipan sayur, rempah, bumbu kemasan, dan kebutuhan dapur lainnya.', ['Pembeli memilih pedagang langganannya', 'Pedagang menentukan harganya sendiri', 'Harga terlihat sebelum pembeli menitip']],
+    nanti: [
+      ['Titip makanan', 'Memesan makanan dari warung sekitar, lalu diantar ke rumah.'],
+      ['Antar jemput', 'Menentukan titik jemput dan tujuan, sekali jalan atau pulang pergi, dengan tarif yang mengikuti aturan yang berlaku.'],
+      ['Pemandu wisata lokal', 'Ditemani warga yang mengenal daerahnya, termasuk pilihan pemandu perempuan.'],
+    ],
+    cara: ['Dua cara memesan yang ingin kami coba', [['Pesan cepat', 'Harga sudah pasti dan tanpa tawar-menawar, untuk yang sedang terburu-buru.'], ['Pilih sendiri', 'Bandingkan harga beberapa penyedia, lalu pilih atau sepakati harganya.']]],
+  },
+  pawonee: {
+    judul: 'Dari asisten memasak menjadi ruang berbagi dapur',
+    cerita: 'Ide masakan sering datang dari dapur orang lain. Karena itu, kami ingin Pawonee kelak menjadi tempat ibu-ibu saling berbagi masakan.',
+    awal: ['Ide masak dari bahan yang ada', 'Pawonee membantu menjawab pertanyaan harian: besok masak apa?', ['Daftar menu dan resep', 'Takaran sesuai jumlah porsi', 'Bahan yang belum ada bisa dititip lewat TitipO']],
+    nanti: [
+      ['Cerita dapur', 'Membagikan foto masakan, resep, dan tips ke sesama ibu.'],
+      ['Tutorial dan siaran langsung', 'Memasak bersama sambil bertanya langsung.'],
+      ['Belanja dari resep', 'Bahan di dalam resep bisa langsung dimasukkan ke keranjang.'],
+      ['Panduan lewat kamera', 'AI membantu mengecek setiap langkah memasak bagi yang masih belajar.'],
+    ],
+  },
+  lumbung: {
+    judul: 'Lumbung ada di desa, dikelola warga desa',
+    cerita: 'Kami tidak membayangkan satu gudang besar. Kami membayangkan banyak lumbung desa yang memakai aplikasi dan panduan mutu yang sama.',
+    awal: ['Satu desa, satu lumbung sayur', 'Memakai tempat yang sudah ada untuk mengumpulkan panen dan memasok pedagang keliling.', ['Warga desa yang mengelola', 'Petani mendapat bukti timbang', 'Petani tetap bebas menjual ke pihak lain']],
+    nanti: [
+      ['Lumbung padi', 'Bekerja sama dengan penggilingan desa untuk mengolah beras, bekatul, dan sekam.'],
+      ['Pendampingan bertani', 'Belajar memilih bibit, mengolah lahan, merawat tanaman, dan menghitung usaha tani.'],
+      ['Jaringan antar-lumbung', 'Beberapa lumbung menawarkan hasilnya di Pasaree, dengan harga yang diterima petani ikut ditampilkan.'],
+    ],
+  },
+}
+
 // Halaman induk yang menyatukan keenam divisi.
 export const induk = {
   nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem Pangan Indonesia', aksen: '#FAF5E9',
@@ -152,7 +188,7 @@ export const induk = {
   nilai: [['lumbung', 'Mendukung Petani Lokal'], ['jabat', 'Menjaga Keterjangkauan Harga Pangan'], ['daur', 'Mengurangi Limbah Pangan'], ['perisai', 'Teknologi untuk Masa Depan']],
   dampak: [['harga', 'Harga Lebih Transparan'], ['titipo', 'Distribusi Lebih Dekat'], ['pedaree', 'Stok Lebih Terpantau']],
   tanya: [
-    ['Apakah layanannya sudah bisa dipakai?', ['Belum. Keenam layanan masih kami siapkan. Kami mulai dari Lumbung, karena pasokan yang adil menjadi dasar layanan lainnya.']],
+    ['Apakah layanannya sudah bisa dipakai?', ['Belum. Keenam layanan masih kami siapkan. Kami mulai dari TitipO, karena di sana ibu rumah tangga dan pedagang sayur keliling bertemu setiap hari. Layanan lain menyusul bertahap.']],
     ['Apakah saya harus memakai keenamnya?', ['Tidak. Setiap layanan dirancang untuk menyelesaikan masalahnya sendiri. Manfaatnya bertambah saat terhubung dengan yang lain.']],
     ['Bagaimana dampaknya akan diukur?', ['Belum ada angka yang bisa kami klaim. Setelah berjalan, inilah yang akan kami ukur:', ['Selisih harga yang tampil dan harga yang dibayar', 'Harga yang diterima petani dibandingkan dengan harga acuan', 'Muatan yang terisi di setiap perjalanan', 'Berat bahan yang terbuang di gudang dan dapur']]],
     ['Bagaimana cara ikut membangun?', ['Kami mencari petani, pedagang, keluarga yang memasak, dan mitra teknologi untuk menguji ide ini. Sampaikan lewat GitHub. Kiriman di sana bersifat publik dan memerlukan akun.']],
