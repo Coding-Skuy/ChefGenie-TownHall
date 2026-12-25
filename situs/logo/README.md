@@ -1,6 +1,9 @@
 # Logo untuk purwarupa
 
-Repo tiap tim belum menyimpan logo, jadi berkas di sini masih lambang sementara dari ikon yang dipakai situs.
+Diambil dari foto profil tim GitHub Coding-Skuy, misalnya https://github.com/orgs/Coding-Skuy/teams/lumbung.
 
-Untuk memakai logo asli, simpan dengan nama yang sama: `titipo.svg`, `pawonee.svg`, dan seterusnya. Berkas `.png` atau
-`.webp` juga bisa dan didahulukan dari `.svg`. Pakai gambar persegi, di bawah 100 KB. Setelah itu jalankan `npm run build`.
+- `asli/`: gambar utuh dari profil tim, 460 x 460 piksel.
+- `<divisi>.webp`: bagian ikonnya saja dengan sudut transparan, dipakai di layar pembuka dan kepala purwarupa.
+
+Untuk mengganti, timpa `<divisi>.webp` dengan gambar persegi di bawah 100 KB, lalu jalankan `npm run build`.
+Berkas `.png` dengan nama yang sama didahulukan, sedangkan `.svg` dipakai kalau dua lainnya tidak ada.

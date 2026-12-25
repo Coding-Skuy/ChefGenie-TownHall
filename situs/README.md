@@ -97,5 +97,5 @@ contoh dan tidak ada yang dikirim atau disimpan.
 
 Purwarupa berjalan sendiri sebagai peraga: layar pembuka berlogo, dua kartu perkenalan (`kenalan`), lalu tombol
 ditekan satu per satu (`langkah`) dan diulang. Peraga berhenti saat dijeda, saat tidak terlihat, dan saat layarnya
-diketuk orang. Perangkat yang meminta gerak dikurangi mulai dari kartu perkenalan. Logonya ada di `logo/` dan
-masih sementara, lihat `logo/README.md`.
+diketuk orang. Perangkat yang meminta gerak dikurangi mulai dari kartu perkenalan. Logonya dari profil tim GitHub,
+lihat `logo/README.md`.
