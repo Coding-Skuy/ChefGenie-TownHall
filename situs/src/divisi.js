@@ -153,6 +153,36 @@ export const temuan = {
 
 // Arah pengembangan: yang didahulukan dan gagasan sesudahnya. Semuanya rencana, belum tersedia.
 export const arah = {
+  pedaree: {
+    judul: 'Dari catatan stok menuju uang dapur yang jelas',
+    cerita: 'Stok dan uang belanja saling memengaruhi. Karena itu, kami ingin keduanya kelak terlihat di satu tempat.',
+    awal: ['Stok dan daftar belanja', 'Bahan yang menipis masuk ke daftar belanja, dan Anda yang memutuskan membelinya.', ['Bahan yang perlu dipakai lebih dulu terlihat', 'Daftar belanja terisi dari stok', 'Tidak ada yang dipesan otomatis']],
+    nanti: [
+      ['Anggaran rumah', 'Melihat sisa anggaran dan ke mana uang dapur terpakai.'],
+      ['Hitung modal jualan', 'Menghitung modal bahan per porsi sebelum menentukan harga.'],
+      ['Kasir sederhana', 'Penjualan warung langsung mengurangi stok bahannya.'],
+    ],
+  },
+  pasaree: {
+    judul: 'Pasar yang nyaman untuk pembeli dan penjual',
+    cerita: 'Kami ingin pembeli tahu ke mana uangnya pergi, dan penjual kecil bisa mengurus lapaknya dari satu layar.',
+    awal: ['Bandingkan dan pesan', 'Harga, ongkos kirim, dan bagian petani terlihat sebelum memesan.', ['Rincian harga terbuka', 'Total terlihat sebelum membayar', 'Beberapa pilihan cara bayar']],
+    nanti: [
+      ['Jelajah pasar', 'Berjalan di peta pasar dan membuka lapak yang didekati.'],
+      ['Lapak saya', 'Penjual menerima, menyiapkan, dan menyelesaikan pesanan.'],
+      ['Alat dapur', 'Selain bahan pangan, ada peralatan masak dari penjual lokal.'],
+    ],
+  },
+  titeny: {
+    judul: 'Dari grafik menjadi kabar yang berguna',
+    cerita: 'Tidak semua orang sempat membaca grafik. Kabar singkat pada waktu yang tepat sering lebih membantu.',
+    awal: ['Harga dan perkiraannya', 'Satu grafik dengan pertimbangan berbeda untuk petani, pedagang, dan pembeli.', ['Harga beberapa hari terakhir', 'Perkiraan beserta tingkat melesetnya', 'Keputusan tetap di tangan Anda']],
+    nanti: [
+      ['Kabar harga', 'Diberi tahu saat harga bahan yang Anda pilih berubah.'],
+      ['Bahan pengganti', 'Pilihan lain saat satu bahan sedang mahal atau langka.'],
+      ['Ide menu jualan', 'Saran menu dari bahan yang sedang murah dan mudah didapat.'],
+    ],
+  },
   titipo: {
     judul: 'Satu aplikasi, pekerjaan keliling yang beragam',
     cerita: 'Kami membayangkan TitipO sebagai tempat orang yang bekerja berkeliling memilih layanannya sendiri. Semuanya dimulai dari pedagang yang paling dekat dengan dapur.',
@@ -169,10 +199,11 @@ export const arah = {
     cerita: 'Ide masakan sering datang dari dapur orang lain. Karena itu, kami ingin Pawonee kelak menjadi tempat ibu-ibu saling berbagi masakan.',
     awal: ['Ide masak dari bahan yang ada', 'Pawonee membantu menjawab pertanyaan harian: besok masak apa?', ['Daftar menu dan resep', 'Takaran sesuai jumlah porsi', 'Bahan yang belum ada bisa dititip lewat TitipO']],
     nanti: [
-      ['Cerita dapur', 'Membagikan foto masakan, resep, dan tips ke sesama ibu.'],
-      ['Tutorial dan siaran langsung', 'Memasak bersama sambil bertanya langsung.'],
-      ['Belanja dari resep', 'Bahan di dalam resep bisa langsung dimasukkan ke keranjang.'],
+      ['Tanya jawab dapur', 'Bertanya soal bahan pengganti atau cara memasak, dengan jawaban yang tetap perlu dicek sendiri.'],
       ['Panduan lewat kamera', 'AI membantu mengecek setiap langkah memasak bagi yang masih belajar.'],
+      ['Cerita dapur', 'Membagikan foto masakan, resep, dan tips ke sesama ibu.'],
+      ['Masak bareng', 'Tutorial dan siaran langsung, sambil bertanya di tempat.'],
+      ['Peluang dari memasak', 'Menerima pekerjaan memasak harian, membantu hajatan, atau menjual resep.'],
     ],
   },
   lumbung: {
