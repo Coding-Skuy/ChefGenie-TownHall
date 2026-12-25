@@ -1,6 +1,6 @@
 // Studio posting: pilih platform, tata letak, warna, dan tulisan, lalu bagikan.
 import { useEffect, useRef, useState } from 'react'
-import { Lambang } from '../komponen/lambang.jsx'
+import { Lambang, logo } from '../komponen/lambang.jsx'
 import { gambar, RUANG, TATA, UKURAN, WARNA } from './poster.js'
 import { potret } from './potret.js'
 
@@ -60,6 +60,7 @@ export default function Studio({ it, tutup }) {
           judul: tulisan.trim() || it.judul, sub: ringkas && !it.kutipan ? it.ringkas : '', kutipan: !!it.kutipan, sumber: it.judul,
           label: it.label, nama: it.nama, alamat: it.url.replace(/^https:\/\/|\/$/g, '').replace(/\/artikel\/.*/, ''),
           aksen: it.slug === 'chefgenie' ? '#DCEACD' : it.d.aksen,
+          palet: it.d.warna, logo: logo(it.slug),
           foto: semuaFoto[`../aset/${it.slug === 'chefgenie' ? 'hero' : `kartu-${it.slug}`}.webp`],
         }, WARNA.find((w) => w.id === warna), p.format, tata)
         if (n === nomor.current) setHasil({ url: URL.createObjectURL(blob), blob, kunci, format: p.format })
@@ -91,13 +92,13 @@ export default function Studio({ it, tutup }) {
         <Pilihan nama="Platform" daftar={PLATFORM.map((x) => [x.id, x.nama])} nilai={pid} ubah={setPid} />
         <div className="studio-badan">
           <div className="pratinjau" data-format={p.format} aria-busy={!siap}>
-            {pid !== 'cerita' && <p className="pratinjau-akun"><Lambang /><span><b>{it.nama}</b>{p.nama}</span></p>}
+            {pid !== 'cerita' && <p className="pratinjau-akun"><Lambang n={it.slug} /><span><b>{it.nama}</b>{p.nama}</span></p>}
             <div className="pratinjau-gambar" style={{ aspectRatio: UKURAN[p.format].join('/') }}>{tampil && <img src={hasil.url} alt={`Pratinjau gambar: ${it.judulBlok ?? tulisan}`} />}{pid === 'cerita' && <span className="stiker">Stiker tautan di sini</span>}</div>
             {pid !== 'cerita' && <p className="pratinjau-teks">{teks}</p>}
           </div>
           <div className="studio-atur">
             {!it.blok && <Pilihan nama="Tata letak" daftar={TATA} nilai={tata} ubah={setTata} />}
-            <Pilihan nama="Warna" daftar={WARNA.map((w) => [w.id, w.nama, w.bg || (it.slug === 'chefgenie' ? '#DCEACD' : it.d.aksen)])} nilai={warna} ubah={setWarna} />
+            <Pilihan nama="Warna" daftar={WARNA.map((w) => [w.id, w.nama, w.id === 'hutan' ? it.d.warna.utama : w.id === 'emas' ? it.d.warna.emas : w.bg || (it.slug === 'chefgenie' ? '#DCEACD' : it.d.aksen)])} nilai={warna} ubah={setWarna} />
             {!it.blok && <label className="isian">Tulisan di gambar<textarea rows="3" maxLength="280" value={tulisan} onChange={(e) => setTulisan(e.target.value)} /></label>}
             {!it.kutipan && !it.blok && <label className="centang"><input type="checkbox" checked={ringkas} onChange={(e) => setRingkas(e.target.checked)} />Tampilkan ringkasan di gambar</label>}
             {pid === 'cerita'

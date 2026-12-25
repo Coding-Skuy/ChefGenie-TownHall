@@ -30,7 +30,7 @@ export function Navbar({ d, menu, ajakan, artikel, kini = '#awal' }) {
   return (
     <header className={`navbar${turun ? ' turun' : ''}${nama === 'ChefGenie' ? '' : ' padat'}`}>
       <div className="wadah">
-        <a className="merek" href="#awal"><Lambang />{nama === 'ChefGenie' ? nama : <span>{nama}<small>oleh ChefGenie</small></span>}</a>
+        <a className="merek" href="#awal"><Lambang n={nama} />{nama === 'ChefGenie' ? nama : <span>{nama}<small>oleh ChefGenie</small></span>}</a>
         <nav aria-label="Navigasi utama">
           <a href="#awal" className={kini === '#awal' ? 'kini' : undefined}>Beranda</a>
           <details ref={solusi}><summary>Layanan</summary><div className="menu-layanan">{layanan}</div></details>

@@ -5,7 +5,7 @@ export const RUANG = { cerita: { w: 960, h: 1010 }, feed: { w: 960, h: 960 } }
 export const TATA = [['foto', 'Foto'], ['kartu', 'Kartu'], ['belah', 'Belah'], ['poster', 'Poster'], ['kutipan', 'Kutipan'], ['minimal', 'Minimal']]
 export const WARNA = [
   { id: 'krem', nama: 'Krem', bg: '#FAF5E9', judul: '#10372F', teks: '#33443C', aksen: '#EABF62', pil: '#DCEACD', diPil: '#10372F' },
-  { id: 'hutan', nama: 'Hutan', bg: '#174B3D', judul: '#FAF5E9', teks: '#E6EAD8', aksen: '#EABF62', pil: '#EABF62', diPil: '#10372F' },
+  { id: 'hutan', nama: 'Gelap', bg: '#174B3D', judul: '#FAF5E9', teks: '#E6EAD8', aksen: '#EABF62', pil: '#EABF62', diPil: '#10372F' },
   { id: 'emas', nama: 'Emas', bg: '#EABF62', judul: '#10372F', teks: '#10372F', aksen: '#174B3D', pil: '#174B3D', diPil: '#FAF5E9' },
   { id: 'divisi', nama: 'Divisi', bg: '', judul: '#10372F', teks: '#33443C', aksen: '#174B3D', pil: '#FFFCF5', diPil: '#10372F' },
 ]
@@ -81,16 +81,9 @@ function isi(c, o, p, k, { maks, s, min = 30, rata }) {
   }
 }
 
-function lambang(c, x, y, t, warna) {
-  c.save(); c.translate(x, y); c.scale(t / 44, t / 44)
-  const w = warna ? [warna, warna, warna, warna] : ['#6ea34a', '#2f7a52', '#EABF62', '#174b3d']
-  ;[['M24 2c8 7 8 17 0 25-8-8-8-18 0-25Z', 0], ['M7 11c9 0 15 6 15 17C12 28 6 21 7 11Z', 1], ['M41 11c-9 0-15 6-15 17 10 0 16-7 15-17Z', 1], ['M1 26c11-3 19 2 22 15C11 44 2 38 1 26Z', 2], ['M47 26c-11-3-19 2-22 15 12 3 21-3 22-15Z', 3]]
-    .forEach(([d, i]) => { c.fillStyle = w[i]; c.fill(new Path2D(d)) })
-  c.restore()
-}
 function kaki(c, o, p, x, y, w, s) {
   const t = 62 * s
-  lambang(c, x, y, t, p.id === 'krem' || p.id === 'divisi' ? null : p.judul)
+  c.drawImage(o.gambarLogo, x, y, t, t)
   c.fillStyle = p.judul; c.font = fJudul(34 * s); c.fillText(o.nama, x + 84 * s, y + 27 * s)
   c.fillStyle = p.teks; c.font = fTeks(23 * s); c.fillText(potong(c, o.alamat, w - 84 * s), x + 84 * s, y + 59 * s)
 }
@@ -99,7 +92,10 @@ export async function gambar(o, warna, format, tata) {
   const [W, H] = UKURAN[format]
   await Promise.all([fJudul(60), fTebal(30), fTeks(30)].map((f) => document.fonts.load(f)))
   const img = await muat(o.foto)
-  const p = { ...warna, bg: warna.bg || o.aksen }
+  o.gambarLogo = await muat(o.logo)
+  // Hijau dasar ditukar dengan palet divisi.
+  const tukar = { '#174B3D': o.palet.utama, '#10372F': o.palet.tua, '#EABF62': o.palet.emas }
+  const p = Object.fromEntries(Object.entries({ ...warna, bg: warna.bg || o.aksen }).map(([k, v]) => [k, tukar[v] ?? v]))
   const cv = Object.assign(document.createElement('canvas'), { width: W, height: H }), c = cv.getContext('2d')
   const lebar = format === 'kartu', cerita = format === 'cerita'
   const s = lebar ? .74 : cerita ? 1.12 : 1, sisi = lebar ? 54 : 80

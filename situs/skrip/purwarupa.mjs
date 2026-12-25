@@ -3,6 +3,7 @@
 // Semua nama, harga, dan jumlah adalah contoh.
 import { existsSync, readFileSync } from 'node:fs'
 import { benda } from './ilustrasi.mjs'
+import { divisi } from '../src/divisi.js'
 
 const H = '#174b3d', D = '#10372f', G = '#4f5c54', KR = '#fffcf5', GR = '#e3d9c3'
 const tambahan = {
@@ -335,7 +336,13 @@ class Component extends DCLogic {MESIN
 }
 
 const latar = { titipo: '#d8ece3', pawonee: '#f8e2c9', pedaree: '#e8e8d8', lumbung: '#dcead0', pasaree: '#f5ded0', titeny: '#f2e8bf' }
-for (const [k, p] of Object.entries(purwarupa)) p.skrip = p.skrip.replace('{MESIN', () => '{' + mesin(k, latar[k]))
+for (const [k, p] of Object.entries(purwarupa)) {
+  // Warna dasar ditukar dengan palet divisi dari src/divisi.js, sama dengan situsnya.
+  const { aksen, warna: w } = divisi[k], tukar = { [H]: w.utama, [D]: w.tua, [latar[k]]: aksen }
+  const warnai = (t) => t.replace(/#[0-9a-f]{6}/gi, (x) => tukar[x.toLowerCase()] ?? x)
+  p.templat = warnai(p.templat)
+  p.skrip = warnai(p.skrip.replace('{MESIN', () => '{' + mesin(k, latar[k])))
+}
 
 /** Templat menjadi pohon: teks, atau [tag, atribut, anak]. Isi svg data-sprite dibiarkan mentah. */
 export function pohon(templat) {

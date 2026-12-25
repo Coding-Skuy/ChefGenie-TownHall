@@ -1,10 +1,12 @@
 // Seluruh isi situs ada di sini. Sumber: VISI-MISI.md dan BRD 00 v1.0.1 tiap divisi.
 // Jangan menulis hasil, testimoni, atau angka yang belum terjadi.
+// aksen: latar lembut. warna: rona dari logo tim, dengan terang dan kepekatan yang sama di semua divisi.
 export const divisi = {
   lumbung: {
     nama: 'Lumbung', repo: 'Lumbung-TownHall', kategori: 'Supply & Distribution',
     kartu: 'Hasil panen petani dikumpulkan, disortir, dan didistribusikan dengan lebih baik.',
-    aksen: '#DCEACD',
+    aksen: '#ddebd6',
+    warna: { utama: '#2a4d34', tua: '#1d3725', terang: '#3b6a48', daun: '#78a985', emas: '#eabf62' },
     cta: 'Pahami jalur panennya',
     ajakan: ['Petani, dapur, atau pedagang?', 'Ceritakan panen yang Anda punya atau pasokan yang Anda butuhkan.'],
     judul: 'Panen petani kecil, sampai ke pembeli dengan harga terbuka',
@@ -22,7 +24,8 @@ export const divisi = {
   titipo: {
     nama: 'TitipO', repo: 'TitipO-TownHall', kategori: 'Community Commerce',
     kartu: 'Titip belanja ke pedagang keliling pilihan, lalu terima di rumah.',
-    aksen: '#D8ECE3',
+    aksen: '#d7ebe7',
+    warna: { utama: '#144e49', tua: '#0d3835', terang: '#1a6b65', daun: '#61aba4', emas: '#eabf62' },
     cta: 'Lihat cara menitip',
     ajakan: ['Punya pedagang langganan?', 'Ceritakan cara Anda belanja harian. Masukan itu membantu kami merancang TitipO.'],
     judul: 'Titip belanja ke pedagang keliling langganan',
@@ -40,7 +43,8 @@ export const divisi = {
   pasaree: {
     nama: 'Pasaree', repo: 'Pasaree-TownHall', kategori: 'Marketplace & Commerce',
     kartu: 'Pembeli dan pedagang bertemu di pasar digital untuk produk lokal.',
-    aksen: '#F5DED0',
+    aksen: '#f8e0d4',
+    warna: { utama: '#264760', tua: '#1a3346', terang: '#356285', daun: '#72a1c7', emas: '#eabf62' },
     cta: 'Lihat cara buka lapak',
     ajakan: ['Punya produk lokal?', 'Ceritakan apa yang Anda jual dan apa yang paling menyulitkan saat berjualan.'],
     judul: 'Pasar tradisional yang bisa dibuka dari rumah',
@@ -58,7 +62,8 @@ export const divisi = {
   pawonee: {
     nama: 'Pawonee', repo: 'Pawonee-TownHall', kategori: 'AI Cooking Assistant',
     kartu: 'Ide masakan dari bahan yang ada, untuk keluarga dan usaha kuliner kecil.',
-    aksen: '#F8E2C9',
+    aksen: '#f8e2ca',
+    warna: { utama: '#194a5a', tua: '#113541', terang: '#22677c', daun: '#64a6bd', emas: '#f0b070' },
     cta: 'Lihat cara memilih menu',
     ajakan: ['Masak apa hari ini?', 'Ceritakan masakan harian Anda dan bahan yang paling sering tersisa.'],
     judul: 'Bingung masak apa? Mulai dari bahan yang ada',
@@ -76,7 +81,8 @@ export const divisi = {
   pedaree: {
     nama: 'Pedaree', repo: 'Pedaree-TownHall', kategori: 'Smart Pantry',
     kartu: 'Kelola persediaan bahan makanan di dapur dengan lebih teratur.',
-    aksen: '#E8E8D8',
+    aksen: '#e6e9d1',
+    warna: { utama: '#3b4a27', tua: '#29351b', terang: '#516636', daun: '#8ea572', emas: '#eabf62' },
     cta: 'Lihat cara mencatat stok',
     ajakan: ['Bagaimana Anda mencatat isi dapur?', 'Ceritakan cara Anda sekarang, termasuk kalau belum pernah mencatatnya.'],
     judul: 'Tahu isi dapur sebelum bahan habis atau basi',
@@ -94,7 +100,8 @@ export const divisi = {
   titeny: {
     nama: 'Titeny', repo: 'Titeny-TownHall', kategori: 'AI Insight Platform',
     kartu: 'Wawasan harga dan tren pangan untuk keputusan yang lebih cerdas.',
-    aksen: '#F2E8BF',
+    aksen: '#dce7f3',
+    warna: { utama: '#344363', tua: '#243048', terang: '#485d88', daun: '#849bcb', emas: '#eabf62' },
     cta: 'Lihat cara membaca pola',
     ajakan: ['Punya data atau pertanyaan soal harga pangan?', 'Ceritakan keputusan apa yang paling sering harus Anda tebak.'],
     judul: 'Membaca pola pasar, agar keputusan tidak asal tebak',
@@ -182,7 +189,7 @@ export const arah = {
 
 // Halaman induk yang menyatukan keenam divisi.
 export const induk = {
-  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem Pangan Indonesia', aksen: '#FAF5E9',
+  nama: 'ChefGenie', repo: 'ChefGenie-TownHall', kategori: 'Ekosistem Pangan Indonesia', aksen: '#FAF5E9', warna: { utama: '#174b3d', tua: '#10372f', terang: '#1d6b4d', daun: '#8baa65', emas: '#eabf62' },
   judul: 'Pangan Lebih Adil, Hidup Lebih Sehat Bersama',
   ringkas: 'Menghubungkan petani, pedagang, dan keluarga melalui ekosistem pangan berbasis teknologi.',
   nilai: [['lumbung', 'Mendukung Petani Lokal'], ['jabat', 'Menjaga Keterjangkauan Harga Pangan'], ['daur', 'Mengurangi Limbah Pangan'], ['perisai', 'Teknologi untuk Masa Depan']],

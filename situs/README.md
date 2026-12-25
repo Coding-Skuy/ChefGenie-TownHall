@@ -99,3 +99,9 @@ Purwarupa berjalan sendiri sebagai peraga: layar pembuka berlogo, dua kartu perk
 ditekan satu per satu (`langkah`) dan diulang. Peraga berhenti saat dijeda, saat tidak terlihat, dan saat layarnya
 diketuk orang. Perangkat yang meminta gerak dikurangi mulai dari kartu perkenalan. Logonya dari profil tim GitHub,
 lihat `logo/README.md`.
+
+## Warna dan logo tiap divisi
+
+Palet ada di `src/divisi.js`: `aksen` untuk latar lembut dan `warna` (utama, tua, terang, daun, emas). Rona utamanya dari logo tim,
+dengan terang dan kepekatan yang sama di semua divisi. Situs, purwarupa, kanvas, gambar pratinjau, dan studio posting memakai palet ini.
+Setelah mengubahnya, jalankan `node skrip/gambar-bagikan.cjs`, lalu `npm run build`.

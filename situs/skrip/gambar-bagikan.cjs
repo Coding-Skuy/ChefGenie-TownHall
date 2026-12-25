@@ -24,14 +24,14 @@ const huruf = (n, f) => `@font-face{font-family:${n};font-weight:200 800;src:url
 *{box-sizing:border-box;margin:0}body{width:${w}px;height:${h}px;overflow:hidden;background:#faf5e9;color:#33443c;font-family:Inter;position:relative}
 .foto{position:absolute;background:url(${foto}) center/cover}
 .isi{position:absolute;display:flex;flex-direction:column}
-.merek{font:750 34px Jakarta;color:#174b3d}.merek small{font:500 22px Inter;color:#5a665d;margin-left:12px}
-.kat{align-self:flex-start;background:${d.aksen === '#FAF5E9' ? '#DCEACD' : d.aksen};color:#10372f;font-weight:600;border-radius:99px}
-h1{font-family:Jakarta;font-weight:750;color:#10372f;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
-.url{color:#174b3d;font-weight:600}
+.merek{display:flex;align-items:center;font:750 34px Jakarta;color:${d.warna.utama}}.merek img{width:58px;margin-right:14px}.merek small{font:500 22px Inter;color:#5a665d;margin-left:12px}
+.kat{align-self:flex-start;background:${d.aksen === '#FAF5E9' ? '#DCEACD' : d.aksen};color:${d.warna.tua};font-weight:600;border-radius:99px}
+h1{font-family:Jakarta;font-weight:750;color:${d.warna.tua};letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+.url{color:${d.warna.utama};font-weight:600}
 .kartu .foto{right:0;top:0;width:${slug === 'chefgenie' ? 640 : 560}px;height:630px;-webkit-mask:linear-gradient(90deg,transparent,#000 24%)}
 .kartu .isi{left:60px;top:52px;bottom:48px;width:610px}.kartu .kat{font-size:21px;padding:8px 20px;margin:auto 0 18px}.kartu h1{font-size:50px}.kartu p{font-size:23px;line-height:1.45;margin:18px 0 auto}.kartu .url{font-size:20px}
 ${slug === 'chefgenie' ? '.kartu .foto{background-position:-100px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 12%)}.kartu .isi{width:490px}.kartu h1{font-size:47px}' : ''}
-</style><body class="kartu"><div class="foto"></div><div class="isi"><div class="merek">${d.nama}${d === induk ? '' : '<small>oleh ChefGenie</small>'}</div><div class="kat">${aman(g.label)}</div><h1>${aman(g.judul)}</h1><p>${aman(g.ringkas)}</p><div class="url">coding-skuy.github.io/${d.repo}</div></div>`)
+</style><body class="kartu"><div class="foto"></div><div class="isi"><div class="merek"><img src="${uri(`logo/${slug}.webp`, 'image/webp')}">${d.nama}${d === induk ? '' : '<small>oleh ChefGenie</small>'}</div><div class="kat">${aman(g.label)}</div><h1>${aman(g.judul)}</h1><p>${aman(g.ringkas)}</p><div class="url">coding-skuy.github.io/${d.repo}</div></div>`)
       await hal.evaluate(() => document.fonts.ready)
       const sisa = await hal.evaluate(() => { const r = document.querySelector('.isi'); return r.scrollHeight - r.clientHeight })
       const bawah = await hal.evaluate(() => document.querySelector('p').getBoundingClientRect().bottom)

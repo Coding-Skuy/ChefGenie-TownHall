@@ -10,7 +10,7 @@ const aman = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g,
 function halaman(kerangka, d, { id, dasar, judul, ringkas, jalur, jenis, gambar, isi }) {
   const url = `${alamat(d)}${jalur}`
   const ganti = [
-    [/<html lang="id">/, `<html lang="id" data-artikel="${id}">`],
+    [/<html lang="id"/, `<html lang="id" data-artikel="${id}"`],
     [/<head>/, `<head>\n    <base href="${dasar}" />`],
     [/<title>[^<]*/, `<title>${aman(`${judul} | ${d.nama}`)}`],
     [/(name="description" content=")[^"]*/, `$1${aman(ringkas)}`],
