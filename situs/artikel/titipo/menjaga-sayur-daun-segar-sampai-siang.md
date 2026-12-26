@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | sayur, jam, gerobak
 kode: T47
-draf: true
+urut: -8
 ---
 
 Pukul sebelas siang, seikat kangkung yang masih tegak bisa dijual dengan harga pagi. Kangkung yang sudah menunduk harus ditawar, dibonuskan, atau dibawa pulang. Padahal keduanya mungkin berasal dari petani yang sama, dibeli pada jam yang sama.

@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | buku, kelompok, kalender, surat
 kode: N53
-draf: true
+urut: -3
 ---
 
 Minggu sore, pengurus kelompok tani menempelkan selembar kertas di balai: "Dari 24 rumah yang kami datangi, 14 menjual panennya ke pengepul." Orang berkerumun membaca. Rapat yang biasanya sepi mendadak punya bahan pembicaraan.

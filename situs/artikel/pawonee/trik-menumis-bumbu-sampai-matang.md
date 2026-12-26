@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, bumbu, cabai
 kode: W37
-draf: true
+urut: -9
 ---
 
 Coba kecilkan suara televisi waktu menumis bumbu malam ini, lalu dengarkan wajannya. Bumbu halus yang baru masuk berbunyi ramai dan basah. Beberapa menit kemudian letupannya mulai jarang, bunyinya mengecil menjadi desis halus, dan minyak muncul di pinggir. Di situlah gulai, balado, atau soto Anda mulai punya rasa yang bulat.

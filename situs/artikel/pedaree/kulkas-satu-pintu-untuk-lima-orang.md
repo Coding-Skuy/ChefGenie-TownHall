@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, botol, sayur
 kode: D05
-draf: true
+urut: -6
 ---
 
 Keluarkan pancinya. Itu saja dulu. Dalam kulkas satu pintu, satu panci sayur bertelinga dua bisa memakan setengah rak, padahal isinya mungkin tinggal dua mangkuk. Pindahkan ke wadah persegi, dan tiba-tiba ada tempat untuk telur, tahu, dan semangka potong.

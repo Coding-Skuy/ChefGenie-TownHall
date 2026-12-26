@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | timbangan, toples, kios
 kode: S35
-draf: true
+urut: -5
 ---
 
 Sekarung keripik singkong sudah matang, dan timbangan dapur sudah menyala. Tinggal satu keputusan: dibagi menjadi berapa gram?

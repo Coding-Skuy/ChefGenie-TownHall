@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, sayur, botol
 kode: W43
-draf: true
+urut: -3
 ---
 
 Opor yang halus berwarna seperti gading, dan sendok yang diangkat dari panci meninggalkan lapisan tipis di punggungnya. Untuk sampai ke sana, simpan sebagian santan kental sampai menit-menit terakhir. Itu trik terpentingnya, dan Anda tidak perlu mengaduk tanpa henti selama satu jam.

@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | koin, petani, buku, grafik
 kode: N48
-draf: true
+urut: -7
 ---
 
 Seseorang datang ke balai desa menawarkan bibit cabai. Di lembar yang ia bagikan tertulis: "Petani kelompok percontohan kami rata-rata untung Rp12 juta semusim."

@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | truk, kulkas, grafik
 kode: T53
-draf: true
+urut: -5
 ---
 
 Ikan itu keluar dari ruang beku, naik truk berpendingin, lalu tiba di pasar dalam keadaan sempurna. Setelah itu ia berbaring di meja kayu selama empat jam, dibeli, dibawa dengan kantong plastik, dan diletakkan di samping kompor sambil menunggu bawang selesai diiris.

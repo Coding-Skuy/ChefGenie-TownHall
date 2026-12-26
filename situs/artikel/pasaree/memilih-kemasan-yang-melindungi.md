@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | toples, botol, rak
 kode: S28
-draf: true
+urut: -9
 ---
 
 Isi satu kantong kemasan dengan air berwarna, tutup seperti biasa, lalu baringkan di atas tisu. Tunggu sepuluh menit. Kalau tisunya basah, Anda baru saja menghemat biaya seratus paket yang akan bocor di jalan.

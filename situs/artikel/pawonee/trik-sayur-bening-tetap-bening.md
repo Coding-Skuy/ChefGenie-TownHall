@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | sayur, bumbu, jam
 kode: W38
-draf: true
+urut: -8
 ---
 
 Mangkuk sayur bening yang berhasil mudah dikenali: dasar mangkuknya masih terlihat. Jagung kuning, daun hijau, sedikit irisan bawang merah, dan kuah yang ringan serta agak manis. Bumbunya sedikit sekali, sehingga setiap kesalahan langsung kelihatan.

@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | kardus, toples, gerobak
 kode: T50
-draf: true
+urut: -7
 ---
 
 Telur jarang pecah karena jalannya berlubang. Ia pecah karena punya ruang untuk melompat lalu mendarat di tempat yang keras.

@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | kardus, rak, koin
 kode: S36
-draf: true
+urut: -4
 ---
 
 "Kalau ambil lima ribu, jadi tujuh ratus lima puluh per lembar, Kak. Sudah termasuk cetak."

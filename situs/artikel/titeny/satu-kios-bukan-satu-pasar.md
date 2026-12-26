@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kios, cabai, timbangan, buku
 kode: N47
-draf: true
+urut: -8
 ---
 
 Pukul enam pagi, pesan masuk ke grup: "Cabai di pasar 59 ribu!"

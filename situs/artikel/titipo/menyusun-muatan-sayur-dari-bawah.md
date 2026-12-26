@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | gerobak, sayur, tomat
 kode: T46
-draf: true
+urut: -9
 ---
 
 Coba letakkan satu tomat matang di telapak tangan, lalu tekan pelan dengan ibu jari. Sedikit saja sudah berbekas. Sekarang bayangkan tomat itu duduk di dasar keranjang dengan empat kubis di atasnya, melewati polisi tidur, lubang, dan rem mendadak sepanjang pagi.

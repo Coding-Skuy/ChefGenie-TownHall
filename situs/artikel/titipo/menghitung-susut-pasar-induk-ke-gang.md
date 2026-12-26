@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | timbangan, sayur, koin
 kode: T52
-draf: true
+urut: -6
 ---
 
 Sekantong plastik kecil tergantung di belakang gerobak. Isinya enam ikat bayam lemas, tiga ikat kangkung, daun kubis yang robek, beberapa tomat pecah, dan segenggam cabai busuk. Setiap sore kantong itu dibuang ke tempat sampah tanpa ditimbang.

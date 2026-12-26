@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, toples, jam
 kode: S32
-draf: true
+urut: -6
 ---
 
 Kriuk. Bunyi itu yang ingin didengar pembeli saat menggigit keripik Anda, entah ia tinggal di sebelah rumah atau dua hari perjalanan jauhnya. Dan bunyi itu bisa dijaga dengan langkah yang kebanyakan gratis.

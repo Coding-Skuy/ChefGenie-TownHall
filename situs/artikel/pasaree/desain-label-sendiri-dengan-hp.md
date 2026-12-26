@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | hp, label, toples
 kode: S30
-draf: true
+urut: -8
 ---
 
 Label yang bagus bisa dimulai tanpa membuka aplikasi. Gunting kertas seukuran label, tulis nama produk dengan spidol, tempel di kemasan, lalu mundur dua langkah. Kalau namanya terbaca, Anda sudah punya rancangan. Kalau tidak, hiasan apa pun tidak akan menolong.

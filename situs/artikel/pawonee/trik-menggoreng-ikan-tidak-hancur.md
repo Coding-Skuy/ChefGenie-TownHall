@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | ikan, wajan, jam
 kode: W41
-draf: true
+urut: -5
 ---
 
 Ikan goreng yang utuh sering lahir dari satu hal yang tidak dilakukan: membaliknya. Tepatnya, membalik terlalu cepat. Pada menit-menit awal, ikan memang menempel. Dibiarkan sebentar lagi, sisi bawahnya mengeras dan ia melepaskan diri. Sendok kayu yang gelisah biasanya datang di antara kedua saat itu.

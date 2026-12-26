@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | beras, timbangan, buku
 kode: W39
-draf: true
+urut: -7
 ---
 
 Dua cup beras, air sampai satu ruas jari, nasinya pas. Hari Minggu ada tamu, berasnya empat cup, airnya dikalikan dua, dan nasinya lembek. Padahal hitungannya benar.

@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | hp, jam, kaca, surat
 kode: N54
-draf: true
+urut: -2
 ---
 
 Trik terbaik untuk memeriksa sebuah situs adalah meninggalkannya.

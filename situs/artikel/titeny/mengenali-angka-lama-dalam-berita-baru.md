@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | kalender, surat, kaca, jam
 kode: N51
-draf: true
+urut: -5
 ---
 
 Susu di kulkas punya tanggal kedaluwarsa. Angka di berita tidak, padahal sama-sama bisa basi.

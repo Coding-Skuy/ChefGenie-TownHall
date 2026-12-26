@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | label, toples, kalender
 kode: D03
-draf: true
+urut: -7
 ---
 
 Tulis "habiskan Sabtu" di tutup wadah sayur lodeh, dan lihat apa yang terjadi pada hari Sabtu. Seseorang akan memakannya, atau setidaknya bertanya. Bandingkan dengan tulisan "24/12". Angka itu benar, tetapi pembacanya harus menghitung dulu, dan orang lapar jarang mau berhitung.

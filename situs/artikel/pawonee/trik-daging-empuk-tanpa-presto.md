@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, jam, timbangan
 kode: W42
-draf: true
+urut: -4
 ---
 
 Trik mengempukkan daging yang paling cepat hanya memerlukan pisau dan sepuluh detik untuk melihat arah serat. Tanpa nanas, tanpa soda kue, tanpa panci bertekanan.

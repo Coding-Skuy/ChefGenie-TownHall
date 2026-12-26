@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | grafik, kaca, hp
 kode: N50
-draf: true
+urut: -6
 ---
 
 Anda hanya perlu satu jempol untuk trik pertama. Letakkan di sudut kiri bawah grafik, tepat di samping angka paling bawah. Sekarang baca angka itu.

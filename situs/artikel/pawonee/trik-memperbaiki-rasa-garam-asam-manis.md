@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | bumbu, tomat, piring
 kode: W44
-draf: true
+urut: -2
 ---
 
 Ambil tiga sendok makan. Isi masing-masing dengan kuah yang sedang Anda masak. Beri sebutir kecil garam di sendok pertama, setetes jeruk nipis di sendok kedua, dan sedikit gula di sendok ketiga. Cicipi bergantian, dengan seteguk air putih di antaranya.

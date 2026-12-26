@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: meja | wajan, piring, bumbu
 kode: W40
-draf: true
+urut: -6
 ---
 
 Kriuk. Gigitan pertama tempe goreng selalu terdengar menjanjikan ketika masih berdiri di depan kompor. Dua puluh menit kemudian, di meja makan, tempe yang sama sudah lemas dan menempel pada tisu.

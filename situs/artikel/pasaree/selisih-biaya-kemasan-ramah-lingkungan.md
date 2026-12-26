@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | kardus, koin, kios
 kode: S31
-draf: true
+urut: -7
 ---
 
 "Bu, sekarang plastiknya diganti kertas dong." Pesan seperti itu masuk ke banyak penjual makanan. Biasanya disertai emoji daun. Yang jarang ikut masuk adalah siapa yang membayar selisihnya.

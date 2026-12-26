@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, jam, sampah
 kode: D07
-draf: true
+urut: -5
 ---
 
 Dua puluh menit cukup, asalkan Anda memasang alarm. Tanpa alarm, membersihkan kulkas berubah menjadi acara membaca label, mencicipi acar, dan mencari tutup yang hilang. Dengan alarm, Anda bekerja seperti orang yang tamunya sudah sampai di pagar.

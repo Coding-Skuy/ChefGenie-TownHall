@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: sawah | petani, buku, padi
 kode: N52
-draf: true
+urut: -4
 ---
 
 Dua orang mengunjungi petani yang sama pada hari yang sama. Percakapannya contoh, tetapi coba dengarkan bedanya.

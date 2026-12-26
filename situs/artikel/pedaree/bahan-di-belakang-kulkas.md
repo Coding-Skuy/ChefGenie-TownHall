@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, sayur, label
 kode: D01
-draf: true
+urut: -9
 ---
 
 Ambil satu baki bekas kue, taruh di rak kulkas yang paling dalam, lalu letakkan semua botol dan mangkuk kecil di atasnya. Mulai hari ini Anda tidak perlu lagi mengintip ke belakang. Tarik bakinya, dan seluruh isi belakang datang ke depan.

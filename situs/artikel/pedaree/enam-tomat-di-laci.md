@@ -5,7 +5,7 @@ kategori: Cerita Dapur
 tanggal: 2026-12-26
 ilustrasi: dapur | tomat, kulkas, koin
 kode: D02
-draf: true
+urut: -8
 ---
 
 "Tomatnya sudah kubeli," kata Bayu sambil mengangkat kantong plastik. Di meja dapur, Ratna sedang memegang kantong yang sama persis. Ia juga baru pulang dari pasar.

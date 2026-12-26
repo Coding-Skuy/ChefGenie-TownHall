@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: sawah | petani, hp, kaca
 kode: N46
-draf: true
+urut: -9
 ---
 
 Trik pertama terdengar aneh: tonton videonya tanpa suara.
