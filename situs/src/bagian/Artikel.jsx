@@ -18,6 +18,7 @@ const Kartu = ({ a, d, Judul = 'h3' }) => (
     <Ilustrasi a={a} loading="lazy" />
     <p className="artikel-info"><b>{a.kategori}</b>{d === induk && a.situs !== 'chefgenie' ? `${pemilik(a).nama}, ` : ''}{tanggal(a.tanggal)}</p>
     {a.seri && <p className="artikel-seri">Seri, bagian {a.bagian} dari {seri[a.seri].length}</p>}
+    {a.konfirmasi && <p className="tanda-konfirmasi">Perlu dikonfirmasi ahli</p>}
     <Judul>{a.judul}</Judul><p>{a.ringkas}</p>
     <Tautan href={tautan(a, d)} aria-label={`Baca: ${a.judul}`}>Baca artikel</Tautan>
   </li>

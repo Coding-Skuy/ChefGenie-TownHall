@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: sawah | sayur, tomat, truk
 kode: L47
-draf: true
+urut: -8
 ---
 
 Coba lakukan ini sebelum panen besok: masukkan tangan ke wadah kosong, lalu usapkan telapak pelan-pelan ke seluruh dinding dalamnya. Kalau tangan Anda tersangkut, tergores, atau berhenti karena ada yang tajam, tomat Anda akan mengalami hal yang sama. Bedanya, tomat tidak bisa menarik diri.

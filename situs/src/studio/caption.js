@@ -7,9 +7,10 @@ const TANYA = ['Kalau di tempat Anda, bagaimana?', 'Anda pernah mengalaminya jug
 
 export function captionAwal(it, app, gaya) {
   if (app.judul) {
-    const tag = ` #${it.nama}`, inti = (it.kutipan ? `“${it.kutipan}”` : it.judulBlok ?? it.judul).replace(/[<>]/g, ''), maks = app.batas - tag.length
+    const tag = `${it.konfirmasi ? ' (perlu dikonfirmasi ahli)' : ''} #${it.nama}`, inti = (it.kutipan ? `“${it.kutipan}”` : it.judulBlok ?? it.judul).replace(/[<>]/g, ''), maks = app.batas - tag.length
     return (panjang(inti) > maks ? `${[...inti].slice(0, maks - 1).join('').replace(/\s+\S*$/, '')}…` : inti) + tag
   }
+  const catatan = it.konfirmasi && 'Catatan: isi artikel ini perlu dikonfirmasi ahli.'
   const kepala = it.blok ? `${it.judulBlok}\n\nDari artikel: ${it.judul}` : it.kutipan ? `“${it.kutipan}”\n\nDari: ${it.judul}` : it.judul
   const poin = it.kutipan || it.blok ? [] : pokok(it)
   const tanya = TANYA[panjang(it.judul) % TANYA.length]
@@ -22,6 +23,6 @@ export function captionAwal(it, app, gaya) {
     poin: [[kepala, daftar(true), tautan, tagar], [kepala, daftar(false), tautan, tagar], [kepala, ringkas, tautan, tagar]],
     tanya: [[kepala, ringkas, tanya, tautan, tagar], [kepala, tanya, tautan, tagar]],
     singkat: [[kepala, tautan]],
-  }[gaya].concat([[kepala, tautan]]).map((b) => b.filter(Boolean).join('\n\n'))
+  }[gaya].concat([[kepala, tautan]]).map((b) => [b[0], catatan, ...b.slice(1)].filter(Boolean).join('\n\n'))
   return susunan.find((s) => !app.batas || panjang(s) <= app.batas) ?? susunan.at(-1)
 }

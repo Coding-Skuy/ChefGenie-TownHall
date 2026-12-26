@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | timbangan, kalender, buku
 kode: L51
-draf: true
+urut: -5
 ---
 
 Pencet lehernya. Di situlah nasib bawang merah ditentukan, tepat di bagian antara umbi dan daun. Kalau masih terasa basah atau berlendir, bawang itu belum siap digantung, sebagus apa pun umbinya. Kalau sudah kering, tipis, dan berbunyi seperti kertas, ia siap menemani dapur Anda berminggu-minggu.

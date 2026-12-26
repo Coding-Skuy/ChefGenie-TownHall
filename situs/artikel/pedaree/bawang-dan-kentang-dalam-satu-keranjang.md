@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | rak, karung, sayur
 kode: D28
-draf: true
+urut: 24
+konfirmasi: penyuluh pertanian atau ahli teknologi pangan
 ---
 
 Di bawah meja kompor ada satu keranjang plastik. Isinya campur: bawang merah sekilo, bawang putih beberapa bonggol, dan kentang yang dibeli untuk perkedel minggu lalu. Suatu pagi Anda merogoh ke dasar dan mendapati dua hal sekaligus. Kentangnya sudah bertunas putih kecil, dan beberapa siung bawang di bawahnya lembek serta berair.

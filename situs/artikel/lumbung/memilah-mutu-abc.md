@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | timbangan, cabai, label
 kode: L52
-draf: true
+urut: -4
 ---
 
 Trik yang paling cepat meredakan ribut soal mutu adalah sebuah nampan. Di atasnya ada lima buah yang disepakati sebagai A, lima sebagai B, dan lima sebagai C. Petani melihatnya, penyortir melihatnya, pembeli melihatnya. Sejak saat itu, tidak ada lagi yang perlu berdebat tentang arti kata "bagus".

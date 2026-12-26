@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | sayur, kulkas, kaca
 kode: D29
-draf: true
+urut: 25
+konfirmasi: dokter atau ahli gizi
 ---
 
 Minggu pagi, tiga ikat bayam dan dua ikat kangkung tergeletak di samping bak cuci. Akarnya masih bertanah. Ada seekor siput kecil di salah satu batang. Senin sampai Jumat Anda berangkat kerja sebelum matahari tinggi, jadi mencuci semuanya sekarang terasa masuk akal. Tetapi ibu Anda selalu bilang, "Jangan dicuci dulu, nanti cepat busuk."

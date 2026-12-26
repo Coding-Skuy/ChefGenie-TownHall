@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | sayur, sampah, label
 kode: L54
-draf: true
+urut: 28
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Kubis di rak swalayan tampak seperti baru dicuci: putih, bulat, tanpa lubang. Ia tidak tumbuh seperti itu. Di sebuah gudang pengumpul di Cianjur, 60 kilogram kubis dikupas untuk pesanan swalayan. Setelah selesai, yang tersisa 45,54 kilogram. Hampir seperempatnya pergi bersama daun kupasan.

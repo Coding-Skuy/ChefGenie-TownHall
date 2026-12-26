@@ -18,7 +18,7 @@ const huruf = (n, f) => `@font-face{font-family:${n};font-weight:200 800;src:url
     const foto = uri(`src/aset/${slug === 'chefgenie' ? 'hero' : `kartu-${slug}`}.webp`, 'image/webp')
     fs.rmSync(path.join(akar, 'bagikan', slug), { recursive: true, force: true })
     fs.mkdirSync(path.join(akar, 'bagikan', slug), { recursive: true })
-    const semua = [{ nama: 'kartu', judul: d.judul, ringkas: d.ringkas, label: d.kategori }, ...bacaArtikel(slug).map((a) => ({ nama: `artikel-${a.id}`, judul: a.judul, ringkas: a.ringkas, label: a.kategori }))]
+    const semua = [{ nama: 'kartu', judul: d.judul, ringkas: d.ringkas, label: d.kategori }, ...bacaArtikel(slug).map((a) => ({ nama: `artikel-${a.id}`, judul: a.judul, ringkas: a.ringkas, label: a.konfirmasi ? 'Perlu dikonfirmasi ahli' : a.kategori }))]
     for (const g of semua) {
       await hal.setContent(`<style>${huruf('Jakarta', 'plus-jakarta-sans')}${huruf('Inter', 'inter')}
 *{box-sizing:border-box;margin:0}body{width:${w}px;height:${h}px;overflow:hidden;background:#faf5e9;color:#33443c;font-family:Inter;position:relative}

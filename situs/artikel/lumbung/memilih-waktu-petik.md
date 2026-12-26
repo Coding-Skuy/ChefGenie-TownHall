@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: sawah | jam, tomat, gerobak
 kode: L48
-draf: true
+urut: -7
 ---
 
 Jawaban singkatnya: pagi, setelah embun kering. Jawaban yang lebih berguna: hitunglah mundur dari jam kendaraan datang.

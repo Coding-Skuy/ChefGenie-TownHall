@@ -43,7 +43,7 @@ for (const slug of ['chefgenie', ...Object.keys(divisi)]) {
   }
   for (const a of artikel) {
     mkdirSync(`${tuju}/artikel/${a.id}`, { recursive: true })
-    writeFileSync(`${tuju}/artikel/${a.id}/index.html`, halaman(kerangka, d, { id: a.id, dasar: '../../', judul: a.judul, ringkas: a.ringkas, jalur: `artikel/${a.id}/`, jenis: 'article', gambar: `artikel-${a.id}`, isi: a.html }))
+    writeFileSync(`${tuju}/artikel/${a.id}/index.html`, halaman(kerangka, d, { id: a.id, dasar: '../../', judul: a.judul, ringkas: `${a.konfirmasi ? 'Perlu dikonfirmasi ahli. ' : ''}${a.ringkas}`, jalur: `artikel/${a.id}/`, jenis: 'article', gambar: `artikel-${a.id}`, isi: a.html }))
   }
   // Halaman daftar /artikel/. Situs induk memuat artikel semua divisi.
   const daftar = slug === 'chefgenie' ? [...artikel, ...Object.keys(divisi).flatMap((k) => bacaArtikel(k))].sort(urutan) : artikel

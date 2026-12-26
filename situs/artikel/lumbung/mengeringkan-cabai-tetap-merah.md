@@ -5,7 +5,8 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: dapur | cabai, toples, kalender
 kode: L50
-draf: true
+urut: 27
+konfirmasi: penyuluh pertanian atau ahli teknologi pangan
 ---
 
 Cabai kering yang indah itu merah tua, ringan, dan berbunyi gemeretak seperti daun kering ketika toplesnya diguncang. Anda bisa membuatnya di rumah. Rahasianya sudah dimulai sebelum penjemuran: warna yang tidak ada saat dipetik tidak akan muncul saat dikeringkan.

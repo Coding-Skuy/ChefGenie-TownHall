@@ -66,7 +66,7 @@ export default function Studio({ it, tutup }) {
   const jumlah = panjang(teks), lewat = app.batas && jumlah > app.batas
 
   const bahan = useMemo(() => ({
-    sumber: it.judul, label: it.label, nama: it.nama, alamat: it.url.replace(/^https:\/\/|\/$/g, '').replace(/\/artikel\/.*/, ''),
+    sumber: it.judul, label: it.label, konfirmasi: it.konfirmasi, nama: it.nama, alamat: it.url.replace(/^https:\/\/|\/$/g, '').replace(/\/artikel\/.*/, ''),
     aksen: it.slug === 'chefgenie' ? '#DCEACD' : it.d.aksen, palet: it.d.warna, logo: logo(it.slug),
     foto: semuaFoto[`../aset/${it.slug === 'chefgenie' ? 'hero' : `kartu-${it.slug}`}.webp`],
   }), [it])

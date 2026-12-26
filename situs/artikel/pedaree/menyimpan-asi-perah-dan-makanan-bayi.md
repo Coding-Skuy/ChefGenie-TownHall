@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, label, jam
 kode: D36
-draf: true
+urut: 30
+konfirmasi: bidan, dokter anak, atau konselor laktasi
 ---
 
 Bayangkan pukul sebelas malam, seorang ibu baru selesai memerah 90 mililiter. Besok ia kembali bekerja. Di grup percakapan, satu orang menulis ASI tahan enam jam di meja. Yang lain menulis empat. Seorang bibi yakin delapan hari di kulkas. Botolnya sudah di tangan, dan pertanyaannya mendesak: taruh di mana, dan sampai kapan?

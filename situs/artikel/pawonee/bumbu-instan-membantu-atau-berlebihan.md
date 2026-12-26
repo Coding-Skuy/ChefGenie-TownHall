@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: meja | bumbu, label, grafik
 kode: W45
-draf: true
+urut: 20
+konfirmasi: dokter atau ahli gizi
 ---
 
 Pukul setengah enam sore, sebungkus bumbu rawon dibuka dengan gigi karena guntingnya entah di mana. Dagingnya sudah direbus tadi pagi. Kluwek tidak ada, waktu untuk menghaluskan bumbu juga tidak ada. Dua puluh menit kemudian ada kuah hitam yang harum di meja, dan semua orang makan.

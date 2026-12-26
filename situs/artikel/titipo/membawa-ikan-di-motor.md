@@ -5,7 +5,8 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | ikan, kardus, jam
 kode: T48
-draf: true
+urut: 20
+konfirmasi: penyuluh perikanan atau petugas dinas kesehatan
 ---
 
 Kotak ikan yang baik bisa dikenali dari bunyinya. Ketika digoyang, terdengar gemeresik es, dan ketika dibuka, ikannya hampir tidak kelihatan karena tertutup butiran putih. Kalau yang tampak pertama adalah ikan mengilap dengan tiga bongkah es di pojok, dinginnya baru sampai di pojok itu saja.

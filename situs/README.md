@@ -114,3 +114,7 @@ lihat `logo/README.md`.
 Palet ada di `src/divisi.js`: `aksen` untuk latar lembut dan `warna` (utama, tua, terang, daun, emas). Rona utamanya dari logo tim,
 dengan terang dan kepekatan yang sama di semua divisi. Situs, purwarupa, kanvas, gambar pratinjau, dan studio posting memakai palet ini.
 Setelah mengubahnya, jalankan `node skrip/gambar-bagikan.cjs`, lalu `npm run build`.
+
+## Artikel yang perlu dikonfirmasi ahli
+
+Tambahkan `konfirmasi: <siapa yang tepat ditanya>` di kepala artikel, misalnya `konfirmasi: dokter hewan atau petugas dinas peternakan`. Tandanya muncul di kartu, awal artikel, gambar pratinjau tautan, serta teks, gambar, dan video dari studio posting. Setelah ahli memeriksa, hapus baris itu dan kalimat "belum diperiksa ahli" di isinya, lalu jalankan ulang `node skrip/gambar-bagikan.cjs`.

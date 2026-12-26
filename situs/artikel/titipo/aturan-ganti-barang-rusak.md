@@ -5,7 +5,8 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: desa | tomat, pembeli, buku
 kode: T54
-draf: true
+urut: 23
+konfirmasi: ahli hukum perlindungan konsumen
 ---
 
 "Kalau ada yang busuk, foto sebelum sore, besok saya ganti."

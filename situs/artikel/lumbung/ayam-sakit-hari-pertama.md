@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | jam, buku, botol
 kode: L68
-draf: true
+urut: 29
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Pukul enam pagi, pakan dituang dan semua ayam berebut. Satu ekor tetap di sudut. Bulunya mengembang, matanya setengah terpejam, sayapnya sedikit turun. Kemarin sore ia masih baik-baik saja.

@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | beras, karung, toples
 kode: D31
-draf: true
+urut: 27
+konfirmasi: penyuluh pertanian atau ahli teknologi pangan
 ---
 
 Anda menyendok beras untuk makan malam, dan di pinggir takaran ada titik cokelat tua yang berjalan. Satu. Lalu tiga. Beras itu dibeli dua minggu lalu dari toko yang sama, disimpan di ember yang sama, dan ditutup setiap malam. Dari mana mereka masuk?

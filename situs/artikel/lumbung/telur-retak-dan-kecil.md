@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | timbangan, rak, label
 kode: L69
-draf: true
+urut: 30
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Di ujung meja sortir ada satu baki yang tidak pernah kosong. Isinya campur: telur mungil dari ayam yang baru belajar bertelur, telur dengan garis halus seperti rambut, dan satu dua yang sudah membasahi alasnya. Sore hari pengepul mengambil baki yang rapi dan meninggalkan baki itu. "Yang ini murah saja, ya?"

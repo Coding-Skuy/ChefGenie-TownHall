@@ -117,7 +117,7 @@ export async function gambar(o, warna, format, tata) {
     const y0 = atas - (cerita ? 0 : 20), x = (W - w) / 2, y = y0 + (r.h - h) / 2
     c.save(); c.shadowColor = 'rgba(16,55,47,.16)'; c.shadowBlur = 40; c.shadowOffsetY = 12; c.fillStyle = '#FFFCF5'; kotak(c, x + 2, y + 2, w - 4, h - 4, 20 * k * 2.5); c.fill(); c.restore()
     c.drawImage(o.blok, x, y, w, h)
-    const f = pas(c, `Dari: ${o.sumber}`, fTebal, A.w, 100 * s, 34 * s, 24, 1.3)
+    const f = pas(c, `Dari: ${o.sumber}${o.konfirmasi ? ' (perlu dikonfirmasi ahli)' : ''}`, fTebal, A.w, 100 * s, 34 * s, 24, 1.3)
     c.fillStyle = p.teks; c.font = fTebal(f.s); tulis(c, f.b, sisi, y0 + r.h + 34, f.s, 1.3); kakiBiasa()
   } else if (tata === 'foto') {
     const h = cerita ? 960 : 660, x0 = W * .54
@@ -143,7 +143,8 @@ export async function gambar(o, warna, format, tata) {
   } else if (tata === 'kutipan') {
     const t = 250 * s
     c.fillStyle = p.aksen; c.font = fJudul(t); c.fillText('“', A.x - 10 * s, A.y + t * .8)
-    const teks = o.kutipan || !o.sub ? o.judul : o.sub, dari = o.kutipan ? o.sumber : o.judul
+    const teks = o.kutipan || !o.sub ? o.judul : o.sub, asal = o.kutipan ? o.sumber : o.judul
+    const dari = !o.konfirmasi ? asal : asal === teks ? 'Perlu dikonfirmasi ahli' : `${asal} (perlu dikonfirmasi ahli)`
     const hD = lebar ? 74 : 150 * s, q = pas(c, teks, fJudul, A.w, A.h - t * .55 - hD - 34 * s, lebar ? 54 : 84, 28, 1.22)
     c.fillStyle = p.judul; c.font = fJudul(q.s); tulis(c, q.b, A.x, A.y + t * .55, q.s, 1.22)
     if (dari !== teks) { const y = A.y + A.h - hD; c.fillStyle = p.aksen; c.fillRect(A.x, y, 110 * s, 7 * s); const f = pas(c, dari, fTebal, A.w, hD - 26 * s, 34 * s, 22, 1.3); c.fillStyle = p.teks; c.font = fTebal(f.s); tulis(c, f.b, A.x, y + 26 * s, f.s, 1.3) }

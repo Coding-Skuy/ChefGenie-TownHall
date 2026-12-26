@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, sayur, grafik
 kode: D06
-draf: true
+urut: 21
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Sehari sebelum lebaran, pintu kulkas ditutup dengan lutut. Di dalamnya ada opor dua panci, ayam mentah satu ekor, es buah, kue titipan bibi, dan sekotak anggur yang diselipkan di celah terakhir. Pintunya akhirnya rapat. Semua orang lega, kecuali kulkasnya.

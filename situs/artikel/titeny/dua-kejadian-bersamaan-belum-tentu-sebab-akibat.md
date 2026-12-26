@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: sawah | padi, grafik, tomat, kaca
 kode: N49
-draf: true
+urut: 20
+konfirmasi: penyuluh pertanian
 ---
 
 Di tujuh belas negara Eropa, makin banyak pasangan burung bangau yang bersarang, makin tinggi pula angka kelahiran bayinya. Hubungannya cukup kuat untuk lolos uji statistik. Robert Matthews menerbitkannya pada tahun 2000 dengan judul yang sengaja jenaka, "Storks Deliver Babies", atau bangau mengantar bayi.

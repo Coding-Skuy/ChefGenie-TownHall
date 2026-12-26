@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | toples, kardus, jam
 kode: T51
-draf: true
+urut: 22
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Di rumah perajin, tahu diangkat dari ember dan tempe diambil dari rak. Keduanya masuk ke satu kantong besar, lalu motor berjalan. Dua jam kemudian, lima potong tahu sudah menjadi remah, airnya merembes ke tempe, dan daun pembungkus tempe basah kuyup.

@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | karung, timbangan, giling
 kode: L70
-draf: true
+urut: 31
+konfirmasi: ahli nutrisi ternak atau dokter hewan
 ---
 
 Tiga karung berdiri di lantai gudang: jagung, bekatul, dan konsentrat. Di sebelahnya ada sekop dan nota pakan jadi yang harganya naik lagi. Jagung lebih murah daripada pakan jadi. Bekatul lebih murah lagi. Rasanya tidak masuk akal membayar pabrik untuk sekadar mengaduk.

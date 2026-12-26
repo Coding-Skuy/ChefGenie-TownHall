@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, grafik, ikan
 kode: D04
-draf: true
+urut: 20
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Susu di pintu kulkas basi lebih dulu daripada tanggal di kotaknya, sementara selada di rak bawah membeku di bagian tepi. Kulkasnya satu, tombol pengaturnya satu, dan listriknya dibayar sekaligus. Mengapa isinya seperti tinggal di dua kota yang berbeda?

@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: sawah | karung, cangkul, bibit
 kode: L71
-draf: true
+urut: 32
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Hujan turun tiga hari, lalu matahari muncul. Biasanya pada hari itulah pesan dari tetangga masuk: baunya sampai ke ruang tamu, lalatnya sampai ke meja makan. Pemilik kandang meminta maaf, menaburkan kapur, dan berharap angin berubah arah.

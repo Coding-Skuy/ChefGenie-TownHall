@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: sawah | truk, timbangan, karung
 kode: L46
-draf: true
+urut: -9
 ---
 
 Tiga puluh karung kubis ditimbang di pinggir ladang di Cianjur: 1.782 kilogram. Dua puluh menit kemudian, muatan yang sama ditimbang lagi di gudang pengumpul. Angkanya 1.736 kilogram. Jumlah karungnya tetap tiga puluh. Empat puluh enam kilogram lenyap dalam perjalanan yang lebih singkat daripada antre bensin di hari pasar.

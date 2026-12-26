@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | bumbu, kulkas, label
 kode: D32
-draf: true
+urut: 28
+konfirmasi: ahli teknologi pangan, dinas kesehatan, atau BPOM
 ---
 
 Blender baru dicuci setelah sahur, lalu sorenya dipakai lagi untuk tiga siung bawang putih dan segenggam bawang merah. Suaranya memenuhi rumah, padahal yang dihaluskan tidak sampai menutupi pisaunya. Sesudah itu wadah, karet, dan pisau dicuci sekali lagi. Pekerjaan memasaknya sendiri hanya lima belas menit.

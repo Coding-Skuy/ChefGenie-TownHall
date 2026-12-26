@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | jam, kardus, kulkas
 kode: T49
-draf: true
+urut: 21
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Pukul tujuh pagi, enam kantong ayam potong digantung di setang motor. Pelanggan pertama mengambil dua. Pelanggan kedua belum pulang dari mengantar anak, jadi kantongnya dititipkan di pagar. Pukul sepuluh, ayam itu masih di sana, di dalam plastik hitam, menghadap matahari.

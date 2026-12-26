@@ -146,7 +146,7 @@ function adegan(c, r, s, t, p) {
     // Foto induk sudah penuh ikon layanan, jadi namanya cukup di pil.
     const induk = r.o.nama === 'ChefGenie'
     if (!induk) muncul(c, t, at, () => { c.font = fJudul(42); kartu(c, X, 200, 84 * 1.3 + c.measureText(r.o.nama).width + 60, 116, KERTAS, 58); merek(c, r, X + 18, 216, 84, v.tua) })
-    muncul(c, t, at, () => pil(c, induk ? 'ChefGenie' : r.o.label, X, 790, 32, p.pil, p.diPil))
+    muncul(c, t, at, () => pil(c, induk || r.o.konfirmasi ? r.o.nama : r.o.label, X, 790, 32, p.pil, p.diPil))
     const f = pas(c, s.title, fJudul, W, s.text ? 380 : 480, 108, 48, 1.1)
     const b = deret(c, t, at + .1, f, fJudul, p.judul, X, 890, 1.1)
     if (s.text) deret(c, t, at + .5, pas(c, s.text, fTeks, W, 110, 40, 30, 1.35), fTeks, p.teks, X, b + 28, 1.35)
@@ -242,7 +242,16 @@ function kata(c, r, s, t, p) {
 }
 
 /** Menggambar video pada detik `t`, dalam ukuran 1080×1920. Adegan pertama langsung lengkap, karena dipakai aplikasi sebagai sampul. */
+/** Tanda yang tetap terlihat di semua adegan, supaya potongan videonya pun tidak kehilangan statusnya. */
 export function lukis(c, r, t, p) {
+  adeganKe(c, r, t, p)
+  if (!r.o.konfirmasi) return
+  c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.font = fTebal(34)
+  const teks = 'Perlu dikonfirmasi ahli', w = c.measureText(teks).width + 60
+  kotak(c, X + W - w, 222, w, 72, 36); c.fillStyle = '#FFE3A3'; c.fill(); c.lineWidth = 3; c.strokeStyle = '#6B4300'; c.stroke()
+  c.fillStyle = '#6B4300'; c.fillText(teks, X + W - w + 30, 270)
+}
+function adeganKe(c, r, t, p) {
   c.textAlign = 'left'; c.textBaseline = 'alphabetic'
   let i = 0, mulai = 0
   while (i < r.scenes.length - 1 && t >= mulai + r.scenes[i].dur) mulai += r.scenes[i++].dur

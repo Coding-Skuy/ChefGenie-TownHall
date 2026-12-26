@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | botol, kaca, sayur
 kode: S29
-draf: true
+urut: 21
+konfirmasi: ahli teknologi pangan, dinas kesehatan, atau BPOM
 ---
 
 Di rak toko kemasan, tiga wadah berdiri berdampingan: mangkuk plastik bening, mangkuk kertas cokelat, dan toples kaca. Penjual sup di depan rak itu hanya ingin tahu satu hal. Mana yang aman untuk kuah panas?

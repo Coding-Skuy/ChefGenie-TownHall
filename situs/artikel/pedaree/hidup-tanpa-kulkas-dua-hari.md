@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | sayur, toples, ikan
 kode: D08
-draf: true
+urut: 22
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Pasar hanya ramai hari Selasa dan Jumat, angkotnya sekali jalan memakan setengah jam, dan di rumah tidak ada kulkas. Belanjaan hari ini harus menjadi makan malam nanti dan makan siang besok. Bagi banyak keluarga, ini keadaan sehari-hari dan tidak ada yang istimewa.

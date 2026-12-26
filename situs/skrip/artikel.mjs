@@ -2,7 +2,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { Marked } from 'marked'
 import { gambarIlustrasi } from './ilustrasi.mjs'
-import { beriTombol, penggambar } from './visual.mjs'
+import { beriTombol, ikon, penggambar } from './visual.mjs'
 
 const marked = new Marked({ renderer: penggambar })
 
@@ -21,9 +21,12 @@ export function bacaArtikel(slug, denganDraf = process.env.DRAF === '1') {
     if (kurang.length) throw new Error(`${slug}/${f} belum punya: ${kurang.join(', ')}`)
     if (Boolean(a.seri) !== /^[1-9]\d*$/.test(a.bagian ?? '')) throw new Error(`${slug}/${f}: seri dan bagian harus diisi berpasangan`)
     if (!/^[a-z0-9-]+\.md$/.test(f) || !/^\d{4}-\d\d-\d\d$/.test(a.tanggal)) throw new Error(`Nama berkas atau tanggal salah: ${slug}/${f}`)
-    return { ...a, draf: a.draf === 'true', id: f.slice(0, -3), situs: slug, svg: gambarIlustrasi(a.ilustrasi), menit: Math.max(1, Math.round(isi.replace(/```[\s\S]+?```/g, '').split(/\s+/).length / 200)), html: beriTombol(marked.parse(isi)) }
+    return { ...a, draf: a.draf === 'true', id: f.slice(0, -3), situs: slug, svg: gambarIlustrasi(a.ilustrasi), menit: Math.max(1, Math.round(isi.replace(/```[\s\S]+?```/g, '').split(/\s+/).length / 200)), html: peringatan(a.konfirmasi) + beriTombol(marked.parse(isi)) }
   }).filter((a) => denganDraf || !a.draf).sort(urutan)
 }
+
+/** Peringatan di awal isi, sehingga tetap terbaca tanpa JavaScript. `konfirmasi` berisi siapa yang tepat ditanya. */
+const peringatan = (siapa) => (siapa ? `<aside class="konfirmasi">${ikon('triangle-alert')}<div><strong>Perlu dikonfirmasi ahli</strong><p>Isi artikel ini belum diperiksa oleh ${siapa}. Pakailah sebagai bahan awal, lalu tanyakan kepada mereka sebelum mengambil keputusan.</p></div></aside>` : '')
 
 /** Semua bagian dari tiap seri, dari semua situs, tanpa isinya: { judul seri: [bagian 1, bagian 2, ...] } */
 export function bacaSeri(situs) {

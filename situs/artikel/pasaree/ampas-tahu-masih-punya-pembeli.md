@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | karung, koin, truk
 kode: S07
-draf: true
+urut: 20
+konfirmasi: dokter hewan atau petugas dinas peternakan
 ---
 
 Sudiarto sudah membuat tahu sejak 1997 di Mampang Prapatan, Jakarta Selatan. Pada Oktober 2026 ia mengatakan kepada [detikFinance](https://finance.detik.com/berita-ekonomi-bisnis/d-8693044/bukan-dari-tahu-perajin-kini-bertahan-dari-penjualan-ampas-dan-limbah-kedelai) bahwa usahanya kini ditopang oleh barang yang dulu dianggap sisa: ampas dan air bekas olahan kedelai.

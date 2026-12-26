@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kulkas, koin, kelompok
 kode: L53
-draf: true
+urut: -3
 ---
 
 Di Puger, Jember, ada dua gudang beku untuk ikan dengan kapasitas masing-masing 50 ton. Bangunannya didirikan pada 2018. Enam tahun kemudian, [keduanya dilaporkan menganggur dan rusak](https://beritajatim.com/?p=1262132). Tidak ada penyewa dan tidak ada anggaran perawatan, tetapi dalam keadaan siaga pun listriknya disebut memakan Rp10 juta sampai Rp12 juta sebulan. Kalau beroperasi penuh, perkiraannya Rp40 juta sampai Rp50 juta.

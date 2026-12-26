@@ -5,7 +5,7 @@ kategori: Tips
 tanggal: 2026-12-26
 ilustrasi: sawah | karung, sayur, cabai
 kode: L49
-draf: true
+urut: -6
 ---
 
 Peneduh yang baik bisa berdiri sebelum kopi Anda dingin. Bahannya empat batang bambu, selembar penutup, tali, dan satu alas supaya hasil panen tidak menyentuh tanah. Tidak perlu tukang, tidak perlu semen.

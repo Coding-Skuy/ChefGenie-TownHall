@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: meja | botol, toples, kulkas
 kode: D33
-draf: true
+urut: 29
+konfirmasi: ahli teknologi pangan, dinas kesehatan, atau BPOM
 ---
 
 Di tengah meja makan berdiri kecap manis, saus sambal, dan saus tomat. Tutupnya lengket. Di sebelahnya ada mangkuk kecil berisi sambal bawang yang dibuat kemarin siang, ditutup piring. Keempatnya sama-sama pedas atau manis, sama-sama dicocol, dan tidak satu pun masuk kulkas.

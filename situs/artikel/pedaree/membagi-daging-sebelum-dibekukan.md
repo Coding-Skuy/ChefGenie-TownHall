@@ -5,7 +5,8 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, label, kalender
 kode: D30
-draf: true
+urut: 26
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Pukul lima sore. Di meja dapur ada bongkahan es seberat dua kilo yang kemarin dulu bernama daging sapi. Anda hanya perlu seperempatnya untuk tumis buncis. Pisau tidak tembus. Air panas mulai dilirik. Akhirnya bongkahan itu diletakkan di meja sampai lunak, sebagian dipakai, dan sisanya dimasukkan lagi ke freezer dalam keadaan setengah cair.

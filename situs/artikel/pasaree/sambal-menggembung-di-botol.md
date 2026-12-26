@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | botol, cabai, bumbu
 kode: S33
-draf: true
+urut: 22
+konfirmasi: ahli teknologi pangan, dinas kesehatan, atau BPOM
 ---
 
 Ada dua belas botol sambal di rak. Sebelas tutupnya rata. Satu mencembung sedikit, seperti perut habis makan. Ketika disentuh, terasa keras dan mendorong balik.

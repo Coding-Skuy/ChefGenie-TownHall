@@ -5,7 +5,8 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | kulkas, jam, hp
 kode: D09
-draf: true
+urut: 23
+konfirmasi: penyuluh keamanan pangan di dinas kesehatan
 ---
 
 Pukul 18.40 kipas angin berhenti. Lampu mati, tetangga berseru, dan seseorang di rumah Anda langsung membuka kulkas dengan senter ponsel untuk melihat apakah semuanya baik-baik saja.
