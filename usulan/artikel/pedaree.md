@@ -74,8 +74,8 @@ Titik awal riset: [Lemon8, lupa bahan di kulkas](https://www.lemon8-app.com/@huz
 | D31 | Beras berkutu: mencegah dan mengatasinya | Riset | ✓ |
 | D32 | Bumbu halus beku per kali masak | Panduan | ✓ |
 | D33 | Kecap, saus, dan sambal setelah dibuka | Riset | ✓ |
-| D34 | Roti, kerupuk, dan makanan kering di musim hujan | Panduan | ✓ |
-| D35 | Buah matang bersamaan: memperlambat atau memakainya | Panduan | ✓ |
+| D34 | Roti, kerupuk, dan makanan kering di musim hujan | Panduan |  |
+| D35 | Buah matang bersamaan: memperlambat atau memakainya | Panduan |  |
 | D36 | Menyimpan ASI dan makanan bayi: ikuti panduan resmi | Riset | ✓ |
 
 ## Makanan terbuang

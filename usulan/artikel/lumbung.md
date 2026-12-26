@@ -140,15 +140,15 @@ Titik awal riset: [Kompas, peternak ayam Pekalongan, Agustus 2026](https://regio
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| L64 | Harga telur turun, pakan naik: menghitung titik impas kandang | Hitungan | ✓ |
-| L65 | Kandang kosong: mengapa peternak menahan diri mengisi ayam? | Riset | ✓ |
-| L66 | Jagung untuk pakan: bisakah dari petani desa langsung ke kandang? | Riset | ✓ |
-| L67 | Ayam kampung skala rumah: untung setelah semua dihitung | Hitungan | ✓ |
+| L64 | Harga telur turun, pakan naik: menghitung titik impas kandang | Hitungan |  |
+| L65 | Kandang kosong: mengapa peternak menahan diri mengisi ayam? | Riset |  |
+| L66 | Jagung untuk pakan: bisakah dari petani desa langsung ke kandang? | Riset |  |
+| L67 | Ayam kampung skala rumah: untung setelah semua dihitung | Hitungan |  |
 | L68 | Ayam sakit satu, apa yang dilakukan hari itu juga? | Panduan | ✓ |
 | L69 | Telur retak dan kecil: masih bisa dijual ke mana? | Panduan | ✓ |
 | L70 | Mencampur pakan sendiri: hemat atau berisiko? | Hitungan | ✓ |
 | L71 | Kotoran ayam dari masalah bau menjadi pupuk | Panduan | ✓ |
-| L72 | Afkir: keputusan berat yang perlu angka | Hitungan | ✓ |
+| L72 | Afkir: keputusan berat yang perlu angka | Hitungan |  |
 
 ## Kambing, sapi, susu, dan ikan
 

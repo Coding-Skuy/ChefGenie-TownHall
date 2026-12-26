@@ -14,15 +14,15 @@ Titik awal riset: [Lemon8, bingung masak apa hari ini](https://www.lemon8-app.co
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W01 | Mengapa memikirkan menu bisa terasa lebih melelahkan daripada memasaknya? | Riset | ✓ |
-| W02 | Daftar dua puluh masakan andalan keluarga | Panduan | ✓ |
-| W03 | Pola menu tujuh hari yang tidak membosankan | Panduan | ✓ |
-| W04 | Bertanya "mau makan apa?" lalu dijawab "terserah | Cerita | ✓ |
-| W05 | Belanja dulu atau menentukan menu dulu? | Panduan | ✓ |
-| W06 | Sampai di tukang sayur, mendadak lupa semua rencana | Panduan | ✓ |
-| W07 | Satu bahan untuk tiga hari, tiga rasa berbeda | Panduan | ✓ |
-| W08 | Menu darurat ketika pulang terlambat | Panduan | ✓ |
-| W09 | Melibatkan seluruh rumah memilih menu | Panduan | ✓ |
+| W01 | Mengapa memikirkan menu bisa terasa lebih melelahkan daripada memasaknya? | Riset |  |
+| W02 | Daftar dua puluh masakan andalan keluarga | Panduan |  |
+| W03 | Pola menu tujuh hari yang tidak membosankan | Panduan |  |
+| W04 | Bertanya "mau makan apa?" lalu dijawab "terserah | Cerita |  |
+| W05 | Belanja dulu atau menentukan menu dulu? | Panduan |  |
+| W06 | Sampai di tukang sayur, mendadak lupa semua rencana | Panduan |  |
+| W07 | Satu bahan untuk tiga hari, tiga rasa berbeda | Panduan |  |
+| W08 | Menu darurat ketika pulang terlambat | Panduan |  |
+| W09 | Melibatkan seluruh rumah memilih menu | Panduan |  |
 
 ## Anggaran sempit
 

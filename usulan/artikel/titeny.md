@@ -14,15 +14,15 @@ Titik awal riset: [Harian Jogja, harga cabai petani Karanganyar, Januari 2026](h
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| N01 | Harga mana yang disebut di berita? | Riset | ✓ |
-| N02 | Harga acuan, harga eceran tertinggi, dan harga pasar | Riset | ✓ |
-| N03 | Mengapa harga di pasar kita berbeda dari data resmi? | Riset | ✓ |
-| N04 | Rata-rata nasional menyembunyikan apa? | Hitungan | ✓ |
-| N05 | Harga naik 50 persen, lalu turun 50 persen: kembali ke awal? | Hitungan | ✓ |
-| N06 | Mencatat harga sendiri selama tiga bulan | Panduan | ✓ |
-| N07 | Harga per ikat, per kilo, dan per karung | Hitungan | ✓ |
-| N08 | Menyebar kabar harga di grup tanpa menyesatkan | Panduan | ✓ |
-| N09 | Harga kemarin sebagai patokan: kapan berguna, kapan menipu? | Riset | ✓ |
+| N01 | Harga mana yang disebut di berita? | Riset |  |
+| N02 | Harga acuan, harga eceran tertinggi, dan harga pasar | Riset |  |
+| N03 | Mengapa harga di pasar kita berbeda dari data resmi? | Riset |  |
+| N04 | Rata-rata nasional menyembunyikan apa? | Hitungan |  |
+| N05 | Harga naik 50 persen, lalu turun 50 persen: kembali ke awal? | Hitungan |  |
+| N06 | Mencatat harga sendiri selama tiga bulan | Panduan |  |
+| N07 | Harga per ikat, per kilo, dan per karung | Hitungan |  |
+| N08 | Menyebar kabar harga di grup tanpa menyesatkan | Panduan |  |
+| N09 | Harga kemarin sebagai patokan: kapan berguna, kapan menipu? | Riset |  |
 
 ## Telur, daging, dan pakan
 

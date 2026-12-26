@@ -14,15 +14,15 @@ Titik awal riset: [Okezone, kedelai mahal, Desember 2026](https://economy.okezon
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| S01 | Tempe mengecil, harganya tetap: apa yang terjadi di dapur perajin? | Riset | ✓ |
-| S02 | Naikkan harga atau kecilkan ukuran? | Hitungan | ✓ |
-| S03 | Mengapa tempe Indonesia bergantung pada kedelai impor? | Riset | ✓ |
-| S04 | Kedelai lokal untuk tempe: kelebihan dan hambatannya | Riset | ✓ |
-| S05 | Mogok produksi: pilihan terakhir perajin tahu | Riset | ✓ |
-| S06 | Cara jujur memberi tahu pembeli bahwa ukuran berubah | Panduan | ✓ |
+| S01 | Tempe mengecil, harganya tetap: apa yang terjadi di dapur perajin? | Riset |  |
+| S02 | Naikkan harga atau kecilkan ukuran? | Hitungan |  |
+| S03 | Mengapa tempe Indonesia bergantung pada kedelai impor? | Riset |  |
+| S04 | Kedelai lokal untuk tempe: kelebihan dan hambatannya | Riset |  |
+| S05 | Mogok produksi: pilihan terakhir perajin tahu | Riset |  |
+| S06 | Cara jujur memberi tahu pembeli bahwa ukuran berubah | Panduan |  |
 | S07 | Ampas tahu: sisa yang masih punya pembeli | Riset | ✓ |
-| S08 | Plastik pembungkus ikut naik: menghitung biaya yang kecil-kecil | Hitungan | ✓ |
-| S09 | Sehari bersama perajin tempe | Cerita | ✓ |
+| S08 | Plastik pembungkus ikut naik: menghitung biaya yang kecil-kecil | Hitungan |  |
+| S09 | Sehari bersama perajin tempe | Cerita |  |
 
 ## Menghitung modal dan harga
 

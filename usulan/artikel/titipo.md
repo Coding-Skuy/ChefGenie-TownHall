@@ -68,15 +68,15 @@ Titik awal riset: [IDN Times, kiriman di luar pesanan warung](https://www.idntim
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T28 | Barang datang di luar pesanan: periksa sebelum tanda tangan | Panduan | ✓ |
-| T29 | Tempo dua minggu: bantuan atau jebakan bagi warung? | Hitungan | ✓ |
-| T30 | Pelanggan warung mengutang, agen tetap menagih | Hitungan | ✓ |
-| T31 | Menentukan stok beras, minyak, dan gula di warung kecil | Hitungan | ✓ |
-| T32 | Bonus dan paket dari sales: benarkah untung? | Hitungan | ✓ |
-| T33 | Barang mendekati kedaluwarsa: bicara dengan agen sejak awal | Panduan | ✓ |
-| T34 | Memilih agen: harga murah atau kiriman tepat? | Riset | ✓ |
-| T35 | Mencatat bon tempel yang mudah hilang | Panduan | ✓ |
-| T36 | Warung tutup satu hari, berapa sebenarnya ruginya? | Hitungan | ✓ |
+| T28 | Barang datang di luar pesanan: periksa sebelum tanda tangan | Panduan |  |
+| T29 | Tempo dua minggu: bantuan atau jebakan bagi warung? | Hitungan |  |
+| T30 | Pelanggan warung mengutang, agen tetap menagih | Hitungan |  |
+| T31 | Menentukan stok beras, minyak, dan gula di warung kecil | Hitungan |  |
+| T32 | Bonus dan paket dari sales: benarkah untung? | Hitungan |  |
+| T33 | Barang mendekati kedaluwarsa: bicara dengan agen sejak awal | Panduan |  |
+| T34 | Memilih agen: harga murah atau kiriman tepat? | Riset |  |
+| T35 | Mencatat bon tempel yang mudah hilang | Panduan |  |
+| T36 | Warung tutup satu hari, berapa sebenarnya ruginya? | Hitungan |  |
 
 ## Sopir dan ongkos angkut
 
