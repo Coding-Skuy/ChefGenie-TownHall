@@ -50,7 +50,7 @@ Pada 14 Desember 2026, Ikatan Ahli Rantai Suplai Indonesia (IARSI) [menyatakan](
 
 Kalau angka kapasitas itu tepat, jaraknya memang jauh. Namun bagian lain dari pernyataan tersebut perlu ditimbang. IARSI menaruh konsumsi rumah tangga dan warung hanya sekitar 3 persen dari nilai kerugian. Laporan tentang kajian Bappenas justru menyebut tahap konsumsi sebagai yang terbesar menurut berat. Yang satu menghitung nilai rupiah dan yang lain menghitung ton, tetapi perbedaan sebesar itu tetap membutuhkan penjelasan, dan saya tidak menemukan cara hitungnya di halaman tersebut.
 
-Rp551 triliun sendiri adalah ujung atas dari rentang Bappenas, yang dimulai dari Rp213 triliun, dan mencakup semua sebab. Menyebutnya sebagai kerugian akibat tidak ada pendingin berarti melompat terlalu jauh.
+Rp551 triliun sendiri adalah ujung atas dari rentang Bappenas, yang dimulai dari Rp213 triliun, dan mencakup semua sebab. Jadi angka itu lebih tepat dibaca sebagai perkiraan tertinggi untuk seluruh kehilangan, bukan hanya yang disebabkan ketiadaan pendingin.
 
 ```mitos
 judul: Yang sering dikatakan tentang rantai dingin
