@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: meja | hp, cabai, grafik
 kode: N01
-draf: true
+urut: 1
 ---
 
 Pada 23 Desember 2024, Menteri Pertanian mengatakan harga cabai di daerah yang ia kunjungi hanya [Rp3.000 sampai Rp5.000 per kilogram](https://finance.detik.com/berita-ekonomi-bisnis/d-7700751/aduh-harga-cabai-di-petani-cuma-rp-3-000-kg-nih) di tingkat petani. Sehari kemudian, ketua sebuah asosiasi petani cabai membantahnya. Menurut dia tidak ada harga serendah itu pada pekan tersebut, dan petani menjual di [kisaran Rp30.000 sampai Rp45.000](https://finance.detik.com/berita-ekonomi-bisnis/d-7702267/petani-sebut-tak-ada-cabai-rp-3-000-kg-sekarang-rp-30-000-rp-45-000-kg). Berita bantahan itu juga memuat angka ketiga dari Badan Pangan Nasional: rata-rata nasional cabai rawit merah Rp51.930.

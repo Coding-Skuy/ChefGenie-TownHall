@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: sawah | truk, karung, grafik
 kode: S03
-draf: true
+urut: 3
 ---
 
 Coba lihat karung di sudut dapur perajin tempe. Sangat mungkin isinya tumbuh di Amerika Serikat, dibeli dengan dolar, lalu menyeberangi samudra sebelum direndam di sebuah gang di Jakarta atau Bandung. Beberapa hari kemudian ia menjadi makanan yang kita anggap paling Indonesia.

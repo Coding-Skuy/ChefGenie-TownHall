@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | grafik, cabai, kalender
 kode: N04
-draf: true
+urut: 4
 ---
 
 "Cabai naik 10 persen," kata pembawa berita. Di meja makan, seorang ibu yang baru pulang dari pasar menggeleng. Tadi pagi ia membeli lebih murah daripada minggu lalu. Tetangganya juga. Saudaranya di kota sebelah juga.

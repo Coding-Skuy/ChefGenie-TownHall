@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | buku, wajan, jam
 kode: W01
-draf: true
+urut: 1
 ---
 
 Pukul tiga sore, dapur bersih. Tidak ada panci kotor, kompor dingin, cucian piring sudah kering di rak. Seseorang duduk di kursi makan sambil menggulir layar HP, mencari ide masakan. Setengah jam kemudian ia masih di sana, belum memotong satu bawang pun, dan sudah merasa capek.

@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | sayur, timbangan, karung, pembeli
 kode: N07
-draf: true
+urut: 7
 ---
 
 Lapak pertama menjual kangkung Rp3.000 seikat. Lapak kedua Rp4.000. Pembeli yang terburu-buru mengambil yang pertama dan merasa hemat Rp1.000.

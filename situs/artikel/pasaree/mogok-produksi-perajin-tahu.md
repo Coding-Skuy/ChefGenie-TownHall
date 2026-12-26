@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | kios, kalender, surat
 kode: S05
-draf: true
+urut: 5
 ---
 
 Selasa, 8 Desember 2026, kawasan Cibuntu di Bandung sepi. Biasanya tempat ini mengolah lebih dari 50 ton kedelai sehari. Hari itu ratusan tempat produksi tahu dan tempe tutup, dan beberapa memasang spanduk tentang kedelai yang mahal. Wartawan [detikJabar](https://www.detik.com/jabar/bisnis/d-8788231/perajin-tahu-tempe-mulai-mogok-produksi-3-hari-harga-bakal-naik) yang datang ke sana tidak melihat pekerja maupun proses pembuatan.

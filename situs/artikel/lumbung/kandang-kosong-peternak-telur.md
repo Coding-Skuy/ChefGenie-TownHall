@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | karung, jam, grafik
 kode: L65
-draf: true
+urut: 2
 ---
 
 Ayam petelur tidak bisa dimatikan seperti mesin. Ketika harga telur jatuh, pabrik sepatu dapat menghentikan produksinya hari itu juga. Kandang ayam tetap harus menyediakan pakan, air, dan tenaga keesokan paginya. Karena itulah kandang yang dibiarkan kosong adalah tanda yang serius: pemiliknya sudah menghitung bahwa tidak memelihara apa-apa lebih baik daripada memelihara ayam.

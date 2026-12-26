@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | karung, bibit, timbangan
 kode: S04
-draf: true
+urut: 4
 ---
 
 Tanyakan kepada pengurus perajin tempe tentang kedelai lokal, dan Anda akan mendengar pujian. Lebih harum. Lebih gurih. Lebih cepat matang. Lalu tanyakan apa yang mereka rendam tadi malam. Jawabannya hampir selalu kedelai impor.

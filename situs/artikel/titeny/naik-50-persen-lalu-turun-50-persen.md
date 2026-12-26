@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | cabai, kalender, koin
 kode: N05
-draf: true
+urut: 5
 ---
 
 Bulan lalu cabai di warung langganan Rp40.000 per kilogram. Pekan berikutnya naik 50 persen. Pekan ini papan tulis di depan warung mengumumkan, "Cabai turun 50 persen!"

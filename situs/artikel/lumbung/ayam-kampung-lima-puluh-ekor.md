@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | koin, buku, karung
 kode: L67
-draf: true
+urut: 4
 ---
 
 "Beli anak ayam Rp9.000, jual Rp55.000. Lima puluh ekor sudah untung dua juta lebih."

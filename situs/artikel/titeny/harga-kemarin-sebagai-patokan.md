@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: sawah | kalender, cabai, padi, petani
 kode: N09
-draf: true
+urut: 9
 ---
 
 "Kemarin berapa?" Pertanyaan pendek ini terdengar di hampir setiap lapak. Pembeli memakainya untuk menawar, pedagang untuk memasang harga, petani untuk menerima atau menolak.
@@ -116,7 +116,7 @@ putar: Harga tinggi berikutnya memulai putaran baru
 - trending-down | Harga jatuh | Sebagian berhenti menanam
 ```
 
-Dalam ekonomi, harapan yang dibentuk dari kejadian masa lalu disebut ekspektasi adaptif. [Buku pengantar inflasi terbitan Bank Indonesia](https://www.bi.go.id/id/edukasi/Documents/22.%20Inflasi.pdf) mencontohkannya dengan pengusaha yang menaikkan harga tahun depan sebesar inflasi tahun-tahun lalu, walaupun kenyataannya nanti bisa berbeda. Petani yang menanam karena harga musim lalu melakukan hal yang serupa.
+Dalam ekonomi, harapan yang dibentuk dari kejadian masa lalu disebut ekspektasi adaptif. Contohnya pengusaha yang menaikkan harga tahun depan sebesar inflasi tahun-tahun lalu, walaupun kenyataannya nanti bisa berbeda. Petani yang menanam karena harga musim lalu melakukan hal yang serupa.
 
 Bedanya, keputusan petani ikut mengubah hasilnya. Seribu orang yang menebak cuaca tidak akan mengubah hujan. Seribu petani yang menanam cabai bersamaan bisa mengubah harga cabai.
 

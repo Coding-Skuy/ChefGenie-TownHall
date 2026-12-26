@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | timbangan, karung, buku
 kode: L64
-draf: true
+urut: 1
 ---
 
 Setiap pagi, pemilik kandang seribu ekor memegang dua angka. Satu dari pengepul: harga telur hari ini. Satu lagi dari toko pakan: harga per karung. Kalau yang pertama turun dan yang kedua naik, perutnya mulas. Namun, berapa sebenarnya harga telur yang membuat kandang itu berhenti untung? Banyak yang menjawab dengan perasaan.

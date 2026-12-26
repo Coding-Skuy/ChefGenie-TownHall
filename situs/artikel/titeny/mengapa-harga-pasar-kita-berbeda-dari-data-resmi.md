@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | kios, hp, cabai, pembeli
 kode: N03
-draf: true
+urut: 3
 ---
 
 Sabtu, 13 Desember 2025. Seseorang di Jakarta berdiri di depan lapak cabai di Pasar Kramat Jati. Rawit merah Rp116.900 per kilogram. Ia membuka ponsel, dan sebuah data resmi mengatakan rata-rata nasionalnya Rp73.633.

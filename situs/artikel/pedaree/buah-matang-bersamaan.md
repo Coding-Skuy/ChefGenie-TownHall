@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | kulkas, kalender, piring
 kode: D35
-draf: true
+urut: 2
 ---
 
 Senin, pisang satu sisir itu masih hijau dan keras. Kamis, semuanya kuning. Sabtu, empat belas buah pisang berbintik cokelat menatap Anda dari meja, sementara penghuni rumah hanya empat orang dan dua di antaranya sudah bosan. Di sebelahnya, tiga mangga kiriman saudara mulai harum.

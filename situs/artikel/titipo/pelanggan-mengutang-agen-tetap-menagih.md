@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | pembeli, buku, koin
 kode: T30
-draf: true
+urut: 3
 ---
 
 "Catat dulu, ya. Akhir bulan." Kalimat itu terdengar enam kali sejak pagi, dari enam orang yang semuanya dikenal baik. Pukul dua siang sales datang dengan kalimat yang berbeda: "Tagihan minggu ini tiga juta enam ratus, Bu."

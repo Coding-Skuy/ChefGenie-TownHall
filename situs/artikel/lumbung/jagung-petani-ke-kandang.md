@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: sawah | karung, truk, timbangan
 kode: L66
-draf: true
+urut: 3
 ---
 
 Pada suatu hari di bulan Maret 2019, petani jagung dan peternak ayam petelur bertemu di Desa Tulungrejo, Kabupaten Blitar. Mereka menawar harga langsung di lahan. Petani meminta lebih dari kesepakatan awal Rp3.500 per kilogram. Peternak setuju Rp3.650 dan membawa kendaraan sendiri. Setelah diangkut dan dikeringkan, jagung itu sampai di kandang dengan harga sekitar Rp4.000.

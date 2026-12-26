@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: sawah | hp, surat, kelompok, cabai
 kode: N08
-draf: true
+urut: 8
 ---
 
 "Info valid!! Cabai anjlok 8 ribu!!! Jangan jual dulu, sebarkan!!"

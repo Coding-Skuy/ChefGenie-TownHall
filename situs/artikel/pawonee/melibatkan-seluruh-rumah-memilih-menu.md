@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | kelompok, kalender, piring
 kode: W09
-draf: true
+urut: 9
 ---
 
 Pada sebuah rapat keluarga yang direncanakan dengan baik, ibu menyiapkan kertas dan spidol. "Mulai sekarang kita pilih menu bersama." Anak pertama meminta steak. Anak kedua ingin nasi dan kerupuk selama tujuh hari. Ayah bilang ikut saja. Nenek berkata bahwa dulu tidak ada yang memilih, semua makan yang ada. Sepuluh menit kemudian ibu menulis menunya sendiri, dengan perasaan yang lebih buruk daripada sebelum rapat.

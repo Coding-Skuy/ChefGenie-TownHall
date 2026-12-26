@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | toples, rak, label
 kode: D34
-draf: true
+urut: 1
 ---
 
 Hujan turun sejak siang dan jendela dapur berembun. Anda membuka stoples kerupuk yang baru digoreng dua hari lalu. Bunyinya sudah hilang. Kerupuknya masih utuh, tetapi digigit terasa seperti karton. Di rak sebelah, roti tawar yang dibeli hari yang sama punya satu titik hijau di pojok.

@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | sayur, buku, kios
 kode: W05
-draf: true
+urut: 5
 ---
 
 Dua orang tetangga pulang dari pasar yang sama pada hari Minggu.

@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kios, kalender, koin
 kode: T29
-draf: true
+urut: 2
 ---
 
 Hari Senin, laci warung berisi Rp6.000.000. Pemiliknya merasa bulan ini berjalan baik dan mulai melirik kulkas bekas seharga Rp3.500.000. Yang tidak ikut terlihat di laci adalah dua lembar nota di balik kalender, jumlahnya juga Rp6.000.000, dan keduanya jatuh tempo dalam dua minggu ke depan.

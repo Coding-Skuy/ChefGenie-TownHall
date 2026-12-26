@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kios, kardus, surat
 kode: T28
-draf: true
+urut: 1
 ---
 
 Mobil agen berhenti di depan warung pukul sepuluh, tepat ketika tiga anak sekolah sedang membeli es. Kernet menurunkan enam dus, menyodorkan nota, dan bertanya di mana harus tanda tangan. Mesin mobil masih menyala. Anda memesan empat dus.

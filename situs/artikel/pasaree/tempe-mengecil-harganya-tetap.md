@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, timbangan, koin
 kode: S01
-draf: true
+urut: 1
 ---
 
 Di Boyolali, sebatang tempe buatan Subandi dulu panjangnya 30 sentimeter. Pada April 2026 panjangnya tinggal 27 sentimeter. Harganya sama. Kepada [detikJateng](https://www.detik.com/jateng/bisnis/d-8433586/siasati-harga-plastik-kedelai-naik-perajin-tempe-boyolali-kurangi-ukuran) ia menyebut kedelai naik dari Rp9.600 menjadi Rp10.600 per kilogram dalam sebulan, dan plastik pembungkus dari Rp58.000 menjadi Rp92.000 per rol.

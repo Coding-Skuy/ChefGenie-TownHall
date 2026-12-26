@@ -1,6 +1,6 @@
 # Rencana 600 artikel ChefGenie
 
-Status: usulan, 26 Desember 2026. Diperbarui: penulisan sudah berjalan sebagai draf, dan judul bergaya tips ditambahkan. Artikel yang sudah ditulis tersimpan di `situs/artikel/` dengan `draf: true` dan kode judulnya.
+Status: usulan, 26 Desember 2026. Diperbarui: penulisan sudah berjalan sebagai draf, dan judul bergaya tips ditambahkan. Sebanyak 42 artikel baru tayang pada 26 Desember 2026, sehingga jumlah yang terbit 91. Artikel yang perlu diperiksa ahli tetap draf. Semua artikel tersimpan di `situs/artikel/` dengan `draf: true` dan kode judulnya.
 
 ## Sasaran
 

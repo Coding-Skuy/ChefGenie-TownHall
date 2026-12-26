@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | label, timbangan, surat
 kode: S06
-draf: true
+urut: 6
 ---
 
 "Mbak, kok tahunya sekarang kecil?"

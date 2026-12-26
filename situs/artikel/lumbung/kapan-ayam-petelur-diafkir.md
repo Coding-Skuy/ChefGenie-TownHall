@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kalender, grafik, koin
 kode: L72
-draf: true
+urut: 5
 ---
 
 "Minggu depan saja." Kalimat itu sudah diucapkan tiga kali untuk petak yang sama. Ayamnya masih sehat, telurnya masih ada, dan pembeli ayam tua menawar terlalu rendah. Setiap pagi ada alasan untuk menunda, sementara karung pakan tetap dibuka.

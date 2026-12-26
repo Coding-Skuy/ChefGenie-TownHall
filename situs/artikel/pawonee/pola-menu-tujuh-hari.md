@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | kalender, piring, bumbu
 kode: W03
-draf: true
+urut: 3
 ---
 
 Menu tujuh hari yang ditempel di kulkas biasanya cantik pada minggu pertama. Senin ayam bakar, Selasa sayur lodeh, Rabu ikan asam manis. Minggu kedua orang rumah sudah hafal. Minggu ketiga ada yang menebak dengan nada datar, "Rabu, berarti ikan asam manis." Minggu keempat kertasnya masih menempel, tetapi tidak ada lagi yang mengikutinya.

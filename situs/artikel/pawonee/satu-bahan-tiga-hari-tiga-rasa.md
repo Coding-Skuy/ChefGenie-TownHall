@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | sayur, bumbu, wajan
 kode: W07
-draf: true
+urut: 7
 ---
 
 Labu siam dijual lima buah sekantong. Anda hanya butuh dua untuk lodeh, tetapi sekantong itu murah dan pedagangnya tidak mau memecah. Jadilah lima labu di atas meja dapur.

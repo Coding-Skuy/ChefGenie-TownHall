@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kardus, kios, grafik
 kode: T32
-draf: true
+urut: 5
 ---
 
 "Ambil sepuluh karton, dapat sebelas. Cuma sampai sore ini, Pak." Sales sudah membuka buku pesanannya. Biasanya warung ini hanya menghabiskan tiga karton biskuit sebulan, tetapi satu karton gratis nilainya seratus ribu rupiah, dan sayang kalau dilewatkan.

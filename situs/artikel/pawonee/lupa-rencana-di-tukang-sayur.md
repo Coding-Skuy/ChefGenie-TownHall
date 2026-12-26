@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | gerobak, sayur, buku
 kode: W06
-draf: true
+urut: 6
 ---
 
 "Beli apa, Bu?"

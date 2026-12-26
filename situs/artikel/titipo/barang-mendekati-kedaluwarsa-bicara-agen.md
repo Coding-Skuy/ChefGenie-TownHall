@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kalender, rak, kios
 kode: T33
-draf: true
+urut: 6
 ---
 
 Seorang anak mengembalikan minuman serbuk ke meja warung. "Kata Ibu sudah lewat." Tanggalnya memang lewat, sembilan hari. Di belakang rak masih ada dua renceng dari dus yang sama.

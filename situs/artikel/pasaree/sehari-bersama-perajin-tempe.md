@@ -5,7 +5,7 @@ kategori: Cerita Pedagang
 tanggal: 2026-12-26
 ilustrasi: dapur | wajan, karung, jam
 kode: S09
-draf: true
+urut: 8
 ---
 
 Bunyi pertama di rumah itu bukan ayam, tetapi gayung. Pukul setengah empat pagi, Rahma membuang air rendaman kedelai dari ember biru, dan airnya mengalir ke selokan dengan bau asam yang sudah tidak lagi ia sadari.

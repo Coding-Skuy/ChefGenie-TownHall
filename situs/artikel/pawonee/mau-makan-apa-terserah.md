@@ -5,7 +5,7 @@ kategori: Cerita Dapur
 tanggal: 2026-12-26
 ilustrasi: meja | piring, hp, sayur
 kode: W04
-draf: true
+urut: 4
 ---
 
 Pesan itu dikirim pukul 13.10. "Malam ini mau makan apa?" Dua centang biru muncul hampir bersamaan. Balasan pertama datang dari suaminya: "Terserah, Bu." Balasan kedua dari anak sulung, hanya satu stiker beruang mengangkat bahu. Si bungsu tidak membalas karena sedang di sekolah dan memang tidak pernah membalas.

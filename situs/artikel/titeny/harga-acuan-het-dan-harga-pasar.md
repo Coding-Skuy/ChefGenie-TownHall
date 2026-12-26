@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | kios, timbangan, surat
 kode: N02
-draf: true
+urut: 2
 ---
 
 Oktober 2026, rata-rata harga telur tercatat [Rp26.700 per kilogram, di bawah harga acuan Rp30.000](https://katadata.co.id/berita/industri/6ad060153be55/mendag-sebut-harga-cabai-naik-karena-faktor-cuaca). Pada berita yang sama, cabai rawit Rp86.846, jauh di atas acuannya.

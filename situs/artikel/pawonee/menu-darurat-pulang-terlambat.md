@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: dapur | jam, wajan, rak
 kode: W08
-draf: true
+urut: 8
 ---
 
 Kunci pintu diputar pukul 19.20. Hujan, motor sempat mogok, dan di dalam rumah ada tiga orang yang memandang Anda dengan harapan yang sama. Nasi belum dimasak. Ayam di freezer keras seperti batu. Aplikasi pesan antar menunjukkan ongkos kirim yang membuat Anda menutupnya lagi.

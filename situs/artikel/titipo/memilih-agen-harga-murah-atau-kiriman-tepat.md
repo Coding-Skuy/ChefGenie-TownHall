@@ -5,7 +5,7 @@ kategori: Wawasan
 tanggal: 2026-12-26
 ilustrasi: desa | truk, kios, timbangan
 kode: T34
-draf: true
+urut: 7
 ---
 
 Dua nomor tersimpan di ponsel seorang pemilik warung. Agen pertama menjual beras Rp200 lebih murah per kilogram, tetapi hari kirimnya sering bergeser. Agen kedua sedikit lebih mahal dan hampir selalu datang pada hari yang dijanjikan. Besok beras habis. Nomor mana yang ditelepon?

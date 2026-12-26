@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | surat, buku, jam
 kode: T35
-draf: true
+urut: 8
 ---
 
 Di dinding belakang warung ada paku, dan di paku itu tertusuk belasan lembar bon. Yang paling depan masih jelas. Yang di tengah sudah menguning. Satu lembar dari kertas licin kini hampir putih, tulisannya memudar entah sejak kapan. Sales berdiri di depan warung dan berkata, "Yang tanggal sembilan belum, Bu."

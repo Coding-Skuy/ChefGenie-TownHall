@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | kios, kalender, pembeli
 kode: T36
-draf: true
+urut: 9
 ---
 
 Demam sejak malam, tetapi pukul lima pagi tangan sudah mencari kunci warung. "Kalau tutup, rugi sejuta dua ratus." Angka itu muncul begitu saja karena memang sebesar itulah penjualan sehari.

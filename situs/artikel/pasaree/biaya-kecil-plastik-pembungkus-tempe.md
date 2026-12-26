@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | karung, koin, buku
 kode: S08
-draf: true
+urut: 7
 ---
 
 Satu bungkus tempe memakai plastik seharga kira-kira dua ratus rupiah. Siapa yang mau memikirkan dua ratus rupiah ketika kedelai sekarung berharga ratusan ribu?

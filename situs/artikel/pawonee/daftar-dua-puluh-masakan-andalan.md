@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | buku, wajan, piring
 kode: W02
-draf: true
+urut: 2
 ---
 
 Coba sebutkan sepuluh masakan yang bisa Anda buat tanpa melihat resep. Banyak orang lancar sampai nomor lima atau enam, lalu berhenti dan menatap langit-langit. Padahal kalau diminta mengingat apa saja yang dimakan dua bulan terakhir, isinya jauh lebih dari enam.

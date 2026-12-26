@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | timbangan, koin, buku
 kode: S02
-draf: true
+urut: 2
 ---
 
 Pukul sembilan malam, buku catatan terbuka di samping karung kedelai. Harga beli minggu ini Rp12.000 per kilogram. Dulu Rp9.500. Tempe besok harus dibungkus dalam dua jam, dan pertanyaannya belum terjawab: ukurannya dikurangi, atau harganya dinaikkan?

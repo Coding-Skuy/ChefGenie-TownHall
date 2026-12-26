@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: meja | buku, kalender, timbangan
 kode: N06
-draf: true
+urut: 6
 ---
 
 Coba jawab tanpa membuka apa pun: berapa harga sekilo telur yang Anda bayar enam minggu lalu?

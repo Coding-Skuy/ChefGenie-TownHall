@@ -5,7 +5,7 @@ kategori: Edukasi
 tanggal: 2026-12-26
 ilustrasi: desa | karung, beras, rak
 kode: T31
-draf: true
+urut: 4
 ---
 
 Karung beras terakhir tinggal seperempat pada Jumat sore. Sales baru datang Senin. Di sudut lain, sebelas botol kecap manis berdebu berdiri sejak dua bulan lalu.
