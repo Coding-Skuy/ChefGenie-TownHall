@@ -28,6 +28,14 @@ Dengan angka tersebut, panen sendiri setara sepersepuluh kebutuhan. Wakil Menter
 
 Ketergantungan itu juga berpusat pada satu negara. Dari impor 2025, sekitar 2,21 juta ton atau 86,5 persen berasal dari Amerika Serikat. Kalau panen di sana terganggu, ongkos kapal naik, atau dolar menguat, dapur tempe di sini ikut merasakannya.
 
+```lingkar
+judul: Dari mana kedelai impor kita datang?
+catatan: Impor 2025, juta ton. Sumber: data BPS dalam detikSumut, 2 Desember 2026.
+tengah: 2,56 juta ton
+- Amerika Serikat | 2.21 | 2,21 juta ton
+- Negara lain | 0.35 | sekitar 0,35 juta ton
+```
+
 ## Dulu tidak begini
 
 Pada 1990 sampai 1992, produksi kedelai nasional berkisar 1,6 sampai 1,8 juta ton setahun. Itu disampaikan Aip Syarifuddin, yang saat itu memimpin Gakoptindo, gabungan koperasi perajin tahu dan tempe. Pada 2015, menurut orang yang sama, hasilnya tinggal 500.000 sampai 600.000 ton. Penuturan ini dirangkum dalam [tulisan detikFinance tahun 2022](https://finance.detik.com/berita-ekonomi-bisnis/d-5960612/dulu-swasembada-sejak-kapan-ri-mulai-doyan-impor-kedelai).

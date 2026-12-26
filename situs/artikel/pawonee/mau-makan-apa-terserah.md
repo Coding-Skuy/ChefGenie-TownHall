@@ -75,11 +75,14 @@ Ratri membaca dua pesan itu dua kali. Tidak ada kata terserah. Bahkan ada usul y
 
 Yang ia lakukan sebenarnya sederhana. Ia mengerjakan bagian yang hanya ia yang tahu, yaitu isi kulkas, lalu menyerahkan bagian yang bisa dijawab orang lain, yaitu selera hari itu.
 
-```alur
-judul: Pesan Ratri, sebelum dan sesudah diperkecil
-- message-circle | "Mau makan apa?" | Jawabannya terserah, karena pilihannya tidak terbatas
-- list-checks | "Kirim satu nama masakan" | Jawabannya soto, geprek, dan piza, tidak ada bahannya
-- vote | "Tempe dan wortel: orek pedas atau sup?" | Dua pilihan yang sama-sama bisa dimasak
+```obrolan
+judul: Pertanyaan luas, lalu pertanyaan yang diperkecil
+catatan: Percakapan rekaan dari cerita ini.
+- Ratri | Malam ini mau makan apa?
+- Hendra | Terserah, Bu.
+- Ratri | Tempe sama wortel harus dipakai. Mau diorek pedas atau disup?
+- Hendra | Sup. Dari tadi pagi hujan.
+- Dimas | Sup, tapi tempenya digoreng aja pisah.
 ```
 
 Malam itu ada sup wortel dan tempe goreng. Tidak istimewa. Hendra mengambil dua mangkuk, lalu berkata kepada Lala, seolah ia yang memasak, "Ini Bapak yang pilih." Ratri membiarkannya. Orang yang ikut memilih rupanya juga ikut merasa punya masakannya, dan orang yang merasa punya jarang mencela.

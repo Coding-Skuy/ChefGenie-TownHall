@@ -37,6 +37,16 @@ Jangan memulai dengan pertanyaan "saya bisa masak apa?". Pertanyaan itu yang mem
 
 **Sepuluh menit terakhir: saring dengan empat pertanyaan tadi.** Yang tidak lulus jangan dibuang. Pindahkan ke halaman "ingin dicoba" atau "hari besar".
 
+```jadwal
+judul: Setengah jam mengumpulkan masakan
+catatan: Angka di atas adalah menit ke berapa.
+kolom: 5, 10, 15, 20, 25, 30
+- Buka galeri dan pesan | 1 | 1 | 5 menit
+- Telusuri menurut bahan | 2 | 2 | 5 menit
+- Tanya orang rumah | 3 | 4 | 10 menit
+- Saring empat pertanyaan | 5 | 6 | 10 menit
+```
+
 Kalau setelah disaring hanya tersisa dua belas, itu tidak masalah. Dua puluh adalah tujuan yang enak, sebab dengan dua puluh masakan dan lima malam memasak per minggu, satu putaran memakan waktu empat minggu. Dua belas pun sudah memberi lebih dari dua minggu tanpa pengulangan.
 
 ```batang

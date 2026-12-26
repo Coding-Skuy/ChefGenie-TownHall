@@ -39,6 +39,13 @@ Batang terakhir menarik. Ahli yang sama menyebut Indonesia sudah punya varietas 
 
 Mengapa ukuran penting? Karena tempe dijual menurut potongan atau berat. Menurut keterangan perajin yang dimuat [Katadata pada 2021](https://katadata.co.id/analisisdata/60c0a5b8dd2ac/ironi-impor-kedelai-bangsa-tempe), 1 kilogram kedelai impor mengembang menjadi 1,6 sampai 1,8 kilogram ketika dimasak. Kedelai lokal hanya 1,4 sampai 1,5 kilogram.
 
+```rentang
+judul: Satu kilogram kedelai mengembang menjadi berapa?
+catatan: Kilogram setelah dimasak, menurut keterangan perajin dalam Katadata, 2021.
+- Kedelai lokal | 1.4 | 1.5 | 1,4 sampai 1,5 kg
+- Kedelai impor | 1.6 | 1.8 | 1,6 sampai 1,8 kg
+```
+
 ## Mari hitung selisihnya
 
 Pada akhir 2026, batas harga acuan untuk perajin adalah Rp11.400 per kilogram untuk kedelai lokal dan Rp12.000 untuk impor, menurut [detikFinance](https://finance.detik.com/berita-ekonomi-bisnis/d-8785066/harga-kedelai-bikin-cemas). Sekilas, lokal lebih murah Rp600.

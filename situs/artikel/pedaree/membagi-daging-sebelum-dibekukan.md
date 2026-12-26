@@ -121,11 +121,13 @@ Yang tidak dianjurkan adalah meletakkannya di meja dapur sejak pagi. Bagian luar
 
 Inilah pertanyaan yang paling sering memancing perdebatan. Jawabannya bergantung pada cara mencairkannya.
 
-```banding
-judul: Sisa daging yang sudah cair
-- refrigerator | Cair di dalam kulkas | Boleh dibekukan lagi; Kerjakan dalam 1 sampai 2 hari; Mutunya turun
-- droplets | Cair di air atau microwave | Masak dulu sampai matang; Sesudah itu baru boleh dibekukan
-- clock-alert | Di luar lebih dari 2 jam | Jangan dibekukan lagi; Buang; Di udara di atas 32°C batasnya 1 jam
+```putuskan
+judul: Daging sudah cair, bolehkah dibekukan lagi?
+catatan: Diringkas dari Penn State dan Illinois Extension. Bila udara di atas 32°C, batasnya 1 jam.
+akhir: Tidak tahu bagaimana atau berapa lama mencairnya? Buang.
+- Pernah di luar kulkas lebih dari 2 jam? | Jangan dibekukan, buang
+- Dicairkan di air dingin atau microwave? | Masak sampai matang dulu, baru boleh dibekukan
+- Dicairkan di kulkas, belum lewat 1 sampai 2 hari? | Boleh dibekukan lagi, tetapi mutunya turun
 ```
 
 Aturan ini berasal dari Penn State dan Illinois Extension. Boleh bukan berarti baik untuk rasa. Setiap putaran beku dan cair membuang sari daging. Dengan bungkus yang ukurannya pas, pertanyaan ini jarang muncul.

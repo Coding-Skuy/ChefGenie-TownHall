@@ -48,6 +48,14 @@ Di grup keluarga selalu ada yang menyarankan sabun khusus sayur. FDA tidak menga
 
 Cuka? Bakker menyebut rendaman cuka populer di internet, tetapi tidak diperlukan untuk pencucian biasa dan jangan dianggap sebagai cairan pembunuh kuman. Air garam sering dipakai di sini untuk mengusir ulat dan siput kecil. Sebagai cara membuat ulat keluar, silakan. Sesudahnya tetap bilas dengan air mengalir, dan jangan menganggapnya membersihkan bakteri.
 
+```mitos
+judul: Yang sering dipercaya soal mencuci sayur
+- Sabun khusus membuat sayur lebih bersih | FDA tidak menganjurkannya, sisanya bisa terserap
+- Rendaman cuka membunuh semua kuman | Jangan dianggap sebagai pembunuh kuman
+- Sayur kemasan siap makan perlu dicuci lagi | Tidak perlu, pembilasan bisa menambah cemaran
+- Sudah dicuci berarti bebas bakteri | Bakterinya berkurang, tidak habis
+```
+
 Satu hal lagi yang jarang dibicarakan adalah bak cuci piring. Merendam bayam di bak yang baru dipakai mencuci ayam mentah justru memindahkan kuman ke sayur. Bila perlu merendam agar pasir turun, pakai baskom bersih.
 
 ## Pilihan pertama: simpan dulu, cuci nanti

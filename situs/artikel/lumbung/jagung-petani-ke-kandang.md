@@ -61,10 +61,15 @@ Masalahnya, panen datang bersamaan, sering ketika masih hujan. Lantai jemur penu
 
 Berikut hitungan dengan angka contoh. Seorang peternak membeli 1.000 kilogram jagung berkadar air 20 persen dari petani desa. Ia membayar Rp5.800, lebih tinggi Rp300 daripada batas bawah pemerintah.
 
-- Jagung: Rp5.800.000
-- Pengeringan: Rp250.000
-- Angkut: Rp200.000
-- **Jumlah: Rp6.250.000**
+```nota
+judul: Satu ton jagung basah, dibayar sampai gudang
+catatan: Angka contoh. Yang masuk gudang sekitar 921 kg jagung kering.
+- Jagung, 1.000 kg dikali Rp5.800 | Rp5.800.000
+- Pengeringan | Rp250.000
+- Angkut | Rp200.000
+- = Jumlah | Rp6.250.000
+- = Per kg jagung kering | Rp6.790
+```
 
 Setelah kering tersisa 930 kilogram. Kotoran dan biji rusak membuang 1 persen lagi, sehingga yang masuk gudang sekitar 921 kilogram. Harga sebenarnya menjadi **sekitar Rp6.790 per kilogram**.
 

@@ -4,7 +4,7 @@ Untuk pedagang keliling, warung, agen, pengepul, dan sopir.
 
 91 judul baru + 9 artikel yang sudah tayang = 100.
 
-Jenis: **Hitungan** memakai angka contoh, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
+Jenis: **Hitungan** memakai angka contoh, **Tips** berisi trik siap pakai, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
 
 ## Pedagang keliling menghadapi harga naik
 
@@ -15,13 +15,13 @@ Titik awal riset: [Kompas, pedagang pasar Bekasi, Mei 2026](https://megapolitan.
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | T01 | Harga kulakan naik, pelanggan minta harga lama | Hitungan |  |
-| T02 | Pembeli tinggal separuh: membaca buku catatan sebelum menyerah | Panduan |  |
+| T02 | Trik membaca buku catatan saat pembeli berkurang | Tips |  |
 | T03 | Dianggap pesaing pasar: posisi serba salah tukang sayur | Riset |  |
 | T04 | Program makan gratis dan pasar yang berubah menurut pedagang | Riset |  |
-| T05 | Mengurangi isi bungkus tanpa kehilangan kepercayaan | Panduan |  |
+| T05 | Tips menyesuaikan isi bungkus tanpa kehilangan kepercayaan | Tips |  |
 | T06 | Barang apa yang ditinggalkan ketika modal menipis? | Hitungan |  |
 | T07 | Cabai mahal: menjual seribu rupiah masih mungkinkah? | Hitungan |  |
-| T08 | Hari hujan di gerobak: rencana agar tidak rugi dua kali | Panduan |  |
+| T08 | Tips berjualan sayur pada hari hujan | Tips |  |
 | T09 | Bersaing dengan minimarket di ujung gang | Riset |  |
 
 ## Rute, waktu, dan kendaraan
@@ -32,11 +32,11 @@ Titik awal riset: [digitalMamaID, penjual sayur keliling Ciroyom](https://digita
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T10 | Menggambar rute jualan di selembar kertas | Panduan |  |
+| T10 | Trik menggambar rute jualan di selembar kertas | Tips |  |
 | T11 | Satu gang ditambah, satu jam hilang: layakkah? | Hitungan |  |
 | T12 | Gerobak dorong, sepeda, atau motor? | Hitungan |  |
-| T13 | Merawat motor yang bekerja lebih keras dari biasanya | Panduan |  |
-| T14 | Muatan aman di atas motor | Panduan | ✓ |
+| T13 | Tips merawat motor untuk jualan keliling | Tips |  |
+| T14 | Tips menata muatan di atas motor dengan aman | Tips | ✓ |
 | T15 | Jam berapa ibu-ibu sebenarnya butuh sayur? | Riset |  |
 | T16 | Lapak tetap atau berkeliling? | Hitungan |  |
 | T17 | Bensin naik seribu, berapa pengaruhnya per bungkus? | Hitungan |  |
@@ -50,12 +50,12 @@ Titik awal riset: [digitalMamaID, penjual sayur keliling Ciroyom](https://digita
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T19 | Titip belanja: menulis pesanan yang tidak bisa disalahartikan | Panduan |  |
-| T20 | Barang yang dititip kosong, boleh diganti apa? | Panduan |  |
+| T19 | Trik menulis pesanan yang tidak bisa disalahartikan | Tips |  |
+| T20 | Tips mengganti barang titipan yang kosong | Tips |  |
 | T21 | Ongkos titip: memberi harga pada kebaikan | Hitungan |  |
 | T22 | Uang duluan atau talangan? | Panduan |  |
-| T23 | Menolak titipan dengan sopan | Panduan |  |
-| T24 | Satu grup RT, dua puluh pesanan: menjaga agar tetap rapi | Panduan |  |
+| T23 | Trik menolak titipan dengan sopan | Tips |  |
+| T24 | Tips mengatur titipan satu grup RT | Tips |  |
 | T25 | Titipan untuk tetangga lansia | Cerita |  |
 | T26 | Kembalian kurang dua ribu dan hubungan yang renggang | Cerita |  |
 | T27 | Kapan titip-menitip berubah menjadi usaha? | Riset |  |
@@ -68,15 +68,15 @@ Titik awal riset: [IDN Times, kiriman di luar pesanan warung](https://www.idntim
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T28 | Barang datang di luar pesanan: periksa sebelum tanda tangan | Panduan |  |
-| T29 | Tempo dua minggu: bantuan atau jebakan bagi warung? | Hitungan |  |
-| T30 | Pelanggan warung mengutang, agen tetap menagih | Hitungan |  |
-| T31 | Menentukan stok beras, minyak, dan gula di warung kecil | Hitungan |  |
-| T32 | Bonus dan paket dari sales: benarkah untung? | Hitungan |  |
-| T33 | Barang mendekati kedaluwarsa: bicara dengan agen sejak awal | Panduan |  |
-| T34 | Memilih agen: harga murah atau kiriman tepat? | Riset |  |
-| T35 | Mencatat bon tempel yang mudah hilang | Panduan |  |
-| T36 | Warung tutup satu hari, berapa sebenarnya ruginya? | Hitungan |  |
+| T28 | Barang datang di luar pesanan: periksa sebelum tanda tangan | Panduan | ✓ |
+| T29 | Tempo dua minggu: bantuan atau jebakan bagi warung? | Hitungan | ✓ |
+| T30 | Pelanggan warung mengutang, agen tetap menagih | Hitungan | ✓ |
+| T31 | Menentukan stok beras, minyak, dan gula di warung kecil | Hitungan | ✓ |
+| T32 | Bonus dan paket dari sales: benarkah untung? | Hitungan | ✓ |
+| T33 | Barang mendekati kedaluwarsa: bicara dengan agen sejak awal | Panduan | ✓ |
+| T34 | Memilih agen: harga murah atau kiriman tepat? | Riset | ✓ |
+| T35 | Mencatat bon tempel yang mudah hilang | Panduan | ✓ |
+| T36 | Warung tutup satu hari, berapa sebenarnya ruginya? | Hitungan | ✓ |
 
 ## Sopir dan ongkos angkut
 
@@ -104,15 +104,15 @@ Titik awal riset: [Green Network, kajian FAO dan Kementan](https://greennetwork.
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T46 | Susunan muatan: yang keras di bawah, yang lunak di atas | Panduan |  |
-| T47 | Sayur daun tetap segar sampai siang | Panduan |  |
-| T48 | Ikan di motor: es, air, dan bau | Panduan | ✓ |
+| T46 | Trik menyusun muatan sayur, dari bawah ke atas | Tips |  |
+| T47 | Trik menjaga sayur daun segar sampai siang | Tips |  |
+| T48 | Tips membawa ikan di motor | Tips | ✓ |
 | T49 | Ayam potong tidak boleh menunggu di panas | Panduan | ✓ |
-| T50 | Telur satu peti melewati jalan berlubang | Panduan |  |
+| T50 | Trik membawa telur satu peti melewati jalan berlubang | Tips |  |
 | T51 | Tahu dan tempe dalam perjalanan dua jam | Panduan | ✓ |
 | T52 | Menghitung susut dari pasar induk ke gang | Hitungan |  |
 | T53 | Rantai dingin: istilah besar untuk masalah sehari-hari | Riset |  |
-| T54 | Barang rusak: aturan ganti yang disepakati sejak awal | Panduan |  |
+| T54 | Tips membuat aturan ganti barang rusak | Tips |  |
 
 ## Kepercayaan dan pelayanan
 
@@ -122,13 +122,13 @@ Titik awal riset: [digitalMamaID, penjual sayur keliling Ciroyom](https://digita
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| T55 | Timbangan yang membuat orang kembali | Panduan |  |
+| T55 | Tips menimbang yang membuat pelanggan kembali | Tips |  |
 | T56 | Menyebut harga sebelum barang dibungkus | Panduan |  |
-| T57 | Pelanggan salah ingat harga kemarin | Panduan |  |
-| T58 | Menagih utang tanpa mempermalukan | Panduan |  |
+| T57 | Trik menghadapi pelanggan yang salah ingat harga | Tips |  |
+| T58 | Trik menagih utang tanpa mempermalukan | Tips |  |
 | T59 | Memberi bonus daun bawang: berapa biayanya setahun? | Hitungan |  |
-| T60 | Meminta maaf ketika barang tidak bagus | Panduan |  |
-| T61 | Mengenal nama dan kebutuhan pelanggan, menjaga rahasianya | Panduan |  |
+| T60 | Tips meminta maaf ketika barang tidak bagus | Tips |  |
+| T61 | Trik mengingat kebutuhan pelanggan tanpa membuka rahasianya | Tips |  |
 | T62 | Bergantian jaga lapak dan berkeliling dengan pasangan | Cerita |  |
 | T63 | Mewariskan rute jualan kepada anak | Cerita |  |
 
@@ -141,14 +141,14 @@ Titik awal riset: [digitalMamaID, penjual sayur keliling Ciroyom](https://digita
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | T64 | Bangun pukul dua pagi: tubuh yang membayar | Riset | ✓ |
-| T65 | Berjualan di jalan ramai: tempat berhenti yang aman | Panduan | ✓ |
-| T66 | Membawa uang tunai saat hari masih gelap | Panduan |  |
+| T65 | Tips memilih tempat berhenti yang aman di jalan ramai | Tips | ✓ |
+| T66 | Tips membawa uang tunai saat hari masih gelap | Tips |  |
 | T67 | Pedagang perempuan yang berangkat sebelum subuh | Cerita |  |
 | T68 | Sakit seminggu tanpa penghasilan | Hitungan |  |
 | T69 | Jaminan sosial untuk pedagang keliling: apa pilihannya? | Riset |  |
 | T70 | Makan siang pedagang makanan sering terlambat | Cerita |  |
-| T71 | Menyelamatkan barang saat banjir dan jalan tertutup | Panduan |  |
-| T72 | Bertemu orang asing karena pesanan: aturan dasar yang aman | Panduan | ✓ |
+| T71 | Tips menyelamatkan dagangan saat banjir | Tips |  |
+| T72 | Tips aman bertemu pelanggan baru | Tips | ✓ |
 
 ## Agen, pengepul, dan rantai pasok
 
@@ -164,7 +164,7 @@ Titik awal riset: [Infoka, video petani Karawang di grup Facebook](https://infok
 | T76 | Memotong rantai pasok: pekerjaan siapa yang bertambah? | Riset |  |
 | T77 | Harga desa dan harga kota: membaca selisihnya dengan adil | Hitungan |  |
 | T78 | Pengepul kecil terjepit di antara petani dan pasar | Riset |  |
-| T79 | Pesanan besar mendadak: mengatur pasokan dari banyak kebun | Panduan |  |
+| T79 | Trik memenuhi pesanan besar dari banyak kebun | Tips |  |
 | T80 | Pembayaran mundur dari pedagang besar | Hitungan |  |
 | T81 | Gudang singgah: kapan berguna, kapan menambah biaya? | Hitungan |  |
 
@@ -179,9 +179,9 @@ Titik awal riset: [digitalMamaID, penjual sayur keliling Ciroyom](https://digita
 | T82 | Uji coba seminggu mencatat titipan sebelum ke pasar | Panduan |  |
 | T83 | Membandingkan sisa dagangan sebelum dan sesudah ada pesanan | Hitungan |  |
 | T84 | Pelanggan tidak memakai aplikasi, pedagang juga tidak | Riset |  |
-| T85 | Pesan suara sebagai buku pesanan | Panduan |  |
+| T85 | Trik memakai pesan suara sebagai buku pesanan | Tips |  |
 | T86 | Batas jam pesanan: mengapa pukul delapan malam? | Riset |  |
-| T87 | Pesanan yang tidak diambil | Panduan |  |
+| T87 | Tips menghadapi pesanan yang tidak diambil | Tips |  |
 | T88 | Pedagang sebagai pemilik cara kerja, bukan sekadar kurir | Riset |  |
 | T89 | Apa yang membuat uji coba berhenti di tengah jalan? | Riset |  |
 | T90 | Menentukan ukuran berhasil bersama pedagang | Panduan |  |

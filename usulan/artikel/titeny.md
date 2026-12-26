@@ -4,7 +4,7 @@ Untuk harga, cuaca, data, AI, dan kebijakan pangan.
 
 92 judul baru + 8 artikel yang sudah tayang = 100.
 
-Jenis: **Hitungan** memakai angka contoh, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
+Jenis: **Hitungan** memakai angka contoh, **Tips** berisi trik siap pakai, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
 
 ## Membaca harga
 
@@ -14,15 +14,15 @@ Titik awal riset: [Harian Jogja, harga cabai petani Karanganyar, Januari 2026](h
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| N01 | Harga mana yang disebut di berita? | Riset |  |
-| N02 | Harga acuan, harga eceran tertinggi, dan harga pasar | Riset |  |
-| N03 | Mengapa harga di pasar kita berbeda dari data resmi? | Riset |  |
-| N04 | Rata-rata nasional menyembunyikan apa? | Hitungan |  |
-| N05 | Harga naik 50 persen, lalu turun 50 persen: kembali ke awal? | Hitungan |  |
-| N06 | Mencatat harga sendiri selama tiga bulan | Panduan |  |
-| N07 | Harga per ikat, per kilo, dan per karung | Hitungan |  |
-| N08 | Menyebar kabar harga di grup tanpa menyesatkan | Panduan |  |
-| N09 | Harga kemarin sebagai patokan: kapan berguna, kapan menipu? | Riset |  |
+| N01 | Harga mana yang disebut di berita? | Riset | ✓ |
+| N02 | Harga acuan, harga eceran tertinggi, dan harga pasar | Riset | ✓ |
+| N03 | Mengapa harga di pasar kita berbeda dari data resmi? | Riset | ✓ |
+| N04 | Rata-rata nasional menyembunyikan apa? | Hitungan | ✓ |
+| N05 | Harga naik 50 persen, lalu turun 50 persen: kembali ke awal? | Hitungan | ✓ |
+| N06 | Mencatat harga sendiri selama tiga bulan | Panduan | ✓ |
+| N07 | Harga per ikat, per kilo, dan per karung | Hitungan | ✓ |
+| N08 | Menyebar kabar harga di grup tanpa menyesatkan | Panduan | ✓ |
+| N09 | Harga kemarin sebagai patokan: kapan berguna, kapan menipu? | Riset | ✓ |
 
 ## Telur, daging, dan pakan
 
@@ -40,7 +40,7 @@ Titik awal riset: [Kompas, peternak ayam Pekalongan, Agustus 2026](https://regio
 | N15 | Daging sapi dan kerbau: mengapa sulit turun? | Riset |  |
 | N16 | Program makan gratis dan permintaan telur | Riset |  |
 | N17 | Penyakit ternak dan harga di pasar | Riset | ✓ |
-| N18 | Tanda awal kelebihan pasokan telur | Riset |  |
+| N18 | Tips membaca tanda awal kelebihan pasokan telur | Riset |  |
 
 ## Kedelai, beras, dan barang impor
 
@@ -72,7 +72,7 @@ Titik awal riset: [Beritajatim, sayuran rusak di Sarangan](https://beritajatim.c
 | N29 | Awal musim hujan yang bergeser | Riset |  |
 | N30 | El Nino dan La Nina dalam bahasa kebun | Riset |  |
 | N31 | Banjir di daerah penghasil, harga naik di kota lain | Riset |  |
-| N32 | Mencatat curah hujan dengan botol bekas | Panduan |  |
+| N32 | Trik mencatat curah hujan dengan botol bekas | Tips |  |
 | N33 | Kalender tanam: petunjuk, bukan kepastian | Riset | ✓ |
 | N34 | Pengetahuan musim orang tua dan data hari ini | Cerita |  |
 | N35 | Seberapa jauh ramalan cuaca bisa dipercaya? | Riset |  |
@@ -104,15 +104,15 @@ Titik awal riset: [Infoka, video petani Karawang di grup Facebook](https://infok
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| N46 | Video petani viral: apa yang perlu diperiksa? | Panduan |  |
+| N46 | Tips memeriksa video petani yang sedang viral | Tips |  |
 | N47 | Satu kios bukan satu pasar | Hitungan |  |
 | N48 | Rata-rata atau nilai tengah? | Hitungan |  |
 | N49 | Dua kejadian bersamaan belum tentu sebab dan akibat | Riset |  |
-| N50 | Grafik yang dipotong bisa membuat panik | Panduan |  |
-| N51 | Angka lama dalam berita baru | Panduan |  |
-| N52 | Bertanya kepada petani tanpa mengarahkan jawaban | Panduan |  |
-| N53 | Survei kecil di desa dengan dua puluh orang | Panduan |  |
-| N54 | Memeriksa sumber dalam lima menit | Panduan |  |
+| N50 | Trik mengenali grafik yang dipotong | Tips |  |
+| N51 | Trik mengenali angka lama dalam berita baru | Tips |  |
+| N52 | Tips bertanya kepada petani tanpa mengarahkan jawaban | Tips |  |
+| N53 | Tips membuat survei kecil di desa | Tips |  |
+| N54 | Trik memeriksa sumber dalam lima menit | Tips |  |
 
 ## Data petani dan privasi
 
@@ -126,7 +126,7 @@ Titik awal riset: belum ada; sumber resmi atau ahli dicari sebelum menulis.
 | N56 | Data kebun dipakai untuk menawar lebih rendah: mungkinkah? | Riset |  |
 | N57 | Izin yang bisa dimengerti petani | Panduan |  |
 | N58 | Data yang tidak perlu dikumpulkan | Riset |  |
-| N59 | Foto kebun menyimpan lokasi | Panduan |  |
+| N59 | Tips membagikan foto kebun tanpa membuka lokasinya | Tips |  |
 | N60 | Keuntungan apa yang kembali kepada pemberi data? | Riset |  |
 | N61 | Menghapus data ketika seseorang berhenti ikut | Riset |  |
 | N62 | Mencatat stok desa tanpa membuka rahasia keluarga | Panduan |  |
@@ -142,13 +142,13 @@ Titik awal riset: belum ada; sumber resmi atau ahli dicari sebelum menulis.
 |---|---|---|---|
 | N64 | Bertanya penyakit tanaman kepada AI: kapan perlu ahli? | Riset | ✓ |
 | N65 | AI mengenali foto sayur, tetapi salah menyebut namanya | Riset |  |
-| N66 | Saran tanam dari AI: lima pertanyaan sebelum mengikuti | Panduan | ✓ |
+| N66 | Lima pertanyaan sebelum mengikuti saran tanam dari AI | Tips | ✓ |
 | N67 | Mengapa AI terdengar yakin saat keliru? | Riset |  |
 | N68 | AI tidak tahu keadaan kebun Anda | Riset |  |
 | N69 | Resep dari AI perlu dicicipi akal sehat | Riset | ✓ |
 | N70 | Bahasa daerah dan AI | Riset |  |
 | N71 | Sinyal lemah, HP lama: AI untuk siapa? | Riset |  |
-| N72 | Menguji alat ramalan sebelum membayarnya | Panduan |  |
+| N72 | Tips menguji alat ramalan sebelum membayarnya | Tips |  |
 
 ## Keputusan sehari-hari
 
@@ -164,7 +164,7 @@ Titik awal riset: [Unggahan X tentang peran tengkulak (opini)](https://x.com/txt
 | N76 | Menentukan harga menu ketika bahan berubah setiap minggu | Hitungan |  |
 | N77 | Memilih tanaman dengan tiga skenario | Hitungan |  |
 | N78 | Ambang rugi: angka yang ditentukan sebelum panik | Hitungan |  |
-| N79 | Kabar harga lewat pesan singkat: isi yang benar-benar berguna | Panduan |  |
+| N79 | Tips menulis kabar harga lewat pesan singkat | Tips |  |
 | N80 | Ketika data dan pengalaman tidak sepakat | Riset |  |
 | N81 | Keputusan bagus dengan hasil buruk | Hitungan |  |
 
@@ -186,4 +186,4 @@ Titik awal riset: [ANTARA, tantangan operasional koperasi desa](https://mataram.
 | N89 | Petani gurem dalam angka: siapa yang dihitung? | Riset |  |
 | N90 | Usia petani dan arti kata milenial dalam data | Riset |  |
 | N91 | Swasembada: apa yang dihitung? | Riset |  |
-| N92 | Mengajukan keluhan pangan dengan bukti | Panduan |  |
+| N92 | Tips mengajukan keluhan pangan dengan bukti | Tips |  |

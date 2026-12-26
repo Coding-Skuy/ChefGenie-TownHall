@@ -53,6 +53,12 @@ Lebih dari separuhnya pakan, yaitu 52 persen. Harga anak ayam yang paling sering
 
 Dalam contoh ini, empat ekor mati atau hilang. Mungkin dua pada minggu pertama karena kedinginan, satu sakit, satu dibawa musang. Tersisa 46 ekor.
 
+```hitung
+judul: Dari satu kardus anak ayam
+catatan: Angka contoh dari tulisan ini.
+- bird | 46 | 50 | 46 dari 50 ekor sampai ke pembeli. Empat yang hilang sudah ikut memakan biaya.
+```
+
 Empat puluh enam ekor dikali Rp55.000 menghasilkan Rp2.530.000. Dikurangi biaya Rp2.138.600, sisanya **Rp391.400**.
 
 Bandingkan dengan bayangan di teras tadi. Lima puluh ekor dengan selisih Rp46.000 seharusnya menghasilkan Rp2.300.000. Kenyataannya kurang dari seperlima.

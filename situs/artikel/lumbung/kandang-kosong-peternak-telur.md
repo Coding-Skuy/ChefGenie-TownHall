@@ -50,6 +50,15 @@ Harga yang rendah masih bisa ditanggung kalau biayanya ikut rendah. Tahun ini te
 
 Dalam rapat dengan DPR pada 7 Oktober 2026, wakil Pinsar Petelur Nasional, Suardi, menyebut jagung menanggung separuh beban produksi dan bungkil kedelai seperempatnya. Jagung yang diterima peternak rata-rata hampir Rp8.000 per kilogram dan pasokannya terbatas. Bungkil kedelai yang biasanya Rp7.200 sampai Rp7.500 menjadi Rp9.900 sampai Rp10.000. Ia menyatakan peternak merugi selama enam bulan dan usaha mereka berpotensi ditutup bila tidak dibantu.
 
+```lingkar
+judul: Beban produksi menurut wakil peternak
+catatan: Keterangan Pinsar Petelur Nasional di DPR, 7 Oktober 2026. Bagian "lainnya" adalah sisa hitungan.
+tengah: Biaya telur
+- Jagung | 50 | 50 persen
+- Bungkil kedelai | 25 | 25 persen
+- Lainnya | 25 | 25 persen
+```
+
 Ini keterangan dari pihak yang sedang memperjuangkan kepentingannya, jadi wajar bila ditekankan sisi beratnya. Namun arah angkanya sama dengan laporan lain: harga telur di bawah acuan, biaya pakan di atas biasanya.
 
 ## Mengapa tidak langsung berhenti saja?

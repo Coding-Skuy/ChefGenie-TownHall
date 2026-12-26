@@ -10,12 +10,12 @@ export const WARNA = [
   { id: 'divisi', nama: 'Divisi', bg: '', judul: '#10372F', teks: '#33443C', aksen: '#174B3D', pil: '#FFFCF5', diPil: '#10372F' },
 ]
 const JUDUL = '"Plus Jakarta Sans Variable", sans-serif', TEKS = '"Inter Variable", sans-serif'
-const fJudul = (s) => `750 ${s}px ${JUDUL}`, fTeks = (s) => `400 ${s}px ${TEKS}`, fTebal = (s) => `600 ${s}px ${TEKS}`
+export const fJudul = (s) => `750 ${s}px ${JUDUL}`, fTeks = (s) => `400 ${s}px ${TEKS}`, fTebal = (s) => `600 ${s}px ${TEKS}`
 
 const simpanan = {}
-const muat = (src) => (simpanan[src] ??= new Promise((ya, tidak) => { const i = new Image(); i.onload = () => ya(i); i.onerror = tidak; i.src = src }))
+export const muat = (src) => (simpanan[src] ??= new Promise((ya, tidak) => { const i = new Image(); i.onload = () => ya(i); i.onerror = tidak; i.src = src }))
 
-function baris(c, teks, w) {
+export function baris(c, teks, w) {
   const hasil = []
   for (const bagian of teks.split('\n')) {
     let kini = ''
@@ -28,12 +28,12 @@ function baris(c, teks, w) {
   }
   return hasil
 }
-function potong(c, t, w) {
+export function potong(c, t, w) {
   if (c.measureText(t).width <= w) return t
   while (t.length > 1 && c.measureText(`${t}…`).width > w) t = t.slice(0, -1)
   return `${t.trimEnd()}…`
 }
-function pas(c, teks, huruf, w, h, maks, min, jarak) {
+export function pas(c, teks, huruf, w, h, maks, min, jarak) {
   for (let s = Math.round(maks); s >= min; s -= 2) {
     c.font = huruf(s)
     const b = baris(c, teks, w)
@@ -45,13 +45,13 @@ function pas(c, teks, huruf, w, h, maks, min, jarak) {
   if (semua.length > n) b[n - 1] = potong(c, `${semua[n - 1]} ${semua[n]}`, w)
   return { s: min, b }
 }
-const tulis = (c, b, x, y, s, jarak) => { b.forEach((t, i) => c.fillText(t, x, y + s * .86 + i * s * jarak)); return y + b.length * s * jarak }
+export const tulis = (c, b, x, y, s, jarak) => { b.forEach((t, i) => c.fillText(t, x, y + s * .86 + i * s * jarak)); return y + b.length * s * jarak }
 
-function foto(c, img, x, y, w, h) {
+export function foto(c, img, x, y, w, h) {
   const k = Math.max(w / img.width, h / img.height), sw = w / k, sh = h / k
   c.drawImage(img, (img.width - sw) / 2, (img.height - sh) / 2, sw, sh, x, y, w, h)
 }
-const kotak = (c, x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r) }
+export const kotak = (c, x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r) }
 
 /** Pil, judul, dan ringkasan di dalam satu kotak. `rata` "bawah" menempelkan isi ke dasar kotak. */
 function isi(c, o, p, k, { maks, s, min = 30, rata }) {
@@ -88,14 +88,19 @@ function kaki(c, o, p, x, y, w, s) {
   c.fillStyle = p.teks; c.font = fTeks(23 * s); c.fillText(potong(c, o.alamat, w - 84 * s), x + 84 * s, y + 59 * s)
 }
 
+export const muatHuruf = () => Promise.all([fJudul(60), fTebal(30), fTeks(30)].map((f) => document.fonts.load(f)))
+/** Warna pilihan untuk satu divisi: hijau dasar ditukar dengan palet divisi. */
+export function warnai(warna, o) {
+  const tukar = { '#174B3D': o.palet.utama, '#10372F': o.palet.tua, '#EABF62': o.palet.emas }
+  return Object.fromEntries(Object.entries({ ...warna, bg: warna.bg || o.aksen }).map(([k, v]) => [k, tukar[v] ?? v]))
+}
+
 export async function gambar(o, warna, format, tata) {
   const [W, H] = UKURAN[format]
-  await Promise.all([fJudul(60), fTebal(30), fTeks(30)].map((f) => document.fonts.load(f)))
+  await muatHuruf()
   const img = await muat(o.foto)
   o.gambarLogo = await muat(o.logo)
-  // Hijau dasar ditukar dengan palet divisi.
-  const tukar = { '#174B3D': o.palet.utama, '#10372F': o.palet.tua, '#EABF62': o.palet.emas }
-  const p = Object.fromEntries(Object.entries({ ...warna, bg: warna.bg || o.aksen }).map(([k, v]) => [k, tukar[v] ?? v]))
+  const p = warnai(warna, o)
   const cv = Object.assign(document.createElement('canvas'), { width: W, height: H }), c = cv.getContext('2d')
   const lebar = format === 'kartu', cerita = format === 'cerita'
   const s = lebar ? .74 : cerita ? 1.12 : 1, sisi = lebar ? 54 : 80

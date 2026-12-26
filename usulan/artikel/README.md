@@ -1,6 +1,6 @@
 # Rencana 600 artikel ChefGenie
 
-Status: usulan, 26 Desember 2026. Belum ada artikel baru yang ditulis.
+Status: usulan, 26 Desember 2026. Diperbarui: penulisan sudah berjalan sebagai draf, dan judul bergaya tips ditambahkan.
 
 ## Sasaran
 
@@ -17,9 +17,10 @@ Setiap divisi memiliki 100 artikel panjang. Sudah ada 49, jadi perlu 551 artikel
 
 | Jenis | Jumlah | Syarat sebelum menulis |
 |---|---|---|
-| Panduan | 205 | Langkahnya bisa dipraktikkan dan masuk akal |
+| Tips | 149 | Triknya bisa langsung dicoba dan alasannya dijelaskan |
+| Panduan | 58 | Langkahnya bisa dipraktikkan dan masuk akal |
 | Riset | 188 | Sumbernya dibuka dan dicocokkan |
-| Hitungan | 127 | Angka contoh diberi keterangan dan dihitung ulang |
+| Hitungan | 125 | Angka contoh diberi keterangan dan dihitung ulang |
 | Cerita | 31 | Ada wawancara dan izin dari orangnya |
 
 Sebanyak 103 judul menyangkut kesehatan, keamanan pangan, hama, atau ternak, sehingga perlu diperiksa orang yang ahli.
@@ -47,7 +48,7 @@ Temuan berikut berasal dari ringkasan pencarian berita, jurnal, dan unggahan war
 
 1. Panjang 1.500 sampai 2.000 kata. Artikel sekarang umumnya sekitar 1.100 kata. Panjangnya berasal dari contoh, langkah, dan hitungan, bukan pengulangan.
 2. Dibuka dengan satu keadaan nyata dan menjawab satu pertanyaan.
-3. Memuat paling sedikit dua bagian visual, seperti tabel, grafik, atau alur.
+3. Memuat paling sedikit dua jenis visual yang berbeda dari 18 jenis yang tersedia, dan paling sedikit satu di luar alur, banding, dan batang.
 4. Artikel riset memakai paling sedikit dua sumber yang benar-benar dibuka, dengan tautannya.
 5. Orang dan kutipan tidak dikarang. Tanpa wawancara, tulis sebagai contoh.
 6. Penutupnya berbeda di setiap artikel, dan ChefGenie hanya disebut bila relevan. Layanan yang belum dibuka tetap ditulis belum dibuka.
@@ -62,21 +63,21 @@ Temuan berikut berasal dari ringkasan pencarian berita, jurnal, dan unggahan war
 | 3. Perluasan | 180 | 301 | Topik berikutnya dipilih dari hasil tahap 2 |
 | 4. Pelengkap | 299 | 600 | Ahli dan narasumber tersedia |
 
-Judul Panduan dan Hitungan didahulukan. Cerita menunggu wawancara, dan judul bertanda ahli menunggu pemeriksa.
+Judul Tips, Panduan, dan Hitungan didahulukan. Cerita menunggu wawancara, dan judul bertanda ahli menunggu pemeriksa.
 
 ### Dua belas artikel percobaan
 
 | Kode | Judul | Divisi |
 |---|---|---|
 | L64 | Harga telur turun, pakan naik: menghitung titik impas kandang | Lumbung |
-| L13 | Membuat kompos dari sisa kebun, langkah demi langkah | Lumbung |
+| L13 | Tips membuat kompos dari sisa kebun tanpa bau | Lumbung |
 | S02 | Naikkan harga atau kecilkan ukuran? | Pasaree |
-| S39 | Titip jual di warung: aturan sebelum barang diletakkan | Pasaree |
+| S39 | Tips titip jual di warung sejak hari pertama | Pasaree |
 | T29 | Tempo dua minggu: bantuan atau jebakan bagi warung? | TitipO |
 | T37 | Empat jam antre solar dengan muatan sayur | TitipO |
 | W02 | Daftar dua puluh masakan andalan keluarga | Pawonee |
 | W10 | Rp50.000 sehari untuk empat orang: apa yang bisa dimasak? | Pawonee |
-| D01 | Bahan di belakang kulkas yang selalu terlupa | Pedaree |
+| D01 | Trik agar bahan di belakang kulkas tidak terlupa | Pedaree |
 | D46 | Kurangi porsi, naikkan harga, atau hapus menu? | Pedaree |
 | N11 | Hubungan harga jagung dan sebutir telur | Titeny |
 | N05 | Harga naik 50 persen, lalu turun 50 persen: kembali ke awal? | Titeny |

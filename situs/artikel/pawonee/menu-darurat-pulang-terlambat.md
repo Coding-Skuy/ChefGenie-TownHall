@@ -30,11 +30,12 @@ Syarat keempat paling sering dilanggar. Malam yang kacau adalah saat yang buruk 
 
 Satu menu saja akan membosankan dan suatu hari bahannya habis. Sepuluh menu membuat Anda kembali memilih. Tiga adalah jumlah yang mudah dihafal, terutama bila masing-masing menjawab keadaan yang berbeda.
 
-```banding
-judul: Pilih menurut apa yang tersedia malam itu
-- soup | Tidak ada nasi | Mi atau bihun kuah telur; Sayur apa pun masuk ke kuah; Satu panci
-- egg | Ada nasi, tidak ada lauk | Dadar tebal isi sayur; Tumis kol atau sawi; Satu wajan, dipakai bergantian
-- package | Tidak ada tenaga sama sekali | Sarden atau tongkol kaleng ditumis dengan bawang dan tomat; Mentimun iris; Tinggal menghangatkan sampai mendidih
+```putuskan
+judul: Malam ini menu yang mana?
+akhir: Mi atau bihun kuah telur, satu panci, sayur apa pun masuk ke kuah
+- Sudah lewat batas jam yang Anda tetapkan, atau sedang sakit? | Beli matang, tambahkan mentimun atau tomat dari rumah
+- Tidak ada tenaga sama sekali? | Ikan kaleng ditumis dengan bawang dan tomat, didihkan, beri mentimun iris
+- Ada nasi yang disimpan dengan benar? | Dadar tebal isi sayur, satu wajan
 ```
 
 **Mi atau bihun kuah telur.** Tumis bawang putih geprek di panci, tuang air, tunggu mendidih. Masukkan wortel iris tipis atau kol, lalu mi telur kering atau bihun. Pecahkan telur satu per satu dan biarkan sampai putih dan kuningnya padat. Bumbui dengan garam, merica, kecap asin. Sawi masuk terakhir. Kalau ada bawang goreng, taburkan, dan masakan darurat itu mendadak seperti disengaja.

@@ -115,6 +115,13 @@ Perhatikan bahwa tidak satu pun dari cara itu menyuruh Anda memasak lebih rajin.
 
 Cara yang paling terasa biasanya memindahkan satu hari secara utuh. "Tolong bantu masak hari Rabu" masih menyisakan pertanyaan untuk Anda: masak apa, bahannya mana, jam berapa mulai. "Hari Rabu urusanmu, dari memikirkan sampai mencuci wajan" memindahkan semuanya. Hasilnya mungkin mi rebus. Kalau setelah itu Anda tetap mengingatkan pada Rabu siang, memeriksa kulkas, dan menyarankan menunya, bebannya belum pindah.
 
+```mitos
+judul: Tiga anggapan tentang memikirkan menu
+- Orang yang menggulir layar mencari resep sedang bersantai | Bisa jadi ia sedang mencocokkan stok, uang, selera, dan jam pulang sekaligus
+- Makin banyak resep baru, makin ringan memilih | Pilihan yang harus disaring ikut bertambah
+- Kalau memasaknya sudah dibantu, bebannya selesai | Merencanakan dan memantau bisa tetap ada di kepala yang sama
+```
+
 ## Percobaan tiga malam
 
 Anda bisa memeriksa sendiri bagian mana yang paling menguras. Tidak perlu aplikasi, cukup kertas kecil.

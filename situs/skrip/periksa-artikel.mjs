@@ -28,6 +28,8 @@ for (const k of target) {
   try { gambarIlustrasi(a.ilustrasi); marked.parse(isi) } catch (e) { s(e.message) }
   const visual = (isi.match(/^```[a-z]+$/gm) ?? []).length
   if (visual < 2) s(`baru ${visual} visual, paling sedikit 2`)
+  const macam = new Set(isi.match(/^```[a-z]+$/gm) ?? []), lama = ['```alur', '```banding', '```batang']
+  if (macam.size < 2 || [...macam].every((v) => lama.includes(v))) s('visual kurang beragam: pakai jenis berbeda, paling sedikit satu selain alur, banding, batang')
   if ((isi.match(/^## /gm) ?? []).length < 5) s('paling sedikit 5 subjudul')
   if (/[—–]/.test(isi + kepala)) s('ada tanda pisah panjang')
   if (/^# /m.test(isi)) s('jangan memakai judul tingkat satu')

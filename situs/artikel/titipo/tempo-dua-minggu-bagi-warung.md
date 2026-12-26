@@ -102,12 +102,12 @@ Jalan tengahnya sering masuk akal: bayar tunai untuk sebagian barang yang potong
 
 ## Barang mana yang pantas diambil dengan tempo
 
-```banding
+```tanda
 judul: Memilah pesanan menurut kecepatan jual
 catatan: Patokan untuk tempo 14 hari. Sesuaikan dengan lama tempo agen Anda.
-- zap | Habis di bawah 10 hari | Aman dengan tempo; Hasilnya sudah terkumpul saat ditagih; Tetap pisahkan uangnya
-- clock | Habis 10 sampai 15 hari | Boleh, jumlahnya dikurangi; Jangan ditambah karena bonus; Pantau di tengah jalan
-- hourglass | Habis lebih dari 15 hari | Beli sedikit dan tunai; Atau minta titip jual tertulis; Jangan jadi isi nota besar
+- aman | Habis di bawah 10 hari | Boleh dengan tempo. Hasilnya sudah terkumpul saat ditagih, asalkan uangnya dipisahkan.
+- waspada | Habis 10 sampai 15 hari | Boleh, tetapi kurangi jumlahnya. Jangan ditambah karena bonus, dan pantau di tengah jalan.
+- bahaya | Habis lebih dari 15 hari | Beli sedikit dan tunai, atau minta titip jual tertulis.
 ```
 
 Kecepatan jual tidak perlu dihitung dengan rumit. Tulis tanggal pada dus saat dibuka, dan tulis lagi saat isinya habis. Setelah dua kali pembelian, Anda sudah punya perkiraan yang lebih baik daripada ingatan.

@@ -14,12 +14,12 @@ Bayangkan Anda membaca ketiganya sambil minum kopi. Barangnya sama-sama cabai da
 
 Dari dua berita itu saja, kita tidak bisa memutuskan. Menteri tidak menyebut nama daerahnya, sehingga ucapannya sulit diperiksa. Tetapi kita bisa melakukan hal lain yang lebih berguna: mencari tahu harga mana yang sebenarnya dimaksud oleh setiap angka.
 
-```batang
+```angka
 judul: Tiga angka cabai dalam dua hari, Desember 2024
-catatan: Rupiah per kilogram, dari dua berita detikFinance pada 24 Desember 2024. Untuk angka berbentuk rentang, batangnya memakai ujung atas.
-- Petani, daerah yang dikunjungi menteri | 5000 | Rp3.000 sampai Rp5.000
-- Petani, menurut asosiasi | 45000 | Rp30.000 sampai Rp45.000
-- Rawit merah, rata-rata nasional Bapanas | 51930 | Rp51.930 | tonjol
+catatan: Per kilogram, dari dua berita detikFinance pada 24 Desember 2024.
+- Rp3.000 sampai Rp5.000 | Harga petani di daerah yang dikunjungi menteri
+- Rp30.000 sampai Rp45.000 | Harga petani menurut ketua asosiasi
+- Rp51.930 | Rata-rata nasional rawit merah, Bapanas
 ```
 
 ## Satu kata harga, banyak pemiliknya

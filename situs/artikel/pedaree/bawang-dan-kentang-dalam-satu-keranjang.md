@@ -87,12 +87,14 @@ Gejalanya bisa berupa mual, muntah, sakit perut, dan diare. Biasanya muncul bebe
 
 Anjuran lembaga itu tegas: kentang yang sudah hijau atau bertunas lebih baik dibuang. Sebagian orang tua kita terbiasa mencongkel tunas dan mengupas tebal. Mengupas memang mengurangi kadarnya, tetapi Anda tidak punya cara di rumah untuk mengetahui berapa yang tersisa. Untuk anak kecil, jangan mengambil peluang itu.
 
-| Keadaan kentang | Yang dilakukan |
-|---|---|
-| Keras, kulit cokelat biasa | Simpan gelap, pakai menurut giliran |
-| Sedikit keriput, belum bertunas | Masak lebih dulu |
-| Bertunas atau hijau | Jangan dimakan, ikuti anjuran membuangnya |
-| Lunak, berair, atau berbau | Buang, lalu bersihkan wadahnya |
+```tanda
+judul: Kentang ini masih boleh dimasak?
+catatan: Bagian bahaya mengikuti anjuran Poison Control.
+- aman | Keras, kulit cokelat biasa | Simpan gelap, pakai menurut giliran
+- waspada | Sedikit keriput, belum bertunas | Masak lebih dulu
+- bahaya | Bertunas atau hijau | Jangan dimakan, buang
+- bahaya | Lunak, berair, atau berbau | Buang, lalu bersihkan wadahnya
+```
 
 Kalau ada yang muntah terus, tampak lemas, atau tidak bisa minum setelah makan kentang yang diragukan, bawa ke layanan kesehatan dan ceritakan apa yang dimakan.
 

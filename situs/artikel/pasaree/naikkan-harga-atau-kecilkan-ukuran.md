@@ -141,6 +141,14 @@ Kalau pembelinya campuran, dua ukuran layak dicoba. Mulailah dengan jumlah poton
 
 Pertimbangkan juga hubungan jangka panjang. Pedagang yang sudah sepuluh tahun mengambil tempe Anda mungkin mau menerima harga baru asalkan diberi tahu lebih dahulu. Pedagang yang baru sebulan lebih mudah pindah. Hitungan memberi batas aman, sedangkan pengetahuan tentang orang-orang ini membantu Anda memilih di dalam batas itu.
 
+```putuskan
+judul: Mulai dari pembeli Anda
+akhir: Coba ukuran 475 gram dengan harga Rp5.500, umumkan keduanya sekaligus
+- Pembeli menghitung per porsi, seperti warung makan? | Pertahankan ukuran, naikkan harga
+- Pembeli memakai uang pas Rp5.000? | Kecilkan ukuran dan kurangi kedelai yang dimasak
+- Pembelinya campuran dan Anda sanggup mengatur dua bungkus? | Sediakan dua ukuran
+```
+
 Dan kalau semua pilihan masih menghasilkan rugi, jangan buru-buru mengecilkan lagi. Periksa biaya tetapnya. Mungkin 50 kilogram sehari terlalu sedikit untuk menanggung Rp240.000, dan jalan keluarnya adalah mengantar bersama perajin lain atau membeli kedelai lewat koperasi.
 
 ## Bagaimana kalau kedelai turun lagi?

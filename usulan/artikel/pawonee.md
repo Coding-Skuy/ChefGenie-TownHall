@@ -4,7 +4,7 @@ Untuk orang yang memasak setiap hari di rumah.
 
 93 judul baru + 7 artikel yang sudah tayang = 100.
 
-Jenis: **Hitungan** memakai angka contoh, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
+Jenis: **Hitungan** memakai angka contoh, **Tips** berisi trik siap pakai, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
 
 ## Besok masak apa
 
@@ -14,15 +14,15 @@ Titik awal riset: [Lemon8, bingung masak apa hari ini](https://www.lemon8-app.co
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W01 | Mengapa memikirkan menu lebih melelahkan daripada memasaknya? | Riset |  |
-| W02 | Daftar dua puluh masakan andalan keluarga | Panduan |  |
-| W03 | Pola menu tujuh hari yang tidak membosankan | Panduan |  |
-| W04 | Bertanya "mau makan apa?" lalu dijawab "terserah" | Cerita |  |
-| W05 | Belanja dulu atau menentukan menu dulu? | Panduan |  |
-| W06 | Sampai di tukang sayur, mendadak lupa semua rencana | Panduan |  |
-| W07 | Satu bahan untuk tiga hari, tiga rasa berbeda | Panduan |  |
-| W08 | Menu darurat ketika pulang terlambat | Panduan |  |
-| W09 | Melibatkan seluruh rumah memilih menu | Panduan |  |
+| W01 | Mengapa memikirkan menu bisa terasa lebih melelahkan daripada memasaknya? | Riset | ✓ |
+| W02 | Daftar dua puluh masakan andalan keluarga | Panduan | ✓ |
+| W03 | Pola menu tujuh hari yang tidak membosankan | Panduan | ✓ |
+| W04 | Bertanya "mau makan apa?" lalu dijawab "terserah | Cerita | ✓ |
+| W05 | Belanja dulu atau menentukan menu dulu? | Panduan | ✓ |
+| W06 | Sampai di tukang sayur, mendadak lupa semua rencana | Panduan | ✓ |
+| W07 | Satu bahan untuk tiga hari, tiga rasa berbeda | Panduan | ✓ |
+| W08 | Menu darurat ketika pulang terlambat | Panduan | ✓ |
+| W09 | Melibatkan seluruh rumah memilih menu | Panduan | ✓ |
 
 ## Anggaran sempit
 
@@ -33,12 +33,12 @@ Titik awal riset: [Lampung Corner, daya beli warga](https://lampungcorner.com/ha
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | W10 | Rp50.000 sehari untuk empat orang: apa yang bisa dimasak? | Hitungan |  |
-| W11 | Lauk hemat selain telur | Hitungan |  |
-| W12 | Cabai mahal: masakan yang tetap enak tanpa pedas | Panduan |  |
-| W13 | Mengganti santan, daging, dan tomat saat harganya naik | Panduan |  |
+| W11 | Tips memilih lauk hemat selain telur | Tips |  |
+| W12 | Trik masakan tetap enak saat cabai mahal | Tips |  |
+| W13 | Trik mengganti santan, daging, dan tomat saat mahal | Tips |  |
 | W14 | Seekor ayam untuk tiga kali masak | Hitungan |  |
-| W15 | Tanggal tua di dapur | Panduan |  |
-| W16 | Minyak goreng: memakai lebih sedikit tanpa kehilangan rasa | Panduan | ✓ |
+| W15 | Tips memasak di tanggal tua | Tips |  |
+| W16 | Trik memakai minyak lebih sedikit tanpa kehilangan rasa | Tips | ✓ |
 | W17 | Masak sendiri atau beli matang? Hitung sampai gasnya | Hitungan |  |
 | W18 | Protein murah: membandingkan harga per porsi | Hitungan | ✓ |
 
@@ -50,15 +50,15 @@ Titik awal riset: [Popmama, survei bekal (memuat promosi produk)](https://www.po
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W19 | Bekal sekolah dari masakan semalam | Panduan | ✓ |
-| W20 | Menyiapkan sarapan dalam lima belas menit | Panduan |  |
-| W21 | Pekerjaan dapur yang bisa dilakukan sejak malam | Panduan |  |
+| W19 | Trik mengubah masakan semalam menjadi bekal sekolah | Tips | ✓ |
+| W20 | Trik menyiapkan sarapan dalam lima belas menit | Tips |  |
+| W21 | Tujuh pekerjaan dapur yang bisa dicicil malam hari | Tips |  |
 | W22 | Bekal tetap aman sampai jam makan siang | Riset | ✓ |
 | W23 | Kotak bekal pulang masih penuh | Cerita |  |
-| W24 | Bekal untuk suami yang bekerja di lapangan | Panduan | ✓ |
+| W24 | Tips bekal untuk yang bekerja di lapangan | Tips | ✓ |
 | W25 | Nasi goreng pagi dari nasi yang disimpan dengan benar | Panduan | ✓ |
 | W26 | Bekal hemat seminggu dengan satu kali belanja | Hitungan |  |
-| W27 | Anak menyiapkan bekalnya sendiri | Panduan |  |
+| W27 | Tips mengajari anak menyiapkan bekalnya sendiri | Tips |  |
 
 ## Anak dan keluarga
 
@@ -69,13 +69,13 @@ Titik awal riset: [Popmama, survei bekal (memuat promosi produk)](https://www.po
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | W28 | Anak menolak sayur: mulai dari satu gigitan | Riset | ✓ |
-| W29 | Satu masakan untuk anak dan orang dewasa | Panduan |  |
+| W29 | Trik satu masakan untuk anak dan orang dewasa | Tips |  |
 | W30 | Balita makan sambil bermain: apa yang sebaiknya diubah? | Riset | ✓ |
-| W31 | Memasak untuk orang tua yang sulit mengunyah | Panduan | ✓ |
-| W32 | Suami tidak suka ikan, anak tidak suka tempe | Panduan |  |
+| W31 | Tips memasak untuk orang tua yang sulit mengunyah | Tips | ✓ |
+| W32 | Trik memasak untuk selera yang berbeda-beda | Tips |  |
 | W33 | Makan bersama ketika jadwal semua orang berbeda | Cerita |  |
-| W34 | Mengajak anak ke dapur dengan aman | Panduan | ✓ |
-| W35 | Remaja selalu lapar: menyediakan camilan dari rumah | Panduan |  |
+| W34 | Tips mengajak anak ke dapur dengan aman | Tips | ✓ |
+| W35 | Tips menyediakan camilan untuk remaja yang selalu lapar | Tips |  |
 | W36 | Mengurangi gula tanpa pertengkaran | Riset | ✓ |
 
 ## Bumbu dan teknik dasar
@@ -86,14 +86,14 @@ Titik awal riset: [Lemon8, tiap hari bingung besok masak apa](https://www.lemon8
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W37 | Menumis bumbu sampai matang: tanda yang dilihat dan dicium | Panduan |  |
-| W38 | Mengapa sayur bening menjadi keruh? | Panduan |  |
-| W39 | Nasi pulen dengan takaran yang bisa diulang | Panduan |  |
-| W40 | Menggoreng tempe tetap renyah | Panduan |  |
-| W41 | Ikan tidak hancur saat digoreng | Panduan |  |
-| W42 | Daging empuk tanpa panci presto | Panduan |  |
-| W43 | Santan tidak pecah | Panduan |  |
-| W44 | Rasa kurang: garam, asam, atau manis? | Panduan |  |
+| W37 | Trik menumis bumbu sampai benar-benar matang | Tips |  |
+| W38 | Trik sayur bening tetap bening | Tips |  |
+| W39 | Trik nasi pulen dengan takaran yang bisa diulang | Tips |  |
+| W40 | Trik menggoreng tempe tetap renyah | Tips |  |
+| W41 | Trik menggoreng ikan supaya tidak hancur | Tips |  |
+| W42 | Trik daging empuk tanpa panci presto | Tips |  |
+| W43 | Trik santan tidak pecah | Tips |  |
+| W44 | Trik memperbaiki rasa: garam, asam, atau manis? | Tips |  |
 | W45 | Bumbu instan: kapan membantu, kapan berlebihan? | Riset | ✓ |
 
 ## Bahan yang ada
@@ -104,15 +104,15 @@ Titik awal riset: [Lemon8, lupa bahan di kulkas](https://www.lemon8-app.com/@huz
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W46 | Isi kulkas tinggal tiga macam: membuat masakan dari sisa bahan | Panduan |  |
-| W47 | Batang, daun, dan kulit yang masih bisa dimasak | Panduan | ✓ |
+| W46 | Trik memasak dari isi kulkas yang tinggal tiga macam | Tips |  |
+| W47 | Tips memasak batang, daun, dan kulit sayur | Tips | ✓ |
 | W48 | Nasi sisa: aman diolah atau harus dibuang? | Riset | ✓ |
-| W49 | Sayur layu menjadi sup | Panduan | ✓ |
+| W49 | Trik mengubah sayur layu menjadi sup | Tips | ✓ |
 | W50 | Ikan murah yang jarang dilirik | Riset |  |
 | W51 | Memasak mengikuti musim panen | Riset |  |
 | W52 | Tempe hampir terlalu matang: masih punya masakannya sendiri | Panduan | ✓ |
-| W53 | Buah terlalu masak untuk camilan | Panduan |  |
-| W54 | Bahan pengganti ketika tukang sayur kehabisan | Panduan |  |
+| W53 | Ide camilan dari buah yang terlalu matang | Tips |  |
+| W54 | Daftar bahan pengganti saat tukang sayur kehabisan | Tips |  |
 
 ## Keamanan makanan di rumah
 
@@ -142,12 +142,12 @@ Titik awal riset: [Lemon8, bingung masak apa hari ini](https://www.lemon8-app.co
 |---|---|---|---|
 | W64 | Memasak setiap hari adalah pekerjaan | Riset |  |
 | W65 | Ibu bekerja dan makan malam yang ditunggu | Cerita |  |
-| W66 | Membagi tugas dapur tanpa menunggu diminta | Panduan |  |
+| W66 | Tips membagi tugas dapur tanpa menunggu diminta | Tips |  |
 | W67 | Ayah memasak pada hari biasa | Cerita |  |
 | W68 | Hari tanpa memasak | Panduan |  |
 | W69 | Memasak ketika sedang sakit | Panduan |  |
-| W70 | Dapur sempit di kontrakan | Panduan |  |
-| W71 | Memasak dengan satu kompor | Panduan |  |
+| W70 | Trik menata dapur sempit di kontrakan | Tips |  |
+| W71 | Trik memasak tiga hidangan dengan satu kompor | Tips |  |
 | W72 | Komentar yang membuat orang malas memasak | Cerita |  |
 
 ## Hari besar dan masakan daerah
@@ -158,9 +158,9 @@ Titik awal riset: [Harapan Rakyat, Pasar Banjar, Desember 2026](https://www.hara
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W73 | Menu sahur yang tidak menguras tenaga | Panduan |  |
+| W73 | Tips menu sahur yang tidak menguras tenaga | Tips |  |
 | W74 | Berbuka secukupnya: mengurangi sisa di meja | Hitungan |  |
-| W75 | Menyiapkan Lebaran sejak dua minggu sebelumnya | Panduan |  |
+| W75 | Tips menyiapkan Lebaran sejak dua minggu sebelumnya | Tips |  |
 | W76 | Opor, rendang, dan sisa Lebaran yang masih aman | Riset | ✓ |
 | W77 | Memasak untuk tahlilan dan arisan tanpa berutang | Hitungan |  |
 | W78 | Resep nenek yang tidak pernah tertulis | Cerita |  |
@@ -176,14 +176,14 @@ Titik awal riset: [SwaraWarta, jualan ramai tetapi rugi](https://www.swarawarta.
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| W82 | Dari dipuji tetangga menjadi pesanan pertama | Panduan |  |
+| W82 | Tips dari dipuji tetangga menjadi pesanan pertama | Tips |  |
 | W83 | Katering kecil: berapa porsi yang sanggup dimasak sendiri? | Hitungan |  |
 | W84 | Menerima pesanan nasi kotak tanpa salah hitung | Hitungan |  |
 | W85 | Memasak di rumah orang: menyepakati tugas, waktu, dan keselamatan | Panduan | ✓ |
-| W86 | Berbagi resep di media sosial tanpa mengambil karya orang | Panduan |  |
-| W87 | Merekam masakan dengan satu HP | Panduan |  |
+| W86 | Tips berbagi resep tanpa mengambil karya orang | Tips |  |
+| W87 | Trik merekam masakan dengan satu HP | Tips |  |
 | W88 | Ketika hobi memasak berubah menjadi beban | Cerita |  |
-| W89 | Kelas memasak kecil di teras rumah | Panduan |  |
+| W89 | Tips membuka kelas memasak kecil di teras rumah | Tips |  |
 | W90 | Upah memasak: menghitung waktu yang tidak terlihat | Hitungan |  |
 | W91 | Memasak untuk warga saat ada musibah | Panduan | ✓ |
 | W92 | Koki AI di dapur: apa yang boleh dipercaya? | Riset | ✓ |

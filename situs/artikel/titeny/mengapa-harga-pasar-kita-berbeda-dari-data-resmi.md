@@ -70,6 +70,16 @@ Untuk Panel Harga Badan Pangan Nasional, saya tidak berhasil membuka halaman yan
 
 Coba hitung pengaruhnya dengan angka contoh. Data kota menulis cabai Rp60.000. Pasar Anda biasanya lebih mahal Rp3.000. Cabai pilihan Anda lebih bagus, tambah Rp4.000. Anda membeli seperempat kilo, tambah setara Rp4.000 per kilogram. Totalnya Rp71.000. Selisih Rp11.000 itu muncul tanpa ada seorang pun yang berbuat curang.
 
+```nota
+judul: Dari data kota ke harga di tangan Anda
+catatan: Angka contoh, per kilogram.
+- Data kota | Rp60.000
+- Pasar yang biasanya lebih mahal | + Rp3.000
+- Mutu lebih bagus | + Rp4.000
+- Membeli seperempat kilo | + Rp4.000
+- = Harga yang Anda bayar | Rp71.000
+```
+
 ## Ketika angka resminya sendiri melompat
 
 Kadang selisihnya datang dari layar. Pada 24 Desember 2026, sebuah berita yang mengutip PIHPS menulis beras medium I [Rp21.000 per kilogram, naik 25 persen](https://economy.okezone.com/read/2026/12/24/320/3261749/harga-pangan-naik-cabai-rp90-500-daging-sapi-rp154-600-per-kg). Enam belas hari sebelumnya, data yang sama [menunjukkan Rp16.800](https://finance.detik.com/berita-ekonomi-bisnis/d-8787937/cabai-rawit-merah-tambah-mahal-tembus-rp-100-ribu-kg).

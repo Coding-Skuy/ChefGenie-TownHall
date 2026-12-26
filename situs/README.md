@@ -39,8 +39,8 @@ ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, 
   tersebar di beberapa divisi; bangun dan terbitkan semua situs bila seri berubah.
 - `ilustrasi: latar | benda, benda, benda` menggambar pembuka artikel. Pilihan latar dan
   benda ada di `skrip/ilustrasi.mjs`.
-- Visual ditulis sebagai blok kode: `batang`, `komposisi` (paling banyak 3 bagian), `rentang`,
-  `alur`, `banding`, atau `hitung`. Contoh:
+- Visual ditulis sebagai blok kode. Ada 18 jenis; bentuk tiap jenis tertulis di
+  `artikel/PANDUAN.md` dan `skrip/visual.mjs`. Contoh:
 
   ````
   ```batang
@@ -65,14 +65,23 @@ ChefGenie enam terbaru dari semua divisi. Daftar lengkapnya ada di `/artikel/`, 
 
 ## Studio posting
 
-`src/studio/`: enam tata letak, empat warna, dan tiga ukuran (Story, feed, kartu)
-untuk Instagram, WhatsApp, Threads, Facebook, dan LinkedIn. Gambar dibuat di
-peramban pembaca. Di artikel, pembaca bisa menyorot kalimat untuk dijadikan kutipan.
+`src/studio/` mengubah halaman, artikel, kutipan, atau satu blok visual menjadi kiriman.
+Pembaca memilih aplikasi (Instagram, TikTok, YouTube Shorts, WhatsApp, Facebook, Threads, LinkedIn),
+lalu video, gambar, atau teks, lalu gayanya. Semuanya dibuat di perangkat pembaca, tanpa server.
 
-Instagram tidak menerima kiriman dari web, sehingga gambarnya dibagikan lewat menu
-HP atau diunduh. Facebook dan LinkedIn hanya menerima alamat, sehingga caption
-disalin. Pratinjau tautan di semua platform selalu memakai gambar di
-`bagikan/<nama>/`, bukan gambar dari studio.
+- `video.js`: menyusun dan menggambar adegan video 1080×1920. Gaya: poin, hitung mundur, kata demi kata,
+  obrolan, nota belanja, dan kutipan. Isinya diambil dari judul bagian artikel dan kalimat awalnya.
+- `music.ts`, `aac.ts`, `mp4.ts`: musik latar, suara AAC, dan berkas MP4. Berasal dari studio posting
+  roiskhoiron.github.io, jadi perbaikan di sana bisa disalin ke sini.
+- `poster.js`: gambar diam dengan enam tata letak, empat warna, dan tiga ukuran.
+- `caption.js`: menulis caption dari isi artikel. Tidak menambahkan fakta.
+- `Pemutar.jsx`: pratinjau video dengan tombol jeda dan musik.
+
+Video memerlukan WebCodecs dengan H.264 (Chrome, Edge, atau Safari baru). Tanpa itu, studio memakai gambar tegak.
+Di ponsel, berkas dikirim lewat menu berbagi. Di komputer, berkas diunduh dan caption disalin.
+Halaman tidak bisa mengunggah sendiri ke media sosial.
+
+Tautan yang dibagikan menampilkan gambar pratinjau halaman dari `bagikan/<nama>/`, bukan gambar dari studio.
 
 ## Menerbitkan
 

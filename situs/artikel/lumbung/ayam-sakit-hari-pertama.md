@@ -61,11 +61,11 @@ Tanda seperti ini bisa muncul pada beberapa penyakit, termasuk flu burung dan te
 
 Sambil menunggu, jangan memindahkan apa pun. Jangan menjual, memotong, membagikan, atau membawa ayam ke rumah saudara. Jangan memotong ayam sakit untuk dimakan dengan alasan "daripada mati". Orang yang menyembelih dan mencabuti bulunya adalah orang yang paling dekat dengan darah serta lendirnya.
 
-```banding
+```tanda
 judul: Bedakan tingkat kegawatannya
-- eye | Amati ketat | Satu ekor lesu; yang lain makan biasa; tidak ada yang mati; pisahkan dan hubungi petugas untuk bertanya
-- phone-call | Telepon hari ini | Ada ayam kedua; batuk atau diare menyebar; telur mulai turun
-- siren | Lapor sekarang | Mati mendadak; muka bengkak atau biru; gejala saraf; unggas tetangga ikut mati
+- waspada | Satu ekor lesu, yang lain makan biasa, tidak ada yang mati | Pisahkan, amati ketat, dan hubungi petugas untuk bertanya
+- waspada | Ada ayam kedua, batuk atau diare menyebar, telur mulai turun | Telepon petugas hari ini juga
+- bahaya | Mati mendadak, muka bengkak atau biru, leher terpuntir, unggas tetangga ikut mati | Lapor sekarang dan jangan memindahkan apa pun
 ```
 
 ## Memisahkan dengan benar

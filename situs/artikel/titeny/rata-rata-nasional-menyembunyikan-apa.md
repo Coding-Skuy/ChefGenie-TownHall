@@ -115,6 +115,14 @@ Di dunia nyata jaraknya bisa selebar itu. Pada pekan kedua Oktober 2026, menurut
 
 **Jumlah orangnya.** Dalam contoh kita, 570 dari 600 ton cabai dibeli di enam daerah yang lebih murah. Itu 95 persen. Rata-rata sederhana memberi mereka enam suara dari delapan.
 
+```lingkar
+judul: Siapa yang sebenarnya membeli cabai?
+catatan: Dari 600 ton dalam sepekan. Angka contoh.
+tengah: 600 ton
+- Enam daerah yang lebih murah | 570 | 570 ton, 95 persen
+- Dua daerah jauh yang mahal | 30 | 30 ton, 5 persen
+```
+
 **Daerah yang tidak melapor.** Misalkan pada minggu ketiga Pegunungan Jauh tidak mengirim data karena jaringan putus, sementara harga di semua daerah tidak berubah dari minggu kedua. Jumlah tujuh daerah sisanya Rp376.000, rata-ratanya sekitar Rp53.700. Di layar, cabai tampak turun 30 persen dalam seminggu. Kenyataannya tidak ada satu harga pun yang bergerak.
 
 **Barang yang disatukan.** "Cabai" bisa berarti rata-rata dari beberapa jenis. Bila bulan ini lebih banyak rawit merah yang tercatat, angkanya naik walaupun setiap jenis harganya tetap.

@@ -4,7 +4,7 @@ Untuk petani, pekebun, peternak, dan gudang desa.
 
 90 judul baru + 10 artikel yang sudah tayang = 100.
 
-Jenis: **Hitungan** memakai angka contoh, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
+Jenis: **Hitungan** memakai angka contoh, **Tips** berisi trik siap pakai, **Panduan** berisi langkah praktik, **Riset** wajib membuka sumber, dan **Cerita** wajib berasal dari wawancara. Tanda ✓ berarti perlu diperiksa ahli sebelum terbit. Judul masih bisa berubah.
 
 ## Harga jatuh saat panen raya
 
@@ -16,12 +16,12 @@ Titik awal riset: [Harian Jogja, harga cabai petani Karanganyar, Januari 2026](h
 |---|---|---|---|
 | L01 | Tomat Rp1.000 sekilo: masih layakkah dipanen? | Hitungan |  |
 | L02 | Panen serentak satu kecamatan, mengapa semua menanam yang sama? | Riset |  |
-| L03 | Mengatur giliran tanam dengan tetangga kebun | Panduan |  |
+| L03 | Trik mengatur giliran tanam dengan tetangga kebun | Tips |  |
 | L04 | Ongkos petik lebih mahal dari harga jual, lalu bagaimana? | Hitungan |  |
 | L05 | Membagikan panen kepada tetangga: kebaikan yang lahir dari kerugian | Cerita |  |
 | L06 | Menjual lebih awal atau menunggu harga pulih? | Hitungan |  |
 | L07 | Pasokan dari luar daerah masuk saat kita panen | Riset |  |
-| L08 | Menyusun rencana cadangan sebelum harga jatuh | Panduan |  |
+| L08 | Lima persiapan sebelum harga panen jatuh | Tips |  |
 | L09 | Apa yang bisa dilakukan satu desa ketika harga anjlok? | Riset |  |
 
 ## Pupuk, bibit, dan modal tanam
@@ -35,10 +35,10 @@ Titik awal riset: [Sripoku, pupuk nonsubsidi Pagar Alam](https://palembang.tribu
 | L10 | Pupuk naik 30 persen: menghitung ulang modal satu petak | Hitungan |  |
 | L11 | Pupuk subsidi datang terlambat, tanaman tidak bisa menunggu | Riset |  |
 | L12 | Membeli pupuk eceran: kecil di awal, mahal di akhir | Hitungan |  |
-| L13 | Membuat kompos dari sisa kebun, langkah demi langkah | Panduan |  |
+| L13 | Tips membuat kompos dari sisa kebun tanpa bau | Tips |  |
 | L14 | Pupuk kandang: kapan aman dipakai? | Panduan | ✓ |
-| L15 | Membaca angka N, P, dan K di karung pupuk | Panduan |  |
-| L16 | Patungan membeli pupuk tanpa merusak pertemanan | Panduan |  |
+| L15 | Cara cepat membaca angka N, P, dan K di karung pupuk | Tips |  |
+| L16 | Tips patungan pupuk tanpa merusak pertemanan | Tips |  |
 | L17 | Menyimpan benih sendiri: mana yang bisa, mana yang tidak | Panduan | ✓ |
 | L18 | Upah buruh tani dan tenaga keluarga yang tidak pernah dihitung | Hitungan |  |
 
@@ -52,12 +52,12 @@ Titik awal riset: [1detik, petani sayur Karang Bangun, Agustus 2026](https://www
 |---|---|---|---|
 | L19 | Daun cabai keriting: mencari penyebab sebelum menyemprot | Panduan | ✓ |
 | L20 | Hujan lalu panas terik: mengapa akar sayur membusuk? | Riset | ✓ |
-| L21 | Kemarau panjang di kebun sayur: menghemat air tanpa mengorbankan tanaman | Panduan |  |
-| L22 | Drainase bedengan sebelum musim hujan | Panduan |  |
+| L21 | Trik menghemat air di kebun sayur saat kemarau | Tips |  |
+| L22 | Tips menyiapkan bedengan sebelum musim hujan | Tips |  |
 | L23 | Menyemprot lebih sering belum tentu lebih aman | Riset | ✓ |
 | L24 | Memakai pestisida dengan aman bagi diri dan keluarga | Panduan | ✓ |
 | L25 | Tikus di sawah: mengapa harus dihadapi bersama? | Riset | ✓ |
-| L26 | Mencatat hama seminggu sekali, cukup satu halaman | Panduan |  |
+| L26 | Trik mencatat hama seminggu sekali, cukup satu halaman | Tips |  |
 | L27 | Gagal panen: urutan yang bisa dikerjakan pada minggu pertama | Panduan |  |
 
 ## Lahan sempit dan kebun rumah
@@ -71,11 +71,11 @@ Titik awal riset: [BPS, Sensus Pertanian 2023 tahap I](https://www.bps.go.id/id/
 | L28 | Setengah hektare untuk satu keluarga: apa yang mungkin? | Hitungan |  |
 | L29 | Menyewa lahan atau bagi hasil? Hitung keduanya | Hitungan |  |
 | L30 | Tumpang sari cabai dan bawang: untung dan risikonya | Riset | ✓ |
-| L31 | Kebun pekarangan yang benar-benar dimakan keluarga | Panduan |  |
+| L31 | Tips kebun pekarangan yang hasilnya benar-benar dimakan | Tips |  |
 | L32 | Menanam di polybag: biaya yang jarang disebut | Hitungan |  |
 | L33 | Pinggir rel, bantaran, dan tanah pinjaman: berkebun tanpa kepastian | Riset |  |
 | L34 | Mengapa anak petani menjual sawahnya? | Riset |  |
-| L35 | Perempuan di kebun: kerja yang sering tidak tercatat | Riset |  |
+| L35 | Kerja perempuan di kebun yang layak ikut dihitung | Riset |  |
 | L36 | Mulai berkebun lagi setelah pulang dari kota | Cerita |  |
 
 ## Gabah dan padi
@@ -87,14 +87,14 @@ Titik awal riset: [Infoka, video petani Karawang di grup Facebook](https://infok
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | L37 | Harga gabah ditetapkan, tetapi pembelinya tidak datang | Riset |  |
-| L38 | Kadar air gabah: angka kecil yang mengubah harga | Panduan |  |
-| L39 | Menjemur gabah saat hujan tidak berhenti | Panduan |  |
+| L38 | Tips menjaga kadar air gabah sebelum dijual | Tips |  |
+| L39 | Trik menjemur gabah saat hujan tidak berhenti | Tips |  |
 | L40 | Tebasan: menjual padi sebelum dipanen | Hitungan |  |
-| L41 | Menyimpan gabah di rumah tanpa kutu dan jamur | Panduan | ✓ |
+| L41 | Tips menyimpan gabah di rumah tanpa kutu dan jamur | Tips | ✓ |
 | L42 | Rendemen: mengapa 100 kilo gabah tidak menjadi 100 kilo beras? | Hitungan |  |
 | L43 | Panen padi pakai mesin atau tenaga orang? | Hitungan |  |
 | L44 | Menyisihkan padi untuk makan sendiri: berapa yang cukup? | Hitungan |  |
-| L45 | Jerami jangan langsung dibakar | Panduan |  |
+| L45 | Lima kegunaan jerami selain dibakar | Tips |  |
 
 ## Pascapanen dan penyimpanan
 
@@ -105,12 +105,12 @@ Titik awal riset: [Green Network, kajian FAO dan Kementan](https://greennetwork.
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | L46 | Yang hilang di antara kebun dan timbangan | Riset |  |
-| L47 | Keranjang, karung, atau peti: wadah yang mengurangi memar | Panduan |  |
-| L48 | Memanen pagi atau sore? | Panduan |  |
-| L49 | Tempat teduh sederhana di pinggir kebun | Panduan |  |
-| L50 | Mengeringkan cabai: menyelamatkan panen yang tidak laku | Panduan | ✓ |
-| L51 | Menyimpan bawang merah gantung selama berbulan-bulan | Panduan |  |
-| L52 | Memilah mutu A, B, dan C tanpa bertengkar | Panduan |  |
+| L47 | Tips memilih wadah panen agar hasil tidak memar | Tips |  |
+| L48 | Panen pagi atau sore? Tips memilih waktu petik | Tips |  |
+| L49 | Trik membuat tempat teduh sederhana di pinggir kebun | Tips |  |
+| L50 | Tips mengeringkan cabai supaya warnanya tetap bagus | Tips | ✓ |
+| L51 | Trik menyimpan bawang merah gantung berbulan-bulan | Tips |  |
+| L52 | Tips memilah mutu A, B, dan C tanpa bertengkar | Tips |  |
 | L53 | Pendingin di desa: siapa membayar listriknya? | Hitungan |  |
 | L54 | Kubis dikupas berlapis-lapis sebelum dijual, ke mana daunnya? | Riset |  |
 
@@ -125,10 +125,10 @@ Titik awal riset: [ANTARA, tantangan operasional koperasi desa](https://mataram.
 | L55 | Gedung koperasi sudah jadi, mengapa belum buka? | Riset |  |
 | L56 | Lahan untuk gudang desa: syarat yang sering terlupa | Riset |  |
 | L57 | Siapa yang pantas memegang kunci lumbung? | Panduan |  |
-| L58 | Buku masuk dan keluar gudang yang bisa dibaca semua orang | Panduan |  |
+| L58 | Trik membuat buku gudang yang bisa dibaca semua orang | Tips |  |
 | L59 | Beli putus atau titip jual di lumbung desa? | Hitungan |  |
 | L60 | Simpanan anggota: kecil, rutin, dan jelas batasnya | Hitungan |  |
-| L61 | Rapat anggota yang tidak hanya formalitas | Panduan |  |
+| L61 | Tips rapat anggota yang singkat dan ada hasilnya | Tips |  |
 | L62 | Ketika panen anggota rusak di gudang, siapa menanggung? | Panduan |  |
 | L63 | Belajar dari koperasi yang pernah gagal | Riset |  |
 
@@ -140,15 +140,15 @@ Titik awal riset: [Kompas, peternak ayam Pekalongan, Agustus 2026](https://regio
 
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
-| L64 | Harga telur turun, pakan naik: menghitung titik impas kandang | Hitungan |  |
-| L65 | Kandang kosong: mengapa peternak berhenti mengisi ayam? | Riset |  |
-| L66 | Jagung untuk pakan: dari petani desa langsung ke kandang? | Riset |  |
-| L67 | Ayam kampung skala rumah: untung setelah semua dihitung | Hitungan |  |
+| L64 | Harga telur turun, pakan naik: menghitung titik impas kandang | Hitungan | ✓ |
+| L65 | Kandang kosong: mengapa peternak menahan diri mengisi ayam? | Riset | ✓ |
+| L66 | Jagung untuk pakan: bisakah dari petani desa langsung ke kandang? | Riset | ✓ |
+| L67 | Ayam kampung skala rumah: untung setelah semua dihitung | Hitungan | ✓ |
 | L68 | Ayam sakit satu, apa yang dilakukan hari itu juga? | Panduan | ✓ |
 | L69 | Telur retak dan kecil: masih bisa dijual ke mana? | Panduan | ✓ |
 | L70 | Mencampur pakan sendiri: hemat atau berisiko? | Hitungan | ✓ |
 | L71 | Kotoran ayam dari masalah bau menjadi pupuk | Panduan | ✓ |
-| L72 | Afkir: keputusan berat yang perlu angka | Hitungan |  |
+| L72 | Afkir: keputusan berat yang perlu angka | Hitungan | ✓ |
 
 ## Kambing, sapi, susu, dan ikan
 
@@ -159,13 +159,13 @@ Titik awal riset: [Jurnal IPB, peternak kambing Lumajang](https://journal.ipb.ac
 | Kode | Judul | Jenis | Ahli |
 |---|---|---|---|
 | L73 | Dua sampai lima kambing: tabungan atau usaha? | Hitungan |  |
-| L74 | Pakan musim kemarau: menyimpan hijauan sejak hujan | Panduan | ✓ |
-| L75 | Memilih kambing sebelum membeli | Panduan | ✓ |
+| L74 | Tips menyimpan pakan hijau untuk musim kemarau | Tips | ✓ |
+| L75 | Tips memilih kambing sehat sebelum membeli | Tips | ✓ |
 | L76 | Vaksin PMK: mengapa sebagian peternak masih ragu? | Riset | ✓ |
 | L77 | Susu segar hanya kuat beberapa jam | Riset | ✓ |
 | L78 | Harga susu diam, biaya terus berjalan | Riset |  |
 | L79 | Lele di kolam terpal: hitungan yang jujur | Hitungan |  |
-| L80 | Menjual ternak menjelang Iduladha tanpa terburu-buru | Panduan |  |
+| L80 | Tips menjual ternak menjelang Iduladha | Tips |  |
 | L81 | Menjual ternak karena anak masuk sekolah | Cerita |  |
 
 ## Uang, utang, dan masa depan petani
@@ -181,7 +181,7 @@ Titik awal riset: [Infoka, video petani Karawang di grup Facebook](https://infok
 | L84 | Pinjaman bank untuk petani: yang disiapkan sebelum datang | Riset |  |
 | L85 | Asuransi tani: apa yang dijamin, apa yang tidak? | Riset |  |
 | L86 | Uang panen datang sekali, kebutuhan datang tiap hari | Hitungan |  |
-| L87 | Arisan modal tanam: aturan yang harus ditulis | Panduan |  |
+| L87 | Aturan main arisan modal tanam yang awet | Tips |  |
 | L88 | Tanam berdasarkan pesanan: enak didengar, apa syaratnya? | Riset |  |
 | L89 | Petani muda butuh apa selain semangat? | Riset |  |
 | L90 | Hari tua petani tanpa pensiun | Riset |  |

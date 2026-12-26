@@ -37,8 +37,9 @@ for (const slug of ['chefgenie', ...Object.keys(divisi)]) {
   const tuju = `dist/${slug}`, d = divisi[slug] ?? induk, artikel = bacaArtikel(slug), kerangka = readFileSync(`${tuju}/index.html`, 'utf8')
   mkdirSync(`${tuju}/bagikan`)
   for (const nama of ['kartu', ...artikel.map((a) => `artikel-${a.id}`)]) {
-    if (!existsSync(`bagikan/${slug}/${nama}.jpg`)) throw new Error(`Gambar belum ada: ${slug}/${nama}. Jalankan node skrip/gambar-bagikan.cjs`)
-    cpSync(`bagikan/${slug}/${nama}.jpg`, `${tuju}/bagikan/${nama}.jpg`)
+    const ada = existsSync(`bagikan/${slug}/${nama}.jpg`)
+    if (!ada && !process.env.DRAF) throw new Error(`Gambar belum ada: ${slug}/${nama}. Jalankan node skrip/gambar-bagikan.cjs`)
+    cpSync(`bagikan/${slug}/${ada ? nama : 'kartu'}.jpg`, `${tuju}/bagikan/${nama}.jpg`) // draf memakai gambar halaman
   }
   for (const a of artikel) {
     mkdirSync(`${tuju}/artikel/${a.id}`, { recursive: true })

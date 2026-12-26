@@ -18,13 +18,13 @@ Tulisan ini mencoba menjawab satu pertanyaan: mengapa perajin memilih memotong t
 
 Mulai dari catatan satu orang. Tasirun, perajin yang memasok Pasar Tanah Abang, memberi [Katadata](https://katadata.co.id/foto/6b16942a12c48/foto-pengrajin-tempe-tertekan-harga-kedelai-naik-sementara-keuntungan-menipis) harga kedelai impor yang ia beli selama empat bulan terakhir 2026.
 
-```batang
+```garis
 judul: Harga kedelai impor yang dibayar satu perajin di Jakarta
 catatan: Per kilogram, tahun 2026. Sumber: penuturan Tasirun kepada Katadata, 8 Desember 2026.
 - September | 10100 | Rp10.100
-- Oktober | 11800 | Rp11.800
+- Oktober | 11800 | Rp11.800 | tonjol
 - November | 12000 | Rp12.000
-- Desember | 12100 | Rp12.100 | tonjol
+- Desember | 12100 | Rp12.100
 ```
 
 Dari September ke Desember kenaikannya hampir 20 persen, dan sebagian besar terjadi dalam satu bulan, yaitu Oktober.

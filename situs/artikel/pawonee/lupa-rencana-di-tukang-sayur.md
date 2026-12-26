@@ -53,10 +53,13 @@ Daftar belanja lengkap bagus untuk pasar mingguan. Untuk gerobak yang berhenti l
 
 Baris ketiga itu yang membedakan catatan ini dari daftar biasa. Ketika Mang menjawab "serainya habis", Anda tidak perlu berpikir di tengah kerumunan. Keputusannya sudah dibuat tadi malam oleh diri Anda yang lebih tenang.
 
-```banding
+```ubah
 judul: Dua catatan untuk belanja yang sama
-- x | Sulit dipakai di depan gerobak | Dua belas bahan berurutan; Garam dan minyak ikut ditulis; Tidak ada petunjuk bila ada yang kosong
-- check | Terbaca dalam sekali lirik | Soto; Serai, jeruk nipis, tauge; Kalau kosong: sup
+kiri: Sulit dipakai
+kanan: Sekali lirik
+- Isinya | Dua belas bahan berurutan | Soto
+- Yang ditulis | Garam dan minyak ikut masuk | Serai, jeruk nipis, tauge
+- Kalau ada yang kosong | Tidak ada petunjuk | Pindah ke sup
 ```
 
 ## Di mana catatan itu ditaruh
