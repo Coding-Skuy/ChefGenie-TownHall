@@ -42,7 +42,7 @@ Mata membaca panjang batang lebih dulu daripada angka. Pada batang, panjang bera
 
 ## Tahu triknya saja belum membuat kebal
 
-Lima percobaan yang [diterbitkan peneliti Universitas Duke pada 2021](https://www.gwern.net/doc/psychology/cognitive-bias/2021-yang-4.pdf) menguji hal ini. Sebanyak 83,5 persen pesertanya menilai perbedaan pada grafik batang yang dipotong lebih besar daripada pada grafik yang mulai dari nol.
+Lima percobaan yang [diterbitkan peneliti Universitas Duke pada 2021](https://doi.org/10.1016/j.jarmac.2020.10.002) menguji hal ini. Sebanyak 83,5 persen pesertanya menilai perbedaan pada grafik batang yang dipotong lebih besar daripada pada grafik yang mulai dari nol.
 
 Bagian yang paling menarik: para peneliti lalu menjelaskan tipuannya tepat sebelum peserta menilai. Pengaruhnya berkurang, tetapi tidak hilang. Mahasiswa doktoral di bidang yang penuh hitungan pun masih terpengaruh.
 
