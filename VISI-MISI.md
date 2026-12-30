@@ -1,6 +1,6 @@
 # VISI-MISI ChefGenie TownHall
 
-> Status: V1 — dikunci 2026-10-07. Bahasa: Indonesia. Nol TBD.
+> Status: V1 — dikunci 2026-10-07; core bisnis divisi dikoreksi 2026-12-23 (draft). Bahasa: Indonesia. Nol TBD.
 > Kedudukan: dokumen apex. Setiap dokumen divisi bermuara ke sini;
 > bila bertentangan, dokumen ini yang dirujuk untuk konteks lintas-divisi.
 
@@ -20,7 +20,23 @@ yang stabil, dan setiap gram yang layak konsumsi menjadi nilai, bukan sampah.
    rasio ≥80%, waste dapur ≤300 g) dan sinyal kedaluwarsa selalu ditindak
    (50% batch SEGERA dipakai).
 
-## Peran 6 divisi (satu kalimat — jembatan resmi ke visi)
+## Enam divisi dan core bisnisnya
+
+Setiap divisi punya core bisnis, pengguna, dan masalahnya sendiri. Tidak ada
+divisi yang hanya menjadi pendukung. Layanan mereka makin kuat bila terhubung.
+
+| Divisi | Core bisnis | Pengguna utama |
+|---|---|---|
+| **Lumbung** (Supply & Distribution) | Mengumpulkan hasil panen petani, menyortir, lalu mendistribusikan | Petani, pembeli, tim gudang dan sopir |
+| **TitipO** (Community Commerce) | Menghubungkan rumah tangga dengan pedagang keliling pilihan dan terpercaya untuk titip belanja | Rumah tangga yang memasak, pedagang keliling |
+| **Pasaree** (Marketplace & Commerce) | Pasar digital untuk pedagang keliling, pedagang pasar tradisional, dan produsen lokal | Penjual kecil dan pembeli produk lokal |
+| **Pawonee** (AI Cooking Assistant) | Asisten memasak untuk orang yang memasak setiap hari | Ibu di rumah dan pelaku usaha kuliner kecil |
+| **Pedaree** (Smart Pantry) | Mengelola stok dapur | Rumah tangga, resto, dan usaha makanan |
+| **Titeny** (AI Insight Platform) | Mengubah data menjadi wawasan dan prediksi | Lima divisi lain, petani, vendor, dan manajemen |
+
+Penjelasan lengkap ada di `BRD/00-ikhtisar.md` v1.0.1 (draft) tiap TownHall divisi.
+
+## Kontribusi ke visi pada fase MVP (batas fase, bukan batas bisnis)
 
 - **Lumbung (hulu):** mengumpulkan panen 40 petani radius 25 km (2 ton/hari
   fase pilot), sortir Grade A/B/C, antar trip — hidup dari fee/kg transparan.
@@ -46,7 +62,7 @@ Panen → sortir (A ke pasar, B/C layak konsumsi ke jalur grade-2) → jual
 - Lintas-divisi: `KONTEKS-LINTAS-DIVISI.md` (angka, event, grade, satuan)
 - Lumbung: `projects/Lumbung/agregasi/00-piagam-agregasi.md`
 - Pasaree: `projects/Pasaree/lapak/00-piagam-kurasi.md`
-- TitipO: `projects/TitipO/platform/versions/v1.0.0/BRD/00-ikhtisar.md`
+- TitipO: `projects/TitipO/platform/versions/v1.0.1/BRD/00-ikhtisar.md`
 - Pedaree: `projects/Pedaree/platform/versions/v1.0.0/BRD/30-demand-metrik.md`
-- Pawonee: `projects/Pawonee/platform/versions/v1.0.0/BRD/00-ikhtisar.md`
-- Titeny: `projects/Titeny/platform/versions/v1.0.0/BRD/00-ikhtisar.md`
+- Pawonee: `projects/Pawonee/platform/versions/v1.0.1/BRD/00-ikhtisar.md`
+- Titeny: `projects/Titeny/platform/versions/v1.0.1/BRD/00-ikhtisar.md`

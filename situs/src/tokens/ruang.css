@@ -1,0 +1,15 @@
+:root {
+  --container: 1200px;
+  --side: 32px;
+  --gap: 24px;
+  --section: 96px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 16px rgba(38, 57, 39, .07);
+  --shadow-hover: 0 12px 28px rgba(38, 57, 39, .12);
+}
+@media (max-width: 1000px) { :root { --side: 24px; --gap: 20px; --section: 72px; } }
+@media (max-width: 680px) { :root { --side: 20px; --gap: 16px; --section: 56px; } }

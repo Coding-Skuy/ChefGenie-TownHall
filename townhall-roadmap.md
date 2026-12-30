@@ -43,6 +43,9 @@ Nomor tiket M-00X bersumber dari `projects/<App>/roadmap/MILESTONE.md`.
 | **Pawonee** | M-001..M-008 | Penguatan Rekomendasi | Skala Bank & Bahasa |
 | **Titeny** | M-001..M-008 | Penguatan Akurasi & Adopsi | Skala Komoditas & Kabupaten |
 
+**v1.0.1 (draft, 2026-12-23)** adalah koreksi dokumen di keenam divisi: core bisnis
+diperjelas, templat Pasaree dan Pedaree diisi. Tidak ada tiket fitur baru.
+
 ### Batasan v1.0.0 per app (point of concern + batas context)
 
 | App | Point of Concern | Batas Context (blast-radius) |
