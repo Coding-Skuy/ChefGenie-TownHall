@@ -16,16 +16,17 @@ kirim() { # <repo> <hasil bangun>: hanya docs/ dan sumber yang berubah
   git clone -q --depth 1 --branch main "${induk%/*}/$1" "$T/$1"; cd "$T/$1"
   rm -rf docs; mkdir docs; cp -a "$akar/situs/dist/$2/." docs/
   if [ "$2" = chefgenie ]; then
+    (cd "$akar" && git ls-files situs .claude/skills | tar -cT -) | tar -x   # sumber harus sama dengan yang dibangun
     cp "$akar"/situs/artikel/"$d"/*.md situs/artikel/"$d"/
     rm -rf situs/bagikan; cp -a "$akar/situs/bagikan" situs/bagikan
   fi
-  git add -A docs $([ "$2" = chefgenie ] && echo "situs/artikel/$d situs/bagikan")
+  git add -A docs $([ "$2" = chefgenie ] && echo "situs .claude/skills")
   git diff --cached --quiet && { echo "SAMA $1"; return; }
   catat; git push -q origin HEAD:main; echo "TERKIRIM $1 $(git rev-parse --short HEAD)"
 }
 (kirim "$repo" "$d"); (kirim ChefGenie-TownHall chefgenie)
 
-git add "situs/artikel/$d" situs/bagikan
+git add -u situs .claude/skills; git add "situs/artikel/$d" situs/bagikan
 git diff --cached --quiet || catat
 git fetch -q origin main; git merge -q --no-edit FETCH_HEAD
 git push -q origin HEAD
