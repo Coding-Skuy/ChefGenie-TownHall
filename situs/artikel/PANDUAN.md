@@ -10,9 +10,11 @@ Pembaca: satu orang yang ingin belajar memahami masalah pangan Indonesia dari ke
 judul: (dari rencana; boleh diperbaiki sedikit, terutama bila angkanya tidak terbukti)
 ringkas: satu kalimat, paling panjang 170 huruf
 kategori: Tips (Tips) | Edukasi (Panduan, Hitungan) | Wawasan (Riset) | Cerita Petani / Cerita Pedagang / Cerita Dapur (Cerita)
-tanggal: 2026-12-26
+tanggal: (hari ini, 2026-12-30)
 ilustrasi: <sawah|desa|dapur|meja> | benda, benda, benda
 kode: L01
+urut: 1
+konfirmasi: (hanya bila perlu ahli) siapa yang tepat ditanya, misalnya penyuluh pertanian
 draf: true
 ---
 ```
@@ -69,5 +71,5 @@ Tidak semua artikel tentang kesulitan. Artikel **Tips** langsung memberi trik ya
 - Rupiah: Rp15.000. Desimal pakai koma. Sapaan: Anda.
 
 ## Periksa
-Sesudah tiap beberapa artikel: `cd /home/user/ChefGenie-TownHall/situs && node skrip/periksa-artikel.mjs <divisi> <kode> <kode> ...` sampai OK. Baca ulang tulisan Anda sekali: apakah logikanya benar, hitungannya cocok, dan enak dibaca?
-Jangan menyentuh berkas lain, jangan git commit, jangan menjalankan build.
+Baca ulang tulisan Anda sekali: apakah logikanya benar, hitungannya cocok, dan enak dibaca? `node skrip/periksa-artikel.mjs <divisi> <kode> ...` dari `situs/` tersedia bila pemeriksaan format diperlukan.
+Penulis tidak menyentuh berkas lain, tidak git commit, dan tidak menjalankan build. Alur penerbitan ada di `.claude/skills/artikel-writer/SKILL.md`.
