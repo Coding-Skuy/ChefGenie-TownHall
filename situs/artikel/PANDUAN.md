@@ -35,7 +35,7 @@ Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok su
   - `angka`: `- angka besar | keterangan`, paling banyak 3
   - `garis`: `- waktu | angka | tulisan` (boleh `| tonjol`), 3 sampai 12 titik berurutan waktu
   - `lingkar`: `- label | angka | tulisan`, paling banyak 3 bagian, kepala boleh `tengah: tulisan pendek`
-  - `jadwal`: kepala wajib `kolom: Jan, Feb, ...` (3 sampai 12), `- kegiatan | dari kolom | sampai kolom | tulisan`
+  - `jadwal`: kepala wajib `kolom: Jan, Feb, ...` (3 sampai 12), `- kegiatan | nomor kolom awal | nomor kolom akhir | tulisan` (nomor mulai dari 1, bukan nama kolomnya)
   - `hitung`: `- ikon | berapa | dari | keterangan`
   - `komposisi`: `- label | angka | tulisan`, paling banyak 3 bagian
   - `rentang`: `- label | dari | sampai | tulisan`, kepala boleh `acuan: angka | tulisan`

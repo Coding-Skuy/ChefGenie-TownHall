@@ -1,6 +1,6 @@
 # Rencana 600 artikel ChefGenie
 
-Status: usulan, 26 Desember 2026. Diperbarui: penulisan sudah berjalan sebagai draf, dan judul bergaya tips ditambahkan. Sebanyak 108 artikel baru tayang pada 26 Desember 2026, sehingga jumlah yang terbit 157. Di antaranya 27 artikel tayang dengan tanda "Perlu dikonfirmasi ahli". Artikel tersimpan di `situs/artikel/` dengan kode judulnya. Sisa judul: `node .claude/skills/artikel-writer/sisa.mjs`. Cara menulis dan menerbitkan: `.claude/skills/artikel-writer/SKILL.md`.
+Status: usulan, 26 Desember 2026. Diperbarui: penulisan sudah berjalan sebagai draf, dan judul bergaya tips ditambahkan. Sampai 30 Desember 2026 sudah terbit 211 artikel, dan 40 di antaranya tayang dengan tanda "Perlu dikonfirmasi ahli". Artikel tersimpan di `situs/artikel/` dengan kode judulnya. Sisa judul: `node .claude/skills/artikel-writer/sisa.mjs`. Cara menulis dan menerbitkan: `.claude/skills/artikel-writer/SKILL.md`.
 
 ## Sasaran
 
