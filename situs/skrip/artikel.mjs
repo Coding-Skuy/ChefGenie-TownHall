@@ -17,12 +17,13 @@ export function bacaArtikel(slug, denganDraf = process.env.DRAF === '1') {
     const [, kepala, isi] = readFileSync(new URL(f, map), 'utf8').match(/^---\n([\s\S]+?)\n---\n([\s\S]+)$/) ?? []
     if (!kepala) throw new Error(`Kepala artikel tidak ditemukan: ${slug}/${f}`)
     const a = Object.fromEntries(kepala.split('\n').map((b) => [b.slice(0, b.indexOf(':')).trim(), b.slice(b.indexOf(':') + 1).trim()]))
+    if (a.draf === 'true' && !denganDraf) return null // draf yang belum selesai tidak boleh menghalangi artikel lain
     const kurang = wajib.filter((k) => !a[k])
     if (kurang.length) throw new Error(`${slug}/${f} belum punya: ${kurang.join(', ')}`)
     if (Boolean(a.seri) !== /^[1-9]\d*$/.test(a.bagian ?? '')) throw new Error(`${slug}/${f}: seri dan bagian harus diisi berpasangan`)
     if (!/^[a-z0-9-]+\.md$/.test(f) || !/^\d{4}-\d\d-\d\d$/.test(a.tanggal)) throw new Error(`Nama berkas atau tanggal salah: ${slug}/${f}`)
     return { ...a, draf: a.draf === 'true', id: f.slice(0, -3), situs: slug, svg: gambarIlustrasi(a.ilustrasi), menit: Math.max(1, Math.round(isi.replace(/```[\s\S]+?```/g, '').split(/\s+/).length / 200)), html: peringatan(a.konfirmasi) + beriTombol(marked.parse(isi)) }
-  }).filter((a) => denganDraf || !a.draf).sort(urutan)
+  }).filter(Boolean).sort(urutan)
 }
 
 /** Peringatan di awal isi, sehingga tetap terbaca tanpa JavaScript. `konfirmasi` berisi siapa yang tepat ditanya. */

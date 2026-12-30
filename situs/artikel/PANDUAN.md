@@ -18,7 +18,7 @@ konfirmasi: (hanya bila perlu ahli) siapa yang tepat ditanya, misalnya penyuluh 
 draf: true
 ---
 ```
-Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok surat timbangan giling truk gerobak kios sayur bibit cangkul cabai tomat label ikan buku jam hp botol kardus wajan bumbu piring toples rak kulkas sampah kalender grafik kaca
+Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok surat timbangan giling truk gerobak kios sayur bibit cangkul cabai tomat label ikan buku jam hp botol kardus wajan bumbu piring toples rak kulkas sampah kalender grafik kaca (hanya kata di daftar ini, misalnya tidak ada "motor")
 
 ## Isi
 - Sekitar 1.500 kata, boleh 1.200 sampai 2.200, di luar blok visual. Panjang berasal dari contoh, langkah, hitungan, keadaan khusus, dan kesalahan yang sering terjadi, bukan pengulangan. Paling sedikit 5 subjudul `##`.
