@@ -109,7 +109,7 @@ Keempatnya memberi waktu tanpa mengunci keputusan. Kalau harga pulih, kandangnya
 
 ## Mengapa sudah dikurangi, harga belum naik?
 
-Kembali ke angka 30 sampai 35 persen tadi. Ada beberapa kemungkinan, dan saya tidak bisa memastikan mana yang paling besar.
+Kembali ke angka 30 sampai 35 persen tadi. Ada beberapa kemungkinan, dan kami tidak bisa memastikan mana yang paling besar.
 
 - Angkanya mungkin tidak berlaku untuk seluruh negeri. Ini keterangan ketua asosiasi, bukan sensus kandang.
 - Titik awalnya tinggi. Populasi petelur sebelumnya [disebut naik hampir 30 persen](https://katadata.co.id/berita/industri/6a046a57bbe03/peternak-ayam-was-was-investasi-cina-rp-1-4-triliun-masuk-saat-harga-telur-jatuh) dalam setahun. Memotong sebagian bisa saja hanya mengembalikan ke jumlah semula.

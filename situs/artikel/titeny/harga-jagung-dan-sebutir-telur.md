@@ -104,7 +104,7 @@ Itu pun belum menghitung ongkos menjemur dan bahaya jamur. Jagung lembap yang di
 
 Inilah bagian yang paling sering disalahpahami. Rumus tadi menghitung biaya, sedangkan harga jual ditentukan juga oleh banyaknya telur dan banyaknya pembeli.
 
-Tahun 2026 memberi contoh yang gamblang. Jagung naik, tetapi harga telur di kandang justru jatuh sampai [Rp17.100 pada Juni](https://www.cnnindonesia.com/ekonomi/20261007135700-92-1412656/peternak-telur-menjerit-kandang-banyak-kosong-gara-gara-harga-anjlok). Kementerian Pertanian [memperkirakan produksi 7,3 juta ton](https://katadata.co.id/berita/industri/6a046a57bbe03/peternak-ayam-was-was-investasi-cina-rp-1-4-triliun-masuk-saat-harga-telur-jatuh), jauh melebihi kebutuhan. Ketika telur berlebih, pembeli tidak peduli berapa harga jagungnya, dan peternak menanggung selisihnya.
+Tahun 2026 memberi contoh yang gamblang. Jagung naik, tetapi harga telur di kandang Blitar justru jatuh sampai [Rp17.100 pada Juni](https://www.cnnindonesia.com/ekonomi/20261007135700-92-1412656/peternak-telur-menjerit-kandang-banyak-kosong-gara-gara-harga-anjlok). Kementerian Pertanian [memperkirakan produksi 7,3 juta ton](https://katadata.co.id/berita/industri/6a046a57bbe03/peternak-ayam-was-was-investasi-cina-rp-1-4-triliun-masuk-saat-harga-telur-jatuh), jauh melebihi kebutuhan. Ketika telur berlebih, pembeli tidak peduli berapa harga jagungnya, dan peternak menanggung selisihnya.
 
 Pengaruh jagung biasanya datang lewat jalan memutar. Biaya naik, peternak merugi, sebagian mengurangi ayam, telur berkurang berbulan-bulan kemudian, dan barulah harga naik. Kenaikan itu bisa muncul ketika jagung sudah murah lagi. Orang yang hanya melihat hari itu akan heran.
 

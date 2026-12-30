@@ -39,8 +39,8 @@ Masih ada sempitnya jalur. Tempat potong, truk, dan pekerja harus menangani juml
 
 ```jadwal
 judul: Dari bibit sampai opor
-catatan: Gambaran umum ayam potong yang dipelihara sekitar lima minggu.
-kolom: H-6 mg, H-5 mg, H-4 mg, H-3 mg, H-2 mg, H-1 mg, Lebaran, H+1 mg, H+2 mg
+catatan: Gambaran umum ayam potong yang dipelihara sekitar lima minggu. "mg" berarti minggu, dan Hari H adalah Lebaran.
+kolom: H-6 mg, H-5 mg, H-4 mg, H-3 mg, H-2 mg, H-1 mg, Hari H, H+1 mg, H+2 mg
 - Bibit masuk kandang | 1 | 2 | Jumlah ayam Lebaran ditentukan di sini
 - Pembesaran | 2 | 6 | Tidak bisa dipercepat banyak
 - Permintaan memuncak | 6 | 7 | Hampir semua dapur bersamaan
@@ -77,7 +77,7 @@ Kalau permintaannya selalu naik, dari mana pengecualian seperti Mei 2022 atau Me
 
 Kemungkinan pertama, pasokan sudah disiapkan lebih banyak. Karena semua orang tahu Lebaran akan ramai, peternak menambah bibit. Kalau terlalu banyak yang menambah, kenaikannya bisa hilang sebelum hari raya. Pola yang diketahui semua orang cenderung mengubah dirinya sendiri.
 
-Kemungkinan kedua, cara menghitungnya. Lebaran berpindah sekitar sebelas hari lebih awal setiap tahun. Kalau jatuh pada tanggal 2 suatu bulan, seperti Mei 2022, sebagian besar kenaikan tercatat pada bulan sebelumnya, dan bulan Lebaran sendiri bisa tampak turun. Ini dugaan saya terhadap catatan 2022, dan data bulanan April tahun itu perlu dilihat untuk memastikannya.
+Kemungkinan kedua, cara menghitungnya. Lebaran berpindah sekitar sebelas hari lebih awal setiap tahun. Kalau jatuh pada tanggal 2 suatu bulan, seperti Mei 2022, sebagian besar kenaikan tercatat pada bulan sebelumnya, dan bulan Lebaran sendiri bisa tampak turun. Ini dugaan kami terhadap catatan 2022, dan data bulanan April tahun itu perlu dilihat untuk memastikannya.
 
 Kemungkinan ketiga, keadaan lain sedang lebih kuat: harga pakan, daya beli, atau kelebihan ayam yang sudah berlangsung lama.
 

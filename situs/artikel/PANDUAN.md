@@ -33,9 +33,9 @@ Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok su
   - `obrolan`: `- siapa | ucapan` (contoh kalimat, tidak boleh seolah kutipan nyata)
   - `nota`: `- label | jumlah`, awali label dengan `= ` untuk baris hasil (hitungan)
   - `angka`: `- angka besar | keterangan`, paling banyak 3
-  - `garis`: `- waktu | angka | tulisan` (boleh `| tonjol`), 3 sampai 12 titik berurutan waktu
+  - `garis`: `- waktu | angka | tulisan` (boleh `| tonjol`), 3 sampai 12 titik berurutan waktu; jangan menonjolkan titik tepat sebelum titik terakhir karena labelnya bertumpuk di hp
   - `lingkar`: `- label | angka | tulisan`, paling banyak 3 bagian, kepala boleh `tengah: tulisan pendek`
-  - `jadwal`: kepala wajib `kolom: Jan, Feb, ...` (3 sampai 12), `- kegiatan | nomor kolom awal | nomor kolom akhir | tulisan` (nomor mulai dari 1, bukan nama kolomnya)
+  - `jadwal`: kepala wajib `kolom: Jan, Feb, ...` (3 sampai 12), `- kegiatan | nomor kolom awal | nomor kolom akhir | tulisan` (nomor mulai dari 1, bukan nama kolomnya; nama kolom paling panjang 5 huruf per kata)
   - `hitung`: `- ikon | berapa | dari | keterangan`
   - `komposisi`: `- label | angka | tulisan`, paling banyak 3 bagian
   - `rentang`: `- label | dari | sampai | tulisan`, kepala boleh `acuan: angka | tulisan`
@@ -68,7 +68,7 @@ Tidak semua artikel tentang kesulitan. Artikel **Tips** langsung memberi trik ya
 ## Gaya
 - Tanpa tanda pisah panjang. Hindari pola "bukan X, melainkan Y" yang berulang, "di era", "tidak hanya ... tetapi juga" yang berulang, kalimat semboyan, dan daftar tiga serangkai yang dipaksakan.
 - Variasikan pembuka, susunan, dan jenis visual antar artikel. Jangan memakai kerangka yang sama.
-- Rupiah: Rp15.000. Desimal pakai koma. Sapaan: Anda.
+- Rupiah: Rp15.000. Desimal pakai koma. Sapaan: Anda. Penulis menyebut diri "kami".
 
 ## Periksa
 Baca ulang tulisan Anda sekali: apakah logikanya benar, hitungannya cocok, dan enak dibaca? `node skrip/periksa-artikel.mjs <divisi> <kode> ...` dari `situs/` tersedia bila pemeriksaan format diperlukan.

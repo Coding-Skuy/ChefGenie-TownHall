@@ -12,7 +12,7 @@ Pukul setengah enam sore, sepulang kerja, belum makan sejak siang. Anda masuk mi
 
 Penelitiannya memang ada. Yang paling sering dikutip terbit pada 2013 di jurnal kedokteran ternama, lalu diberitakan ke mana-mana. Lima tahun kemudian jurnal itu menariknya. Kabar penarikannya tidak menyebar secepat nasihatnya.
 
-Jadi, apakah lapar benar-benar membuat belanjaan membengkak? Saya menelusuri beberapa penelitian yang bisa dibuka. Jawabannya lebih menarik daripada "ya".
+Jadi, apakah lapar benar-benar membuat belanjaan membengkak? Kami menelusuri beberapa penelitian yang bisa dibuka. Jawabannya lebih menarik daripada "ya".
 
 ## Penelitian yang menjadi sumber nasihat
 
@@ -49,19 +49,19 @@ catatan: Rata-rata per orang. Sumber: Xu, Schwarz, dan Wyer, PNAS, 2015. Percoba
 
 Mereka juga mencegat pembeli yang keluar dari toko serba ada. Yang mengaku lebih lapar cenderung membeli lebih banyak barang dan mengeluarkan lebih banyak uang, hampir semuanya bukan makanan. Dugaan penulisnya, rasa lapar mengaktifkan dorongan "mendapatkan sesuatu" secara umum.
 
-Menarik, tetapi jangan terburu-buru. Pesertanya puluhan orang per percobaan, kebanyakan mahasiswa di Amerika Utara. Bagian di toko hanya menghubungkan rasa lapar dengan belanja, dan tidak bisa memastikan sebabnya. Saya juga tidak menemukan percobaan ulang oleh kelompok lain selama menyiapkan tulisan ini.
+Menarik, tetapi jangan terburu-buru. Pesertanya puluhan orang per percobaan, kebanyakan mahasiswa di Amerika Utara. Bagian di toko hanya menghubungkan rasa lapar dengan belanja, dan tidak bisa memastikan sebabnya. Kami juga tidak menemukan percobaan ulang oleh kelompok lain selama menyiapkan tulisan ini.
 
 ## Mungkin pengaruhnya tidak sama untuk semua orang
 
 Tim dari Universitas Maastricht [melakukan percobaan](https://europepmc.org/article/MED/19546869) yang terbit pada 2009. Sembilan puluh empat mahasiswa belanja di supermarket virtual. Peneliti juga mengukur seberapa mudah mereka menahan dorongan sesaat.
 
-Peserta yang impulsif membeli kalori paling banyak, terutama dari camilan, tetapi hanya ketika lapar. Dengan kata lain, lapar dan sifat impulsif bekerja bersama. Pada peserta yang lebih mudah menahan diri, pola itu tidak muncul sekuat itu. Untuk penelitian ini dan penelitian 1996 tadi, saya hanya bisa membaca abstraknya.
+Peserta yang impulsif membeli kalori paling banyak, terutama dari camilan, tetapi hanya ketika lapar. Dengan kata lain, lapar dan sifat impulsif bekerja bersama. Pada peserta yang lebih mudah menahan diri, pola itu tidak muncul sekuat itu. Untuk penelitian ini dan penelitian 1996 tadi, kami hanya bisa membaca abstraknya.
 
 Bila ini benar, dua orang bisa bertengkar tentang nasihat yang sama dan keduanya jujur. Yang satu memang pulang membawa keripik setiap kali lapar. Yang lain tidak pernah mengalaminya.
 
 ## Penelitian terbaru: struk 323 orang
 
-Pada 2026, Sait Durğun dan dua rekannya menerbitkan penelitian di Journal of Retailing and Consumer Services. Mereka memeriksa struk 323 pembeli berisi 3.819 barang, dan meminta pembeli menilai rasa laparnya dari 0 sampai 10 segera setelah belanja. [Abstraknya](https://avesis.uludag.edu.tr/yayin/e27ec9a6-aae0-4243-a81d-9e8bf3d48ea7/dont-shop-hungry-a-receipt-based-field-study-of-hunger-shopping-purpose-and-unplanned-purchasing) menyebut tidak ada pengaruh lapar yang berarti pada keseluruhan keranjang.
+Pada 2026, Sait Durğun dan dua rekannya menerbitkan penelitian di Journal of Retailing and Consumer Services. Mereka memeriksa struk 323 pembeli berisi 3.819 barang, dan meminta pembeli menilai rasa laparnya dari 0 sampai 10 segera setelah belanja. [Abstraknya](https://avesis.uludag.edu.tr/yayin/e27ec9a6-aae0-4243-a81d-9e8bf3d48ea7/dont-shop-hungry-a-receipt-based-field-study-of-hunger-shopping-purpose-and-unplanned-purchasing) menyebut tidak ada pengaruh lapar yang berarti pada keseluruhan keranjang. Ketika dipisah menurut umur, lapar hanya berkaitan dengan pembelian tak terencana pada pembeli yang lebih muda.
 
 Ada satu pengecualian: camilan dan permen. Menurut [siaran pers](https://www.prnewswire.com/news-releases/breda-university-its-not-hunger-but-why-youre-shopping-that-drives-unplanned-purchases-302901085.html) Universitas Breda di Belanda, setiap kenaikan satu angka rasa lapar berkaitan dengan peluang 9 persen lebih tinggi untuk membeli camilan yang tidak direncanakan.
 
@@ -75,7 +75,7 @@ catatan: Sumber: siaran pers Breda University of Applied Sciences, Oktober 2026.
 - 9% | kenaikan peluang beli camilan tiap naik satu angka lapar
 ```
 
-Penelitian ini pun punya batas. Rasa lapar ditanyakan setelah belanja, dan orang bisa salah menilai perasaannya sendiri. Saya membaca abstrak dan siaran persnya, bukan makalah lengkapnya.
+Penelitian ini pun punya batas. Rasa lapar ditanyakan setelah belanja, dan orang bisa salah menilai perasaannya sendiri. Kami membaca abstrak dan siaran persnya, bukan makalah lengkapnya.
 
 ## Mengapa hasilnya bisa berbeda-beda?
 
@@ -95,7 +95,7 @@ judul: Yang sering dikatakan dan yang bisa dipertanggungjawabkan
 - "Yang penting perut kenyang" | Dalam penelitian 2026, alasan datang ke toko jauh lebih menentukan.
 ```
 
-Tidak satu pun penelitian di atas dilakukan di Indonesia. Tidak ada yang meneliti belanja di gerobak sayur, pasar pagi, atau warung yang barangnya diambilkan penjual. Di warung seperti itu Anda harus menyebut nama barangnya, dan rak tidak ikut membujuk. Mungkin pengaruhnya berbeda, tetapi saya tidak punya bukti untuk memastikannya.
+Tidak satu pun penelitian di atas dilakukan di Indonesia. Tidak ada yang meneliti belanja di gerobak sayur, pasar pagi, atau warung yang barangnya diambilkan penjual. Di warung seperti itu Anda harus menyebut nama barangnya, dan rak tidak ikut membujuk. Mungkin pengaruhnya berbeda, tetapi kami tidak punya bukti untuk memastikannya.
 
 ## Nasihat yang masih layak dipakai
 

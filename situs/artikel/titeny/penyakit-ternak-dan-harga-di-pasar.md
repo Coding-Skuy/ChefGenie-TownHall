@@ -46,7 +46,7 @@ Di Pacitan, pertengahan Januari 2025, daging juga [tetap sekitar Rp120.000](http
 
 Penjelasannya mungkin begini. Pedagang daging butuh sapi yang jelas sehat dan bersurat. Sapi seperti itu tidak ikut murah, malah lebih dicari. Biaya pemeriksaan dan perjalanan bertambah ketika lalu lintas ternak diperketat. Lapak yang pembelinya sedikit tetap membayar sewa. Dan sebagian pedagang menyimpan selisihnya.
 
-Saya menyebutnya "mungkin" karena laporan-laporan itu mencatat harga tanpa membuka catatan biaya pedagang. Yang pasti, sapi murah di desa yang wabah tidak otomatis tiba sebagai daging murah di kota.
+Kami menyebutnya "mungkin" karena laporan-laporan itu mencatat harga tanpa membuka catatan biaya pedagang. Yang pasti, sapi murah di desa yang wabah tidak otomatis tiba sebagai daging murah di kota.
 
 ```alur
 judul: Dari kabar wabah sampai harga pasar

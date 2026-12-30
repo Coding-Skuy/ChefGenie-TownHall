@@ -129,7 +129,7 @@ Desa yang telurnya berlebih malah bisa memakai perbedaan itu. Sebelum mengurangi
 
 Kesalahan ketiga, bereaksi berlebihan. Kalau semua orang yang membaca tanda ini berhenti menebar bibit pada bulan yang sama, kekurangan telur menyusul. Kurangi secukupnya. Menahan seperempat tebaran lebih mudah diperbaiki daripada mengosongkan kandang.
 
-Tanda-tanda ini pun bukan alat ukur yang pasti. Saya menyusunnya dari cara kerja kandang dan dari urutan kejadian 2026, dan belum ada pengujian yang menunjukkan berapa sering tandanya benar. Perlakukan sebagai alasan untuk bertanya lebih awal.
+Tanda-tanda ini pun bukan alat ukur yang pasti. Kami menyusunnya dari cara kerja kandang dan dari urutan kejadian 2026, dan belum ada pengujian yang menunjukkan berapa sering tandanya benar. Perlakukan sebagai alasan untuk bertanya lebih awal.
 
 ## Mulai malam ini
 

@@ -97,7 +97,7 @@ catatan: Kerbau: rata-rata 26 Januari sampai 26 Februari. Sapi: rata-rata 11 Des
 
 Mengapa barang yang dirancang murah bisa jauh di atas acuannya? Salah satu penjelasannya adalah jumlah dan jalurnya. Tahun ini 100.000 ton kerbau India [diserahkan kepada badan usaha milik negara](https://www.merdeka.com/uang/read/8074086/appdi-tegaskan-peran-swasta-dalam-stabilisasi-harga-daging-minta-evaluasi-kuota-impor), sedangkan 105 perusahaan swasta berbagi 30.000 ton daging beku.
 
-Pemerintah beralasan pasar lebih mudah dikendalikan kalau barangnya dipegang negara. Pengusaha memperingatkan risiko pemusatan pada sedikit tangan. Saya tidak menemukan bukti terbuka yang cukup untuk memutuskan siapa yang benar. Yang bisa dilihat hanya hasilnya: pembeli belum menikmati harga Rp80.000 itu.
+Pemerintah beralasan pasar lebih mudah dikendalikan kalau barangnya dipegang negara. Pengusaha memperingatkan risiko pemusatan pada sedikit tangan. Kami tidak menemukan bukti terbuka yang cukup untuk memutuskan siapa yang benar. Yang bisa dilihat hanya hasilnya: pembeli belum menikmati harga Rp80.000 itu.
 
 Penjelasan lain datang dari penjual. Kalau daging sapi segar Rp140.000, kerbau beku yang dijual Rp110.000 sudah tampak murah. Harga barang pengganti sering mengikuti harga barang utamanya, terlebih kalau pembeli tidak diberi tahu bahwa yang ada di lapak itu kerbau beku. Anda berhak bertanya, dan penjual yang jujur akan menjawab.
 
