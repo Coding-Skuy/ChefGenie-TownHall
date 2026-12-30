@@ -18,9 +18,9 @@ Mari susun angka yang tersebar di berbagai berita. Sumbernya tidak sama. Ada pan
 
 ```garis
 judul: Harga telur di tingkat peternak, 2026
-catatan: Rupiah per kilogram. Mei rata-rata nasional menurut pemberitaan, Juni harga terendah menurut peternak, Juli sampai Desember panel Bapanas kecuali Oktober yang memakai nilai tengah keterangan peternak.
+catatan: Rupiah per kilogram. Mei rata-rata nasional menurut pemberitaan, Juni harga terendah di kandang Blitar menurut peternak, Juli sampai Desember panel Bapanas kecuali Oktober yang memakai nilai tengah keterangan peternak.
 - Mei | 24500 | Rp24.500
-- Juni | 17100 | Rp17.100, terendah | tonjol
+- Juni | 17100 | Rp17.100, Blitar | tonjol
 - 14 Juli | 22644 | Rp22.644
 - 4 Agustus | 23237 | Rp23.237
 - 19 Agustus | 22978 | Rp22.978
@@ -30,7 +30,7 @@ catatan: Rupiah per kilogram. Mei rata-rata nasional menurut pemberitaan, Juni h
 
 Angkanya bisa Anda telusuri: [Mei](https://katadata.co.id/berita/industri/6a046a57bbe03/peternak-ayam-was-was-investasi-cina-rp-1-4-triliun-masuk-saat-harga-telur-jatuh), [Juni dan Oktober](https://www.cnnindonesia.com/ekonomi/20261007135700-92-1412656/peternak-telur-menjerit-kandang-banyak-kosong-gara-gara-harga-anjlok), [Juli](https://www.metrotvnews.com/read/bmRCYGwm-bapanas-harga-ayam-dan-telur-pulih-berkat-mbg-beroperasi-lagi), [awal Agustus](https://cnnindonesia.com/ekonomi/20260804112609-92-1388363/bapanas-soroti-harga-telur-di-peternak-anjlok-12-persen-di-bawah-acuan), [19 Agustus](https://katadata.co.id/berita/industri/6a87e6c81ed2f/harga-telur-anjlok-bapanas-siapkan-tambahan-jagung-pakan-murah-150-ribu-ton), dan [awal Desember](https://koran-jakarta.com/2026-12-06/swasembada-pangan-tak-jamin-harga-murah-bapanas-soroti-permainan-distributor).
 
-Tidak satu pun titik menyentuh Rp26.500. Yang paling dekat, pada Mei, masih kurang Rp2.000. Yang paling jauh kurang Rp9.400, atau 35 persen di bawah acuan.
+Tidak satu pun titik menyentuh Rp26.500. Yang paling dekat, pada Mei, masih kurang Rp2.000. Yang paling jauh, di kandang Blitar pada Juni, kurang Rp9.400, atau 35 persen di bawah acuan. Angka itu dari satu daerah, jadi rata-rata nasional pada bulan yang sama mungkin lebih tinggi.
 
 Rata-rata nasional juga menutupi perbedaan wilayah. Pada 14 Juli, harga peternak di Sulawesi Utara Rp28.200, di atas acuan. Yang tertekan terutama daerah yang telurnya melimpah.
 
@@ -77,7 +77,7 @@ Pemerintah tidak diam. Beberapa langkah sepanjang tahun bisa dibaca sebagai perc
 
 Pada Juli, Kementerian Pertanian menetapkan [harga minimum telur Rp24.000](https://katadata.co.id/berita/industri/6a4c78dbcc94a/kementan-tetapkan-harga-minimum-ayam-hidup-dan-telur-di-tingkat-peternak) mulai tanggal 15. Perwakilan peternak mengingatkan bahwa hasilnya bergantung pada kepatuhan. Sebulan kemudian rata-rata nasional Rp22.978.
 
-Pada 13 Agustus, Menteri Pertanian mengumumkan [petunjuk teknis yang mewajibkan dapur program makan gratis](https://www.suara.com/news/2026/08/13/183624/resmi-mentan-amran-teken-juknis-sppg-wajib-beli-telur-rp26500kg-dari-peternak) membeli telur peternak seharga Rp26.500. Inilah keran yang sesungguhnya, sebab ada pembeli yang diperintahkan membayar harga acuan. Tetapi pada Oktober peternak masih mengeluhkan Rp19.000 sampai Rp20.000. Saya tidak menemukan data terbuka tentang berapa banyak telur yang benar-benar dibeli dengan harga itu.
+Pada 13 Agustus, Menteri Pertanian mengumumkan [petunjuk teknis yang mewajibkan dapur program makan gratis](https://www.suara.com/news/2026/08/13/183624/resmi-mentan-amran-teken-juknis-sppg-wajib-beli-telur-rp26500kg-dari-peternak) membeli telur peternak seharga Rp26.500. Inilah keran yang sesungguhnya, sebab ada pembeli yang diperintahkan membayar harga acuan. Tetapi pada Oktober peternak masih mengeluhkan Rp19.000 sampai Rp20.000. Kami tidak menemukan data terbuka tentang berapa banyak telur yang benar-benar dibeli dengan harga itu.
 
 Dari sisi biaya, jagung murah disalurkan lewat Bulog, Rp5.000 per kilogram di gudang dan paling tinggi Rp5.500 di peternak. Sampai 18 Agustus [terealisasi 120,31 ribu ton](https://katadata.co.id/berita/industri/6a87e6c81ed2f/harga-telur-anjlok-bapanas-siapkan-tambahan-jagung-pakan-murah-150-ribu-ton), hampir separuh sasaran. Langkah ini meringankan rugi, walaupun tidak mengangkat harga jual.
 

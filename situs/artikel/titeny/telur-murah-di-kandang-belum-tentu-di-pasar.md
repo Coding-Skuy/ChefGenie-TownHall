@@ -93,7 +93,7 @@ Pengurus Pinsar, perhimpunan peternak unggas, [menjelaskan pada 26 Oktober](http
 
 Pertanyaan ini tetap perlu dibuka. Pemerintah sendiri mencurigainya. Awal Desember 2026, Bapanas [menduga ada permainan di tingkat perantara](https://koran-jakarta.com/2026-12-06/swasembada-pangan-tak-jamin-harga-murah-bapanas-soroti-permainan-distributor) ketika produksi cukup, harga peternak rendah, dan harga konsumen tidak ikut turun. Saat itu harga peternak Rp23.983.
 
-Dugaan dari pejabat patut didengar, tetapi ia tetap dugaan sampai ada bukti. Bukti yang meyakinkan akan berupa biaya nyata di tiap tangan, bukan hanya dua harga di dua ujung. Saya tidak menemukan rincian seperti itu secara terbuka untuk tahun 2026, sehingga tulisan ini tidak bisa menyatakan siapa yang mengambil terlalu banyak.
+Dugaan dari pejabat patut didengar, tetapi ia tetap dugaan sampai ada bukti. Bukti yang meyakinkan akan berupa biaya nyata di tiap tangan, bukan hanya dua harga di dua ujung. Kami tidak menemukan rincian seperti itu secara terbuka untuk tahun 2026, sehingga tulisan ini tidak bisa menyatakan siapa yang mengambil terlalu banyak.
 
 Ada pula kerancuan yang memperkeruh suasana. Pada 12 Oktober, [satu berita Republika](https://ekonomi.republika.co.id/berita/tmsdsy502/mentan-harga-telur-di-peternak-rp20-ribu-tapi-di-konsumen-sampai-rp40-ribu) memakai judul tentang telur seharga Rp20 ribu di peternak dan Rp40 ribu di konsumen. Di badan beritanya, angka itu disebut untuk ayam. Padahal rata-rata konsumen telur pada bulan-bulan sekitarnya ada di kisaran Rp28.000 sampai Rp30.000. Selisih yang dua kali lipat lebih besar bisa lahir hanya dari tertukarnya barang.
 

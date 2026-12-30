@@ -82,7 +82,7 @@ judul: Apakah promo beli dua membuat makanan terbuang?
 - circle-help | Mungkin ya | Swedia, terbit 2025; Mentimun, 121 jawaban; Selisihnya ada tetapi belum pasti
 ```
 
-Semua penelitian itu dilakukan di negara yang dapur, kulkas, dan cara belanjanya berbeda dengan kita. Saya tidak menemukan penelitian serupa dari Indonesia untuk tulisan ini. Pelajaran yang masih bisa diambil cukup sederhana: labelnya sendiri tidak menentukan. Apa yang dilakukan pada bungkus kedua setelah sampai di rumah, itulah yang membedakan.
+Semua penelitian itu dilakukan di negara yang dapur, kulkas, dan cara belanjanya berbeda dengan kita. Kami tidak menemukan penelitian serupa dari Indonesia untuk tulisan ini. Pelajaran yang masih bisa diambil cukup sederhana: labelnya sendiri tidak menentukan. Apa yang dilakukan pada bungkus kedua setelah sampai di rumah, itulah yang membedakan.
 
 ## Mencoba rumusnya pada tiga barang
 

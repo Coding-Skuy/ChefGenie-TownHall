@@ -101,7 +101,7 @@ catatan: Rupiah per kilogram. Jarak antartitik tidak sama. Sumber: Harian Jogja,
 - Awal Des 2025 | 35000 | Rp35.000
 - Turun pertama | 19000 | Rp19.000
 - Turun kedua | 15000 | Rp15.000
-- Libur Tahun Baru | 9500 | Rp9.500 | tonjol
+- Libur Tahun Baru | 9500 | Rp9.500
 - Awal Jan 2026 | 11500 | Rp11.500
 ```
 

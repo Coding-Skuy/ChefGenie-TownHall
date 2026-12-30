@@ -28,7 +28,7 @@ catatan: Baris tiga kali seminggu dari simulasi Bapanas 2025. Dua baris lain dih
 
 Empat atau lima persen terdengar kecil. Untuk telur, angka itu cukup berarti. Orang tidak mudah menambah atau mengurangi makan telur, sehingga perubahan pasokan beberapa persen saja bisa menggerakkan harga lebih besar dari persentasenya. Jadi program ini mampu memengaruhi harga. Yang harus diperiksa adalah kapan, di mana, dan bersama apa.
 
-Satu catatan lagi. Angka itu belum tentu tambahan bersih. Anak yang makan telur di sekolah mungkin tidak makan telur di rumah pada hari itu. Berapa banyak yang saling menggantikan, saya tidak menemukan datanya.
+Satu catatan lagi. Angka itu belum tentu tambahan bersih. Anak yang makan telur di sekolah mungkin tidak makan telur di rumah pada hari itu. Berapa banyak yang saling menggantikan, kami tidak menemukan datanya.
 
 ## Dari sisi satu dapur
 
@@ -66,7 +66,7 @@ Pertengahan 2026 menjadi ujian yang menarik. Sekolah libur, dan [dapur program b
 
 Pada pertengahan Juli, sekolah masuk lagi. Harga telur di peternak [naik dari Rp22.495 menjadi Rp22.644](https://www.metrotvnews.com/read/bmRCYGwm-bapanas-harga-ayam-dan-telur-pulih-berkat-mbg-beroperasi-lagi). Bapanas mengaitkannya dengan dapur yang kembali menyala. Tetapi kenaikannya hanya 0,66 persen, dan ada hal lain yang terjadi bersamaan. Bulan Suro baru lewat. Peternak [menyebut pengaruh Suro besar](https://finance.detik.com/berita-ekonomi-bisnis/d-8573971/harga-telur-ayam-di-peternak-mulai-pulih-ini-penyebabnya), karena banyak keluarga di Jawa menunda hajatan pada bulan itu.
 
-Tiga perubahan dalam minggu yang sama tidak bisa dipisahkan hanya dengan melihat harganya. Untuk memisahkannya, kita perlu daerah yang hanya mengalami salah satunya, misalnya wilayah yang tidak mengenal pantangan Suro tetapi punya banyak dapur program. Saya belum menemukan perbandingan seperti itu.
+Tiga perubahan dalam minggu yang sama tidak bisa dipisahkan hanya dengan melihat harganya. Untuk memisahkannya, kita perlu daerah yang hanya mengalami salah satunya, misalnya wilayah yang tidak mengenal pantangan Suro tetapi punya banyak dapur program. Kami belum menemukan perbandingan seperti itu.
 
 ## Babak keempat: program dijadikan penyangga
 
@@ -74,7 +74,7 @@ Setelah harga jatuh, arah berpikirnya berbalik. Program yang semula menjadi pemb
 
 Pada Mei, Menteri Koordinator Bidang Pangan [meminta telur dimasak dua kali seminggu](https://katadata.co.id/amp/berita/industri/6a03e79dd632c/zulhas-minta-bgn-borong-telur-peternak-untuk-mbg-dongkrak-harga-yang-anjlok). Pada Juni, [kesepakatan di Jawa Timur](https://finance.detik.com/berita-ekonomi-bisnis/d-8522633/menu-telur-program-mbg-minimal-3-kali-seminggu-imbas-harga-anjlok) menetapkan paling sedikit tiga kali, dengan harga mulai Rp24.000 dan dinaikkan bertahap. Pada 13 Agustus, dapur program [diwajibkan membeli dari peternak seharga Rp26.500](https://www.suara.com/news/2026/08/13/183624/resmi-mentan-amran-teken-juknis-sppg-wajib-beli-telur-rp26500kg-dari-peternak).
 
-Hasilnya? Pada Oktober, telur di peternak masih [Rp19.000 sampai Rp20.000](https://www.cnnindonesia.com/ekonomi/20261007135700-92-1412656/peternak-telur-menjerit-kandang-banyak-kosong-gara-gara-harga-anjlok) menurut keterangan mereka. Akhir bulan itu Menteri Pertanian mengatakan penambahan serapan sudah diminta, [tetapi produksinya melimpah](https://finance.detik.com/berita-ekonomi-bisnis/d-8726963/harga-telur-ayam-bikin-bingung-peternak-jual-murah-konsumen-bayar-mahal). Berapa ton yang dibeli dapur program setiap bulan tidak saya temukan dalam sumber terbuka. Tanpa angka itu, kita tidak bisa menilai apakah aturannya kurang kuat atau kurang dijalankan.
+Hasilnya? Pada Oktober, telur di peternak masih [Rp19.000 sampai Rp20.000](https://www.cnnindonesia.com/ekonomi/20261007135700-92-1412656/peternak-telur-menjerit-kandang-banyak-kosong-gara-gara-harga-anjlok) menurut keterangan mereka. Akhir bulan itu Menteri Pertanian mengatakan penambahan serapan sudah diminta, [tetapi produksinya melimpah](https://finance.detik.com/berita-ekonomi-bisnis/d-8726963/harga-telur-ayam-bikin-bingung-peternak-jual-murah-konsumen-bayar-mahal). Berapa ton yang dibeli dapur program setiap bulan tidak kami temukan dalam sumber terbuka. Tanpa angka itu, kita tidak bisa menilai apakah aturannya kurang kuat atau kurang dijalankan.
 
 ```ubah
 judul: Harapan dan keadaan pada 2026
