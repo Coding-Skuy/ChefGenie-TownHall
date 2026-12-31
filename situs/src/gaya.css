@@ -205,7 +205,7 @@ summary::-webkit-details-marker { display: none; }
 .v-peraga iframe.utuh { height: calc(56.25cqi + 108px); }
 .peraga-ket { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px 24px; margin: 0; padding: 14px 22px 20px; border-top: 1px solid var(--border-subtle); }
 .peraga-ket div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
-.prosa .peraga-ket dt { margin: 0; font: 700 16px/1.45 var(--font-body); color: var(--accent); } .prosa .peraga-ket dd { margin: 0; }
+.prosa .peraga-ket dt { margin: 0; font: 700 16px/1.45 var(--font-body); color: var(--cg-forest); } .prosa .peraga-ket dd { margin: 0; }
 .prosa .v-peraga .visual-catatan { margin: 0; padding: 0 22px 20px; }
 .sorotan .wadah { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px; align-items: center; }
 .sorotan .kepala-bagian { margin: 0 0 20px; text-align: left; } .sorotan .kepala-bagian .label { justify-content: flex-start; } .sorotan .kepala-bagian .label::before { display: none; }
