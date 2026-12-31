@@ -131,7 +131,7 @@ akhir: Tidak tahu bagaimana atau berapa lama mencairnya? Buang.
 - Dicairkan di kulkas, belum lewat 1 sampai 2 hari? | Boleh dibekukan lagi, tetapi mutunya turun
 ```
 
-Aturan ini berasal dari Penn State dan Illinois Extension. Boleh bukan berarti baik untuk rasa. Setiap putaran beku dan cair membuang sari daging. Dengan bungkus yang ukurannya pas, pertanyaan ini jarang muncul.
+Aturan ini berasal dari Penn State dan Illinois Extension. Bila kulkas Anda tidak pernah diukur suhunya, pakai batas yang lebih ketat dari Inggris, yaitu [24 jam setelah daging cair](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Boleh bukan berarti baik untuk rasa. Setiap putaran beku dan cair membuang sari daging. Dengan bungkus yang ukurannya pas, pertanyaan ini jarang muncul.
 
 ## Yang sering terlewat
 
