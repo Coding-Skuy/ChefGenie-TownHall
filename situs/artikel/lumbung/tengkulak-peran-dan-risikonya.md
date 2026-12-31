@@ -6,13 +6,14 @@ tanggal: 2026-12-31
 ilustrasi: desa | pedagang, karung, koin
 kode: L82
 urut: 55
+konfirmasi: lembaga bantuan hukum setempat dan penyuluh pertanian
 ---
 
 Di Desa Tuksari, lereng Sindoro, seorang petani tembakau meminjam uang yang sebenarnya tidak terlalu ia butuhkan. Jumlahnya paling banyak satu juta rupiah. Tujuannya supaya tembakaunya diambil saat panen.
 
 Cerita itu dicatat dua peneliti Universitas Negeri Semarang dalam [kajian yang terbit April 2024](https://journal.unnes.ac.id/journals/solidarity/article/view/7901/580). Ia merusak gambaran sederhana yang biasa kita pakai. Kalau tengkulak hanya pemeras, mengapa orang sengaja mengikatkan diri? Kalau ia hanya penolong, mengapa bantuan itu dibayar begitu mahal?
 
-Kami tidak akan memilih salah satu julukan. Yang lebih berguna adalah memisahkan pekerjaannya satu demi satu, melihat siapa menanggung apa, lalu menghitung harganya.
+Kami tidak akan memilih salah satu julukan. Yang lebih berguna adalah memisahkan pekerjaannya satu demi satu, melihat siapa menanggung apa, lalu menghitung harganya. Tulisan ini belum diperiksa ahli.
 
 ## Satu orang, beberapa pekerjaan
 
