@@ -108,7 +108,7 @@ Pemerintah sendiri tampaknya memilih jalan jaringan. Sebanyak 35 persen pasokan 
 
 ## Apakah batas harga sia-sia?
 
-Setelah membaca empat sebab tadi, orang mudah menyimpulkan bahwa HET hanya hiasan. Data tidak mendukung kesimpulan sejauh itu.
+Setelah membaca lima sebab tadi, orang mudah menyimpulkan bahwa HET hanya hiasan. Data tidak mendukung kesimpulan sejauh itu.
 
 Selisih antara Minyakita dan minyak kemasan biasa sekitar Rp6.000 per liter. Tanpa program dan batasnya, selisih itu mungkin lebih kecil. Beberapa provinsi memang berada di atau dekat batas. Batas yang tercetak juga memberi pembeli bahan untuk bertanya, sesuatu yang tidak dipunyai pembeli cabai.
 

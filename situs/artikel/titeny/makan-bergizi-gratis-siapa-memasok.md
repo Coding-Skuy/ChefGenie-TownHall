@@ -105,7 +105,7 @@ Berapa besar masing-masing, kami tidak menemukan angkanya. Karena itu kalimat "M
 
 ## Yang belum terjawab
 
-Dari bahan yang bisa kami buka, ada tiga lubang besar.
+Dari bahan yang bisa kami buka, ada empat lubang besar.
 
 ```centang
 judul: Data yang akan memperjelas gambarnya
