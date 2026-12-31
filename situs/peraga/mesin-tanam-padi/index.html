@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Peraga mesin tanam padi v1</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="../pemutar.css">
+<style>
+@font-face { font-family: Barlow; font-weight: 400; src: url(barlow-latin-400-normal.woff2) format('woff2') }
+@font-face { font-family: Barlow; font-weight: 600; src: url(barlow-latin-600-normal.woff2) format('woff2') }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; src: url(barlow-condensed-latin-700-normal.woff2) format('woff2') }
+:root { --sans: Barlow, system-ui, sans-serif; --display: 'Barlow Condensed', Barlow, system-ui, sans-serif }
+</style>
+</head>
+<body>
+<div id="bingkai"><div id="stage"></div></div>
+<div id="kendali"><button type="button" id="main" aria-label="Putar"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="putar" d="M8 5v14l11-7z"/><path class="henti" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button><b id="nama"></b><input type="range" id="waktu" min="0" max="1000" value="0" aria-label="Posisi peraga"></div>
+<div id="pilihan" role="group" aria-label="Pilih adegan"></div>
+<script src="../pemutar.js"></script>
+<script src="shared.js"></script>
+<script type="module" src="scene-sawah.js"></script>
+<script type="module" src="scene-lambat.js"></script>
+<script type="module" src="scene-pematang.js"></script>
+<script type="module" src="scene-cetak.js"></script>
+<script type="module" src="scene-rakit.js"></script>
+<script type="module" src="scene-roda.js"></script>
+<script type="module" src="scene-lengan.js"></script>
+<script type="module" src="scene-ambil.js"></script>
+<script type="module" src="scene-melaju.js"></script>
+<script type="module" src="scene-jarak.js"></script>
+<script type="module" src="scene-bongkar.js"></script>
+<script type="module">
+mulaiPeraga([
+  { id: 'sawah', nama: 'Pagi di sawah', dur: 8, fokus: [840, 390, 960] },
+  { id: 'lambat', nama: 'Tanam tangan', dur: 9, fokus: [0, 500, 1020] },
+  { id: 'pematang', nama: 'Pematang sempit', dur: 9, fokus: [250, 380, 1200] },
+  { id: 'cetak', nama: 'Gambar kerja', dur: 10, fokus: [230, 200, 1560] },
+  { id: 'rakit', nama: 'Lima modul', dur: 16, fokus: [180, 215, 1560] },
+  { id: 'roda', nama: 'Tenaga dari roda', dur: 9, fokus: [60, 110, 1700] },
+  { id: 'lengan', nama: 'Lengan penanam', dur: 14, fokus: [300, 200, 1250] },
+  { id: 'ambil', nama: 'Ambil dan tancap', dur: 10, fokus: [180, 40, 1300] },
+  { id: 'melaju', nama: 'Di petak', dur: 14, fokus: [560, 300, 1200] },
+  { id: 'jarak', nama: 'Jarak tanam', dur: 8, fokus: [40, 250, 1160] },
+  { id: 'bongkar', nama: 'Dibongkar lagi', dur: 8, fokus: [150, 200, 1560] },
+])
+</script>
+</body>
+</html>

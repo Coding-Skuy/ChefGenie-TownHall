@@ -39,6 +39,25 @@ export function BagianArtikel({ d, kecuali }) {
   )
 }
 
+/** Artikel yang ditonjolkan di beranda divisi. Kepala artikel `sorot: nama-peraga | adegan` menampilkan peraganya langsung. */
+export function Sorotan({ d }) {
+  const a = semua.find((x) => x.sorot && pemilik(x) === d)
+  if (!a) return null
+  const [peraga, adegan] = a.sorot.split('|').map((x) => x.trim())
+  return (
+    <section className="sorotan" id="sorotan" aria-labelledby="j-sorotan">
+      <div className="wadah">
+        <div className="sorotan-teks">
+          <KepalaBagian id="j-sorotan" label="Sorotan prototipe" judul={a.judul} />
+          <p>{a.ringkas}</p>
+          <Tombol href={tautan(a, d)}>Baca dan lihat cara kerjanya</Tombol>
+        </div>
+        <div className="sorotan-gambar"><iframe src={`./peraga/${peraga}/?adegan=${adegan}`} title={`Peraga bergerak: ${a.judul}`} loading="lazy" /></div>
+      </div>
+    </section>
+  )
+}
+
 const menu = [['./artikel/', 'Artikel'], ['#perjalanan', 'Ekosistem']]
 const ajakan = (d) => ['#ajakan', d === induk ? 'Ikut Membangun' : 'Beri Masukan']
 const Penutup = ({ d }) => <BagianAjakan d={d} judul={d === induk ? 'Bergabung dengan Ekosistem ChefGenie' : d.ajakan[0]} teks={d === induk ? 'Mari bersama membangun masa depan pangan Indonesia yang lebih baik.' : d.ajakan[1]} />

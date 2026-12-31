@@ -199,6 +199,18 @@ summary::-webkit-details-marker { display: none; }
 .visual figcaption { margin-bottom: 18px; font: 650 19px/1.35 var(--font-heading); color: var(--cg-deep); }
 .visual b { color: var(--cg-deep); font-weight: 650; }
 .visual svg { width: 1em; height: 1em; flex: none; }
+.v-peraga { container-type: inline-size; padding: 0; overflow: hidden; }
+.v-peraga figcaption { margin: 0; padding: 20px 22px 14px; }
+.v-peraga iframe, .sorotan iframe { display: block; width: 100%; height: calc(56.25cqi + 52px); border: 0; }
+.v-peraga iframe.utuh { height: calc(56.25cqi + 108px); }
+.peraga-ket { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px 24px; margin: 0; padding: 14px 22px 20px; border-top: 1px solid var(--border-subtle); }
+.peraga-ket div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
+.prosa .peraga-ket dt { margin: 0; font: 700 16px/1.45 var(--font-body); color: var(--accent); } .prosa .peraga-ket dd { margin: 0; }
+.prosa .v-peraga .visual-catatan { margin: 0; padding: 0 22px 20px; }
+.sorotan .wadah { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 56px; align-items: center; }
+.sorotan .kepala-bagian { margin: 0 0 20px; text-align: left; } .sorotan .kepala-bagian .label { justify-content: flex-start; } .sorotan .kepala-bagian .label::before { display: none; }
+.sorotan-teks > p { max-width: 46ch; margin-bottom: 20px; font-size: 18px; }
+.sorotan-gambar { container-type: inline-size; overflow: hidden; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--surface-card); }
 .visual-catatan { margin-top: 18px; font-size: 14px; color: var(--text-muted); }
 .baris { display: grid; grid-template-columns: minmax(min-content, 1fr) minmax(0, auto); align-items: end; gap: 5px 16px; }
 .baris + .baris { margin-top: 15px; }

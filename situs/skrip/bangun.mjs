@@ -45,6 +45,10 @@ for (const slug of ['chefgenie', ...Object.keys(divisi)]) {
     mkdirSync(`${tuju}/artikel/${a.id}`, { recursive: true })
     writeFileSync(`${tuju}/artikel/${a.id}/index.html`, halaman(kerangka, d, { id: a.id, dasar: '../../', judul: a.judul, ringkas: `${a.konfirmasi ? 'Perlu dikonfirmasi ahli. ' : ''}${a.ringkas}`, jalur: `artikel/${a.id}/`, jenis: 'article', gambar: `artikel-${a.id}`, isi: a.html }))
   }
+  // Peraga bergerak hanya ikut ke situs yang memakainya.
+  for (const nama of new Set(artikel.flatMap((a) => [...a.html.matchAll(/src="peraga\/([a-z0-9-]+)\//g)].map((m) => m[1])))) {
+    for (const f of ['pemutar.js', 'pemutar.css', nama]) cpSync(`peraga/${f}`, `${tuju}/peraga/${f}`, { recursive: true })
+  }
   // Halaman daftar /artikel/. Situs induk memuat artikel semua divisi.
   const daftar = slug === 'chefgenie' ? [...artikel, ...Object.keys(divisi).flatMap((k) => bacaArtikel(k))].sort(urutan) : artikel
   if (daftar.length) {

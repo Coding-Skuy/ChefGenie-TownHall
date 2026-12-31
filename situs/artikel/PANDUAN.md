@@ -42,6 +42,7 @@ Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok su
   - `batang`: `- label | angka | tulisan` (boleh `| tonjol`)
   - `alur`: `- ikon | langkah | keterangan`, kepala boleh `putar: tulisan`
   - `banding`: `- ikon | judul | isi; isi; isi`
+  - `peraga`: gambar bergerak dari folder `situs/peraga/`. Kepala `peraga: nama-folder`, boleh `adegan: id`, `- tanda | keterangan`
   Tiap blok wajib punya `judul: ...`, boleh `catatan: ...`. Ikon: nama lucide yang ada di `situs/node_modules/lucide-static/icons/`.
   Contoh:
   ```batang

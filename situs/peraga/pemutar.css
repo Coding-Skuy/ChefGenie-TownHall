@@ -1,0 +1,15 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #fffcf5; color: #17201c; font: 600 14px/1.3 var(--sans) }
+#bingkai { position: relative; overflow: hidden; width: 100%; aspect-ratio: 16 / 9; background: #efeae2; cursor: pointer }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; font-weight: 400 }
+.adegan { position: absolute; inset: 0; overflow: hidden; font-size: 16px } .adegan[hidden] { display: none }
+.sempit .words { visibility: hidden !important }
+.sempit .tag { font-size: 0; padding: 6px 16px; border-width: 5px } .sempit .tag b { margin: 0; font-size: 76px }
+#kendali { display: flex; align-items: center; gap: 10px; height: 52px; padding: 0 12px 0 4px }
+#kendali b { flex: none } #waktu { flex: 1; min-width: 0; height: 44px; accent-color: #0f7a5f }
+#main { width: 44px; height: 44px; flex: none; border: 0; background: none; color: #0f7a5f; cursor: pointer; padding: 9px } #main svg { fill: currentColor; display: block }
+.jeda .henti, body:not(.jeda) .putar { display: none }
+#pilihan { display: none; gap: 8px; padding: 0 12px 12px; overflow-x: auto } .utuh #pilihan { display: flex }
+#pilihan button { flex: none; min-height: 44px; padding: 0 16px; border: 1.5px solid #c9d8d1; border-radius: 999px; background: #fff; color: #17201c; font: inherit; cursor: pointer }
+#pilihan button[aria-current=true] { background: #0f7a5f; border-color: #0f7a5f; color: #fff }
+:focus-visible { outline: 3px solid #c2410c; outline-offset: -3px }

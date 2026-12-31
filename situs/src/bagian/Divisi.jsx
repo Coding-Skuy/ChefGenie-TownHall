@@ -1,6 +1,6 @@
 import { divisi, dokumen } from '../divisi.js'
 import { BagianAjakan, Footer, Ikon, KepalaBagian, Lencana, Navbar, Tautan, Tombol } from '../komponen/dasar.jsx'
-import { adaArtikel, BagianArtikel } from './Artikel.jsx'
+import { adaArtikel, BagianArtikel, Sorotan } from './Artikel.jsx'
 import PerjalananPangan from './PerjalananPangan.jsx'
 import Arah from './Arah.jsx'
 import Purwarupa from './Purwarupa.jsx'
@@ -41,6 +41,7 @@ export default function Divisi({ slug }) {
         </section>
 
         <Purwarupa slug={slug} />
+        <Sorotan d={d} />
 
         <section className="pengguna" aria-labelledby="j-pengguna">
           <div className="wadah">

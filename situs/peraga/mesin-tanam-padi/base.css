@@ -1,0 +1,15 @@
+#stage { --ground:#efeae2; --main:#0f7a5f; --second:#17201c; --accent:#c2410c; color:var(--second); font-family:var(--sans, system-ui, sans-serif) }
+.ground { position:absolute; inset:0; background:var(--ground) }
+.words { position:absolute; margin:0; display:flex; flex-direction:column; gap:20px } .words > * { margin:0 }
+.line { font-family:var(--display, var(--sans, system-ui, sans-serif)); font-size:120px; line-height:1.0; font-weight:700 } .sub { font-size:40px; line-height:1.25 }
+#stage { --soil:#c9a77c; --steel:#8a9690; --sky:color-mix(in srgb, var(--ground) 88%, var(--main)); --haze:color-mix(in srgb, var(--ground) 70%, var(--main)); --hill:color-mix(in srgb, var(--main) 32%, var(--ground)); --hill2:color-mix(in srgb, var(--main) 55%, var(--ground)); --water:color-mix(in srgb, var(--main) 14%, var(--ground)); --shine:color-mix(in srgb, var(--ground) 80%, var(--accent)); --mud:color-mix(in srgb, var(--soil) 55%, var(--second)); --mudlight:color-mix(in srgb, var(--soil) 70%, var(--ground)); --leaf:color-mix(in srgb, var(--main) 85%, var(--ground)); --leaf2:color-mix(in srgb, var(--main) 60%, var(--accent)); --palm:color-mix(in srgb, var(--main) 45%, var(--second)); --shade:color-mix(in srgb, var(--second) 18%, transparent); --gridline:color-mix(in srgb, var(--main) 16%, transparent) }
+.art { position:absolute; inset:0; width:100%; height:100%; overflow:visible }
+.air { position:absolute; inset:0; background:linear-gradient(var(--sky), var(--ground) 70%) }
+.glow { position:absolute; border-radius:50%; background:radial-gradient(closest-side, color-mix(in srgb, var(--shine) 80%, transparent), transparent) }
+.edge { position:absolute; inset:0; background:radial-gradient(100% 90% at 50% 45%, transparent 60%, color-mix(in srgb, var(--second) 22%, transparent)) }
+.calm { position:absolute; background:color-mix(in srgb, var(--ground) 90%, transparent); border-radius:20px; padding:36px 44px }
+.paper { position:absolute; inset:0; background-color:var(--ground); background-image:linear-gradient(var(--gridline) 2px, transparent 2px), linear-gradient(90deg, var(--gridline) 2px, transparent 2px); background-size:80px 80px }
+.tag { position:absolute; font-size:32px; font-weight:600; line-height:1.2; background:var(--ground); color:var(--second); border:3px solid var(--second); border-radius:12px; padding:10px 18px; white-space:normal; max-width:520px }
+.tag b { color:var(--accent); font-family:var(--display, var(--sans, system-ui, sans-serif)); font-size:40px; margin-right:12px }
+.dimtxt { color:var(--accent); font-weight:600 }
+.num { font-variant-numeric:tabular-nums }
