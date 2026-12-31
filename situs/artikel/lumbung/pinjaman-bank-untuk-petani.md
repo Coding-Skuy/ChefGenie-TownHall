@@ -71,6 +71,8 @@ catatan: Angka contoh dengan hitungan sederhana. Hitungan bank bisa sedikit berb
 
 Bunga Rp200.000 tampak ringan. Bagian beratnya adalah Rp8.000.000 yang harus ada pada satu hari. Uang itu harus keluar dari hasil panen sebelum utang warung dan biaya sekolah sempat mengambil tempatnya.
 
+Kami memakai 6 persen supaya hitungannya hati-hati, sama dengan tabel BNI tadi. Bila pinjaman ini masuk Super Mikro dengan bunga 3 persen, bunganya hanya sekitar Rp100.000. Tanyakan jenis mana yang berlaku untuk Anda.
+
 Cicilan bulanan punya masalah kebalikannya. Pada bulan pertama, tanaman baru setinggi mata kaki, tetapi Rp860.664 sudah harus dibayar. Petani yang juga memelihara ayam petelur atau berjualan sayur setiap minggu mungkin sanggup. Yang hanya mengandalkan padi kemungkinan akan membayar cicilan dari pinjaman lain.
 
 ## Berapa yang sebaiknya diminta?

@@ -21,7 +21,7 @@ Boyolali memberi gambaran yang menarik. Pada April 2026, pemilik satu perusahaan
 
 Angka itu datang dari satu narasumber, jadi pakailah sebagai petunjuk. Yang jelas, susu segar tidak bisa menunggu. Pada harga berapa peternak menjualnya? [Sebuah skripsi Politeknik Negeri Jember](https://sipora.polije.ac.id/57889/2/BAB%201.pdf) mencatat Rp7.000 sampai Rp7.600 per liter pada 2025, dan Rp10.000 sampai Rp15.000 bila dijual langsung kepada pembeli. Kami belum menemukan angka tahun 2026 yang bisa dibuka.
 
-Selisih itulah yang membuat yoghurt terlihat menjanjikan. Namun, perhatikan bahwa menjual susu yang sudah dipasteurisasi kepada tetangga pun menaikkan harga, tanpa perlu starter, gelas berlogo, dan inkubator.
+Selisih itulah yang membuat yoghurt terlihat menjanjikan. Namun, perhatikan bahwa menjual susu yang sudah dipasteurisasi kepada tetangga pun menaikkan harga, tanpa perlu starter, gelas berlogo, dan inkubator. Jalan ini pun tetap memerlukan suhu yang diukur, pendinginan, dan izin yang harus ditanyakan lebih dulu, seperti dijelaskan di bawah.
 
 ## Dua pagar yang keduanya harus berdiri
 

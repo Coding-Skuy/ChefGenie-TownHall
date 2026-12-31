@@ -47,9 +47,9 @@ Bagaimana kalau tidak sanggup? Ada peserta yang [seluruh iurannya ditanggung pem
 
 ### Kalau pernah menunggak
 
-Banyak pedagang berhenti membayar pada bulan sepi, lalu takut kembali karena mengira dendanya menumpuk. Keterangan yang dimuat Metro TV pada 7 Oktober 2026 menyebut keterlambatan iuran tidak didenda. Denda pelayanan berlaku bila Anda dirawat inap dalam 45 hari setelah kartu aktif kembali, sebesar 5 persen dari biaya awal rawat inap dikalikan jumlah bulan menunggak, paling banyak 12 bulan dan Rp30 juta.
+Banyak pedagang berhenti membayar pada bulan sepi, lalu takut kembali karena mengira dendanya menumpuk. Keterangan yang dimuat Metro TV pada 7 Oktober 2026 menyebut keterlambatan iuran tidak didenda. Yang ada adalah denda pelayanan. Menurut [Pasal 128 Perpres 117/2026](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-presiden-117-tahun-2026), denda itu berlaku bila Anda dirawat inap dalam 45 hari setelah kartu aktif kembali. Besarnya 5 persen dari perkiraan biaya paket rawat inap untuk setiap bulan menunggak, paling banyak 12 bulan dan paling tinggi Rp20 juta.
 
-Tunggakannya sendiri tetap harus dilunasi. Tanyakan kemungkinan mencicil kepada petugas sebelum Anda sakit. Mengaktifkan kartu dari ruang gawat darurat adalah waktu yang paling mahal untuk melakukannya.
+Tunggakannya sendiri tetap harus dilunasi, paling banyak untuk 24 bulan. Tanyakan kemungkinan mencicil kepada petugas sebelum Anda sakit. Mengaktifkan kartu dari ruang gawat darurat adalah waktu yang paling mahal untuk melakukannya.
 
 ## BPJS Ketenagakerjaan: kecil iurannya, sering tidak diketahui
 
