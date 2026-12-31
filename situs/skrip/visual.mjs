@@ -75,6 +75,12 @@ const jenis = {
   tanda: (b) => `<div class="tanda">${b.map(([s, label, ket]) => { const i = { aman: 'circle-check', waspada: 'triangle-alert', bahaya: 'octagon-x' }[s]; if (!i) throw new Error(`Tanda tidak dikenal: ${s}`); return `<div class="${s}">${ikon(i)}<span><b>${aman(label)}</b><small>${aman(ket)}</small></span></div>` }).join('')}</div>`,
   // - siapa | ucapan. Orang pertama di kiri, yang lain di kanan.
   obrolan: (b) => `<div class="obrolan">${b.map(([siapa, ucap]) => `<p${siapa === b[0][0] ? '' : ' class="kanan"'}><small>${aman(siapa)}</small>${aman(ucap)}</p>`).join('')}</div>`,
+  // Peraga bergerak dari folder peraga/. Kepala "peraga: nama-folder", boleh "adegan: id". - tanda | keterangan, dibaca di bawah gambarnya.
+  peraga(b, k) {
+    if (!/^[a-z0-9-]+$/.test(k.peraga ?? '') || !existsSync(new URL(`../peraga/${k.peraga}/index.html`, import.meta.url))) throw new Error(`Peraga tidak dikenal: ${k.peraga}`)
+    if (k.adegan && !readFileSync(new URL(`../peraga/${k.peraga}/index.html`, import.meta.url), 'utf8').includes(`id: '${k.adegan}'`)) throw new Error(`Adegan tidak dikenal: ${k.adegan}`)
+    return `<iframe${k.adegan ? '' : ' class="utuh"'} src="peraga/${k.peraga}/${k.adegan ? `?adegan=${k.adegan}` : ''}" title="Peraga bergerak: ${aman(k.judul).replace(/"/g, '&quot;')}" loading="lazy"></iframe><dl class="peraga-ket">${b.map(([x, ket]) => `<div><dt>${aman(x)}</dt><dd>${aman(ket)}</dd></div>`).join('')}</dl>`
+  },
   // - ikon | berapa | dari | keterangan
   hitung: (b) => b.map(([i, n, dari, ket]) => `<div class="deret" aria-hidden="true">${Array.from({ length: angka(dari) }, (_, x) => `<span${x < angka(n) ? ' class="isi"' : ''}>${ikon(i)}</span>`).join('')}</div><p class="deret-ket">${aman(ket)}</p>`).join(''),
 }
@@ -93,6 +99,6 @@ export const penggambar = {
       else k[g.slice(0, g.indexOf(':')).trim()] = g.slice(g.indexOf(':') + 1).trim()
     }
     if (!k.judul || !b.length) throw new Error(`Visual ${lang} belum punya judul atau isi`)
-    return `<figure class="visual v-${lang}"><figcaption>${aman(k.judul)}</figcaption>${jenis[lang](b, k)}${k.catatan ? `<p class="visual-catatan">${aman(k.catatan)}</p>` : ''}${tombol('gambar ini')}</figure>\n`
+    return `<figure class="visual v-${lang}"><figcaption>${aman(k.judul)}</figcaption>${jenis[lang](b, k)}${k.catatan ? `<p class="visual-catatan">${aman(k.catatan)}</p>` : ''}${lang === 'peraga' ? '' : tombol('gambar ini')}</figure>\n`
   },
 }

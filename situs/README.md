@@ -118,3 +118,7 @@ Setelah mengubahnya, jalankan `node skrip/gambar-bagikan.cjs`, lalu `npm run bui
 ## Artikel yang perlu dikonfirmasi ahli
 
 Tambahkan `konfirmasi: <siapa yang tepat ditanya>` di kepala artikel, misalnya `konfirmasi: dokter hewan atau petugas dinas peternakan`. Tandanya muncul di kartu, awal artikel, gambar pratinjau tautan, serta teks, gambar, dan video dari studio posting. Setelah ahli memeriksa, hapus baris itu dan kalimat "belum diperiksa ahli" di isinya, lalu jalankan ulang `node skrip/gambar-bagikan.cjs`.
+
+## Peraga bergerak
+
+Folder `peraga/<nama>/` berisi gambar yang dihitung dari detik ke-t dan diputar oleh `peraga/pemutar.js`. Di artikel, tulis blok `peraga` (lihat `artikel/PANDUAN.md`). Kepala artikel `sorot: <nama> | <adegan>` menampilkannya di beranda divisi. Di layar sempit, tulisan filmnya disembunyikan dan daerah `fokus` tiap adegan diperbesar. Adegan `mesin-tanam-padi` disalin dari film "Mesin Tanam Padi v1"; perubahan di film tidak ikut otomatis.
