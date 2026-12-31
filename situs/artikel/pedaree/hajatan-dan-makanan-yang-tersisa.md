@@ -43,7 +43,7 @@ Ketika orang berkata "makanannya banyak terbuang", yang dimaksud bisa berbeda-be
 judul: Empat jenis sisa setelah hajatan
 - aman | Bahan mentah yang belum dimasak | Kembalikan ke kulkas, bagi, atau pakai besok
 - aman | Masakan di panci, belum disajikan, suhunya terjaga | Segera bungkus dan bagikan, catat jam matangnya
-- waspada | Hidangan di meja prasmanan | Lihat jamnya, hanya untuk segera dimakan bila belum terlalu lama
+- waspada | Hidangan di meja prasmanan | Lihat jamnya, hanya untuk segera dimakan bila belum dua jam, atau satu jam bila panas
 - bahaya | Sisa di piring tamu | Jangan dikumpulkan untuk orang lain, pisahkan untuk kompos atau pembuangan
 ```
 
@@ -100,6 +100,8 @@ Baris terakhir paling mudah dikerjakan. Makanan yang tetap di dapur dengan panas
 Banyak hajatan menyelesaikan persoalan dengan berkat. Nasi, lauk, dan kue dibawa pulang. Kebiasaan ini bisa mencegah sampah, asal kotaknya tidak disiapkan terlalu pagi.
 
 Batas waktunya perlu dihormati. [Pedoman pembagian makanan dari Pusat Keamanan Pangan Hong Kong](https://www.cfs.gov.hk/english/programme/programme_haccp/files/Food_Safety_Guidelines_for_Food_Recovery_e.pdf) menyarankan makanan panas dijaga di atas 60 derajat Celsius. Makanan berisiko yang berada antara 4 dan 60 derajat selama empat jam atau lebih harus dibuang. Jadi kotak yang diisi pukul enam pagi dan baru dimakan pukul satu siang sudah melewati batas itu.
+
+Empat jam itu garis terluar untuk pembagian yang jamnya dicatat. Untuk dapur keluarga tanpa termometer, pegangan yang lebih aman adalah [paling lama dua jam di suhu ruang](https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer), atau satu jam bila udaranya di atas 32 derajat, seperti di bawah tenda pada siang hari. Hidangan yang sudah lewat batas itu jangan dibagikan.
 
 Hitung mundur dari waktu tamu pulang. Kalau tenaga membungkusnya kurang, isi kotak dengan makanan kering, kue tahan simpan, dan buah utuh. Lauk basahnya disajikan di tempat.
 
