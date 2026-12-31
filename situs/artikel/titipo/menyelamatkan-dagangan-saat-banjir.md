@@ -65,7 +65,7 @@ Buat daftarnya hari ini dengan berjalan mengelilingi warung. Tempelkan di pintu.
 2. Barang kering yang menyerap air: tepung, gula, mi, beras kemasan kecil.
 3. Karung besar, bila waktu dan tenaga masih ada.
 
-Botol kecap dan minuman boleh terakhir. Sebagian mungkin tetap harus dibuang kalau terendam, tetapi kerugian per angkatannya biasanya lebih kecil.
+Botol kecap dan minuman boleh terakhir, karena kerugian per angkatannya biasanya lebih kecil. Kalau sempat terendam, botol bertutup ulir atau tekan harus dibuang, walaupun segelnya tampak utuh.
 
 Untuk pedagang keliling, daftar yang sama lebih pendek. Timbangan, kotak uang, buku, dan kotak pendingin naik ke tempat tinggi. Sayur daun yang belum terjual ditinggalkan paling akhir. Nilainya turun sendiri besok pagi.
 
@@ -100,7 +100,7 @@ Masuklah dengan sepatu bot dan sarung tangan karet. Tutup luka dengan plester ke
 
 ## Mana yang masih boleh dijual?
 
-Bagian ini berat, karena jawabannya sering "tidak". CDC [menganjurkan membuang](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) makanan yang mungkin tersentuh air banjir, makanan dalam kemasan yang tidak kedap air, dan makanan dalam kotak karton. Makanan yang berbahaya bisa tetap terlihat dan berbau biasa.
+Bagian ini berat, karena jawabannya sering "tidak". CDC [menganjurkan membuang](https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html) makanan yang mungkin tersentuh air banjir, makanan dalam kemasan yang tidak kedap air, dan makanan dalam kotak karton. Wadah bertutup ulir, tekan, atau putar juga termasuk, jadi botol kecap, sirup, dan minuman yang terendam ikut dibuang. Makanan yang berbahaya bisa tetap terlihat dan berbau biasa.
 
 ```putuskan
 judul: Memilah satu barang setelah banjir
@@ -125,7 +125,7 @@ Hubungi agen lebih awal. Kalimatnya bisa pendek: "Gudang saya terendam, stok yan
 
 Kepada pelanggan, katakan yang sebenarnya. "Yang saya jual ini datang pagi tadi. Yang terkena banjir sudah dibuang." Setelah banjir, kalimat itu mungkin lebih menenangkan daripada potongan harga.
 
-Bangkai barang dagangan jangan ditumpuk di tempat yang bisa diambil orang. Sobek kemasannya sebelum dibuang, supaya tidak ada yang mengira masih bisa dimakan.
+Barang yang rusak jangan ditumpuk di tempat yang bisa diambil orang. Sobek kemasannya sebelum dibuang, supaya tidak ada yang mengira masih bisa dimakan.
 
 Beri diri Anda waktu juga. Setelah malam tanpa tidur, orang mudah salah memilah dan mudah terluka. Kalau tetangga menawarkan bantuan, serahkan pekerjaan yang jelas, misalnya menyikat rak atau mengangkut lumpur, dan simpan keputusan membuang untuk Anda sendiri ketika kepala sudah jernih.
 

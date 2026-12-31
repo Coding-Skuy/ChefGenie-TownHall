@@ -46,7 +46,7 @@ judul: Dari mangkuk kembali sampai pesanan pertama
 
 **Langkah kelima, tawarkan dengan lengkap.** "Bu, kalau mau pesan bilang ya" adalah undangan yang mudah dilupakan. Bandingkan dengan: "Jumat saya masak ayam suwir kemangi, cuma sepuluh wadah. Rp22.000, diantar pukul lima." Orang tahu apa yang harus dijawab.
 
-**Langkah keenam, batasi.** Sepuluh wadah bisa dikerjakan dengan alat yang ada. Kalau ternyata wadahnya bocor atau nasinya terlalu lembek, yang perlu dimintai maaf hanya sepuluh orang, dan semuanya Anda kenal.
+**Langkah keenam, batasi.** Sepuluh wadah bisa dikerjakan dengan alat yang ada. Kalau ternyata wadahnya bocor atau ayamnya terlalu berair, yang perlu dimintai maaf hanya sepuluh orang, dan semuanya Anda kenal.
 
 **Langkah ketujuh, tanyakan satu hal.** Pertanyaan "enak tidak?" akan dijawab enak. Tanyakan apa yang ingin diubah, lalu diam sebentar. Jawaban yang datang setelah jeda biasanya yang berharga.
 
@@ -104,9 +104,23 @@ judul: Kamis malam, sudah siapkah?
 - Jam matang dihitung mundur dari jam antar | Supaya makanan tidak lama menunggu
 ```
 
-Baris terakhir menyangkut kesehatan orang, jadi beri perhatian lebih. Badan pengawas makanan Amerika Serikat menyarankan makanan yang mudah rusak [tidak dibiarkan di suhu ruang lebih dari dua jam, atau satu jam bila udaranya di atas 90 °F](https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets), kira-kira 32 °C. Untuk antar pukul lima, ayamnya jangan matang sejak siang. Tulis di tutupnya: "Matang pukul 16.15. Makan malam ini juga."
+Baris terakhir menyangkut kesehatan orang, jadi beri perhatian lebih. Badan pengawas makanan Amerika Serikat menyarankan makanan yang mudah rusak [tidak dibiarkan di suhu ruang lebih dari dua jam, atau satu jam bila udaranya di atas 90 °F](https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets), kira-kira 32 °C. Untuk antar pukul lima, ayamnya jangan matang sejak siang. Tulis di tutupnya: "Matang pukul 16.15. Makan sebelum pukul 18.15." Pada sore di atas 32 °C, batasnya menjadi pukul 17.15, sehingga masaklah lebih dekat lagi ke jam antar.
 
 Tulisan ini belum diperiksa ahli. Tanyakan cara menyimpan masakan Anda kepada petugas kesehatan lingkungan di puskesmas. Bila pesanan mulai rutin, tanyakan juga kepada dinas yang mengurus usaha kecil di kabupaten atau kota Anda, izin apa yang diperlukan. Jawabannya berbeda antara makanan siap santap dan makanan kemasan yang tahan lama, sehingga lebih baik bertanya daripada menebak dari unggahan orang.
+
+## Kalau hari antarnya berantakan
+
+Anggap saja ada satu hal yang meleset. Dengan sepuluh wadah, hampir semuanya bisa diselesaikan lewat satu pesan yang dikirim cepat.
+
+**Terlambat.** Kabari sebelum jam yang dijanjikan, dan sebutkan jam yang baru. "Ayamnya baru matang, saya sampai pukul 17.30" lebih menenangkan daripada "sebentar lagi, Bu".
+
+**Kurang satu wadah.** Beri tahu orangnya sebelum ia menunggu di pagar. Kembalikan uangnya hari itu juga, lalu tawarkan tempat pertama pada pesanan berikutnya. Jangan mengurangi isi sembilan wadah lain untuk mengisi yang kesepuluh, karena sembilan orang akan merasakannya.
+
+**Rasanya meleset.** Cicipi sebelum mengemas, ketika masih bisa ditolong. Kalau baru ketahuan sesudahnya, akui lebih dulu: "Hari ini agak keasinan. Yang berikutnya saya timbang lagi garamnya." Tetangga yang diberi tahu biasanya memaafkan. Tetangga yang menemukannya sendiri hanya diam.
+
+**Orangnya tidak ada di rumah.** Tanyakan saat mencatat pesanan, "Kalau Ibu keluar, dititip ke siapa?" Makanan yang digantung di pagar tidak punya penjaga, dan jam matangnya terus berjalan.
+
+Bagaimana dengan bayaran? Terima saat mengantar, atau sebelum belanja bila jumlahnya besar. Kalau ada yang berkata "nanti ya, Bu", jawab dengan hari: "Besok pagi saya mampir, boleh?" Tulis di buku. Utang Rp22.000 jarang membuat orang miskin, tetapi bisa membuat dua tetangga saling menghindar di jalan.
 
 ## Kalau tidak ada yang memesan
 
@@ -117,6 +131,8 @@ Pertama, waktunya. Tanggal 27 dan tanggal 3 adalah dua dunia yang berbeda bagi o
 Kedua, ukurannya. Satu wadah untuk dua orang mungkin tanggung bagi keluarga berisi lima. Tanyakan, "Kalau untuk serumah, enaknya berapa isinya?"
 
 Ketiga, masakannya. Ada masakan yang dipuji karena jarang dimakan, dan jarang dimakan karena memang tidak dicari. Lihat catatan permintaan ulang Anda, lalu tawarkan nomor dua.
+
+Selagi menunggu, masaklah sekali lagi untuk rumah dan ajak satu orang yang jujur mencicipi. Pilih yang biasa mengomentari terlalu manis atau kurang matang. Beri ia dua mangkuk dengan sedikit perbedaan, misalnya kemangi masuk lebih awal dan kemangi masuk belakangan, lalu tanya mana yang dihabiskan. Memilih di antara dua mangkuk jauh lebih mudah daripada menilai satu.
 
 Yang belum perlu diperiksa adalah logo.
 

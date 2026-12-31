@@ -54,7 +54,7 @@ Air matang paling sering kotor kembali setelah selesai direbus. Penyebabnya gayu
 
 Gas habis dan kayunya basah. Pilihannya tinggal air kemasan, air dari petugas, atau tablet penjernih.
 
-Tablet disinfektan mudah dibawa, tetapi kekuatannya berbeda-beda. Pakai takaran dan waktu tunggu yang tertulis pada kemasannya, dengan air yang sudah dijernihkan. Kementerian Kesehatan pada 2014 menyebut contoh satu tablet 8,5 miligram untuk 20 liter air bersih, ditunggu 30 menit. Jangan memakai angka itu untuk merek lain.
+Tablet disinfektan mudah dibawa, tetapi kekuatannya berbeda-beda. Pakai takaran dan waktu tunggu yang tertulis pada kemasannya, dengan air yang sudah dijernihkan. Kami tidak menuliskan takarannya, karena satu tablet ada yang dibuat untuk satu liter dan ada yang untuk 20 liter. Kalau label dan petunjuk petugas tidak sama, tanyakan dulu sebelum airnya diminum.
 
 Tentang kaporit dan pemutih pakaian, kami tidak menuliskan takarannya. Kadarnya berbeda antarproduk, sebagian mengandung pewangi, dan salah takar berbahaya. Minta petugas puskesmas atau posko yang mengerjakannya. Disinfektan berbahan klorin juga tidak menghilangkan solar dan pestisida.
 

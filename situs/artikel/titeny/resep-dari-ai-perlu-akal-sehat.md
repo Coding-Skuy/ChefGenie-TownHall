@@ -25,7 +25,7 @@ Namun pelajarannya tidak basi. Program tersebut tidak "tahu" bahwa bahan pembers
 
 ## Seberapa mirip dengan resep manusia?
 
-Kabar baiknya, resep AI sering masuk akal. Peneliti Universitas Negeri California di Fullerton membandingkan resep buatan sebuah model AI dengan resep dari situs masak besar dan kumpulan resep sebuah rumah sakit. Makalahnya menguji satu model dari beberapa tahun lalu. Bahan-bahannya [cocok 67 sampai 88 persen, dan langkahnya 64 sampai 86 persen](https://par.nsf.gov/servlets/purl/10647110).
+Kabar baiknya, resep AI sering masuk akal. Peneliti Universitas Negeri California di Fullerton membandingkan resep buatan sebuah model AI dengan resep dari situs masak besar dan kumpulan resep sebuah rumah sakit. Yang diuji adalah GPT-4, model yang lebih tua daripada yang umum dipakai sekarang. Bahan-bahannya [cocok 67 sampai 88 persen, dan langkahnya 64 sampai 86 persen](https://par.nsf.gov/servlets/purl/10647110).
 
 Untuk resep khusus penderita diabetes, kecocokan bahannya jauh lebih beragam: 26 sampai 83 persen. Tidak cocok belum tentu salah, sebab satu masakan punya banyak versi. Namun rentang selebar itu memberi peringatan. Semakin khusus kebutuhan kesehatan yang diminta, semakin sulit menebak mutu jawabannya.
 

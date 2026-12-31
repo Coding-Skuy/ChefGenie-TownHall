@@ -119,7 +119,7 @@ Membuang sepanci gulai di depan orang yang memasaknya sejak subuh terasa kejam. 
 
 Sepakati kalimatnya. "Yang keluar pukul sepuluh kita tarik pukul sebelas, diganti yang baru dari dapur." Dengan begitu yang ditarik adalah jamnya, bukan masakan Bu Haji. Porsi yang ditarik juga sedikit, sebab wadahnya kecil.
 
-Hormati pula para juru masak dengan memberi mereka waktu tidur. Orang yang sudah berdiri sejak pukul satu dini hari mudah lupa mencuci tangan. Yang sedang diare, muntah, atau mempunyai luka bernanah di tangan sebaiknya mengerjakan hal lain, misalnya menerima tamu. Sediakan sabun dan air mengalir di dekat kompor, bukan hanya di kamar mandi.
+Hormati pula para juru masak dengan memberi mereka waktu tidur. Orang yang sudah berdiri sejak pukul satu dini hari mudah lupa mencuci tangan. Yang sedang diare atau muntah beristirahat di rumah sampai 48 jam setelah gejala terakhir. Yang mempunyai luka bernanah di tangan tidak menyentuh makanan, tetapi boleh membantu mencatat. Sediakan sabun dan air mengalir di dekat kompor, bukan hanya di kamar mandi.
 
 Kalau setelah acara ada beberapa orang yang muntah atau diare, beri tahu puskesmas dan simpan contoh makanannya. Bayi, ibu hamil, dan orang lanjut usia perlu diperiksa lebih awal. Menutup-nutupi karena malu hanya membuat pertolongan datang terlambat.
 

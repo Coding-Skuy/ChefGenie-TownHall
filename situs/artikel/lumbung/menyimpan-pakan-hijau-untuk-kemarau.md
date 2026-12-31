@@ -19,9 +19,9 @@ Tulisan ini belum diperiksa ahli. Pakan yang rusak dapat membuat ternak sakit be
 
 Banyak orang membuat silase sampai capek, lalu mengetahui bahwa hasilnya habis dalam dua minggu. Mulailah dari kebutuhan.
 
-Ambil angka contoh. Tiga kambing masing-masing makan empat kilogram hijauan segar sehari. Untuk 90 hari kering, kebutuhannya 1.080 kilogram. Kalau separuhnya masih bisa dicari di kebun, Anda perlu menyimpan 540 kilogram. Tambahkan cadangan 15 persen untuk bagian yang rusak, jadi 621 kilogram. Dengan kantong yang muat 30 kilogram, itu sekitar 21 kantong.
+Ambil angka contoh. Tiga kambing masing-masing makan empat kilogram hijauan segar sehari. Untuk 90 hari kering, kebutuhannya 1.080 kilogram. Kalau separuhnya masih bisa dicari di kebun, Anda perlu menyimpan 540 kilogram. Tambahkan cadangan 15 persen untuk bagian yang rusak, jadi 621 kilogram rumput segar. Setelah dilayukan seperti di trik kedua, beratnya tinggal sekitar 380 kilogram. Dengan kantong yang muat 30 kilogram, itu sekitar 13 kantong.
 
-Dua puluh satu kantong tidak harus dibuat dalam sehari. Tiga kantong setiap akhir pekan selesai dalam tujuh minggu, dan setiap minggu tangan Anda makin pandai.
+Tiga belas kantong tidak harus dibuat dalam sehari. Tiga kantong setiap akhir pekan selesai dalam lima minggu, dan setiap minggu tangan Anda makin pandai.
 
 ```nota
 judul: Berapa kantong yang diperlukan?
@@ -29,8 +29,9 @@ catatan: Angka contoh untuk tiga kambing. Ganti dengan berat rumput yang benar-b
 - Tiga ekor x 4 kg x 90 hari | 1.080 kg
 - Yang disimpan, separuhnya | 540 kg
 - Cadangan rusak 15 persen | 81 kg
-- Jumlah yang dibuat | 621 kg
-= Kantong isi 30 kg | 21 kantong
+- Rumput segar yang dipotong | 621 kg
+- Berat setelah layu | sekitar 380 kg
+= Kantong isi 30 kg | 13 kantong
 ```
 
 ## Trik kedua: layukan, jangan langsung dibungkus
@@ -90,7 +91,7 @@ Bagian yang berjamur sering menggoda untuk dibuang sedikit saja, lalu sisanya di
 
 Di Amerika, tidak semua ahli menganjurkan silase untuk kawanan kambing kecil. [Tulisan penyuluh Universitas Negeri Ohio](https://u.osu.edu/sheep/?p=6110) menyebut penyakit listeriosis sering muncul setelah ternak makan silase atau hay yang rusak, termasuk silase yang kurang asam atau kurang padat. Mereka juga mengutip saran agar kawanan kecil tidak memakai silase, karena isinya sering rusak sebelum habis. Penyakit itu bisa pula muncul tanpa silase.
 
-Tandanya antara lain lesu, tidak mau makan, demam, berjalan berputar, air liur menetes, atau satu sisi muka terkulai. Bila melihatnya, hentikan pakan itu dan hubungi dokter hewan saat itu juga. Keadaannya bisa memburuk dalam satu atau dua hari.
+Tandanya antara lain lesu, tidak mau makan, demam, berjalan berputar, air liur menetes, atau satu sisi muka terkulai. Bila melihatnya, hentikan pakan itu dan hubungi dokter hewan saat itu juga. Keadaannya bisa memburuk dalam satu atau dua hari. Kumannya juga bisa membuat orang sakit, terutama ibu hamil. Pakai sarung tangan saat menangani ternak yang sakit atau keguguran, dan jangan meminum susunya mentah.
 
 Kesimpulan yang masuk akal untuk kandang kecil: buat kantong kecil, jangan simpan dalam satu lubang besar, dan jangan memaksakan diri memakai silase kalau Anda masih bisa membuat hay yang baik.
 
@@ -121,4 +122,4 @@ Musim hujan memang bukan waktu terbaik menjemur. Jadi pembagian yang praktis ada
 
 Akhir pekan ini, buat dua kantong saja. Beri tanggal, simpan di tempat teduh, dan catat berat rumput sebelum serta sesudah dilayukan. Kalau yang satu gagal, Anda kehilangan seikat rumput pada bulan ketika rumput hampir tidak ada harganya. Pelajaran yang sama pada bulan September akan jauh lebih mahal.
 
-Ketika tanah retak nanti, dua atau dua puluh kantong di bawah atap itu tidak akan menggantikan semua hijauan. Ia mengurangi jumlah perjalanan, memberi waktu, dan membuat Anda tidak perlu menjual kambing hanya karena pematang sudah cokelat.
+Ketika tanah retak nanti, dua atau tiga belas kantong di bawah atap itu tidak akan menggantikan semua hijauan. Ia mengurangi jumlah perjalanan, memberi waktu, dan membuat Anda tidak perlu menjual kambing hanya karena pematang sudah cokelat.

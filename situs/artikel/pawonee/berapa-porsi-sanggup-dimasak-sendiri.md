@@ -13,7 +13,7 @@ konfirmasi: petugas kesehatan lingkungan puskesmas atau dinas kesehatan untuk ba
 
 Pertanyaan itu datang lewat pesan pukul sepuluh pagi, ketika Anda sedang mengaduk pesanan delapan belas porsi. Panci di depan Anda masih longgar. Rasanya lima puluh bisa. Rasanya.
 
-Jawaban yang lebih baik dari "rasanya" memerlukan kertas dan sekitar setengah jam. Kita akan menghitung tiga batas secara terpisah: batas alat, batas tenaga, dan batas jam makan. Ketiganya hampir tidak pernah sama. Yang terkecil adalah kesanggupan Anda, dan biasanya bukan panci yang menentukannya.
+Jawaban yang lebih baik dari "rasanya" memerlukan kertas dan sekitar setengah jam. Kita akan menghitung tiga batas secara terpisah: batas alat, batas tenaga, dan batas jam makan. Ketiganya hampir tidak pernah sama. Yang terkecil adalah kesanggupan Anda, dan yang menentukannya belum tentu panci yang Anda lihat longgar itu.
 
 Semua angka dapur di bawah adalah angka contoh untuk satu orang yang memasak, menata, dan mengantar sendiri. Menunya nasi, satu lauk, satu tumis, dan sambal. Makan siangnya pukul 12.00.
 
@@ -105,6 +105,24 @@ Angka itu dihitung dari hari yang berjalan mulus, dan hari yang mulus tidak data
 Apakah masih terlalu berat? Itu pertanyaan yang tidak bisa dijawab kalkulator. Tiga puluh porsi setiap hari berbeda dengan tiga puluh porsi sekali seminggu. Punggung, tangan, dan suara Anda kepada anak-anak pada pukul tiga sore adalah alat ukur juga.
 
 Untuk pertanyaan yang sama dari sisi uang, termasuk kapan pesanan besar justru menyisakan lebih sedikit, divisi Pasaree sudah menuliskannya. Di sini kami sengaja berhenti pada kesanggupan.
+
+## Uji tiga hari sebelum memercayai angkanya
+
+Hitungan di atas kertas memakai menit dugaan. Dapur Anda punya menitnya sendiri, dan cara menemukannya cukup sederhana.
+
+Selama tiga hari kerja, tempel kertas di dinding dan tulis empat jam saja: mulai belanja, lauk pertama matang, kotak terakhir ditutup, dan kotak terakhir diterima orang. Tambahkan jumlah porsinya. Jangan mempercepat diri karena sedang dicatat.
+
+Setelah itu, ganti angka contoh dengan angka Anda. Misalkan menata 18 kotak ternyata memakan 36 menit. Berarti dua menit per kotak, bukan 1,5. Dengan 60 menit yang tersedia, batas jam makan turun dari 40 menjadi 30 porsi. Setelah dipotong 15 persen, tinggal 25. Setengah menit yang tidak disangka menghapus lima pelanggan dari rencana, dan lebih baik mengetahuinya sekarang.
+
+Ulangi pada hari yang berbeda sifatnya: satu hari hujan, satu hari ketika anak libur, satu hari dengan menu paling rumit. Pakai hasil hari yang paling lambat untuk berjanji. Hasil hari yang paling cepat simpan untuk menyenangkan hati.
+
+## Hari ketika Anda tidak bisa memasak
+
+Katering satu orang mempunyai satu kelemahan yang tidak muncul di ketiga batas tadi. Kalau orangnya demam, kapasitasnya nol.
+
+Demam, muntah, atau diare juga berarti tidak boleh memegang makanan orang lain, betapa pun kuatnya Anda merasa. Jadi bicarakan kemungkinan ini dengan pelanggan sebelum hari pertama. Sepakati jam paling lambat untuk memberi kabar, misalnya pukul enam pagi, dan apa yang terjadi dengan uangnya. Simpan pula nama satu juru masak lain yang bisa ditawarkan sebagai pengganti, dengan persetujuan pelanggan.
+
+Tentukan libur tetap sejak awal. Satu hari kosong setiap dua minggu mudah diterima bila tertulis di jadwal bulanan. Bila muncul mendadak, orang mengira Anda sedang bermasalah.
 
 ## Kalau menunya diganti
 
