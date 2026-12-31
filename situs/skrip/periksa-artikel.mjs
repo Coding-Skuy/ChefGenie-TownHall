@@ -33,6 +33,7 @@ for (const k of target) {
   if ((isi.match(/^## /gm) ?? []).length < 5) s('paling sedikit 5 subjudul')
   if (/[—–]/.test(isi + kepala)) s('ada tanda pisah panjang')
   if (/^# /m.test(isi)) s('jangan memakai judul tingkat satu')
+  for (const [, t] of isi.matchAll(/\]\(([^)\s]+)\)/g)) if (!/^https?:/.test(t) && !semua.some((y) => t === `./artikel/${y.f.slice(0, -3)}/`)) s(`tautan tidak dikenal: ${t}. Artikel satu divisi ditulis ./artikel/nama-berkas/`)
   const tautan = new Set([...isi.matchAll(/\]\((https?:[^)]+)\)/g)].map((m) => m[1]))
   if (r.jenis === 'Riset' && tautan.size < 2) s(`artikel riset baru punya ${tautan.size} sumber, paling sedikit 2`)
   if (r.jenis === 'Cerita' && !/rekaan/i.test(isi.slice(0, 900))) s('cerita harus menyebut "rekaan" di awal')
