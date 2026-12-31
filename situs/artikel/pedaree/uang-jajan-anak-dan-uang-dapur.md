@@ -87,7 +87,7 @@ catatan: Angka contoh.
 
 Hemat Rp71.500 itu sudah dikurangi biaya membuat bekalnya. Uang belanja pasar akan naik Rp84.500. Kalau orang tua lupa memindahkan uangnya dari pos jajan ke pos dapur, mereka akan mengira dapurnya mendadak boros.
 
-Bekal yang mengandung lauk basah juga perlu hati-hati. Masukkan setelah tidak terlalu panas, pakai wadah bersih, dan jangan menyimpan santan atau telur setengah matang untuk dimakan berjam-jam kemudian.
+Bekal yang mengandung lauk basah juga perlu hati-hati. Di kotak biasa, nasi dan lauk hanya punya waktu dua jam, atau satu jam bila udara di atas 32 °C. Untuk makan siang, masukkan selagi mengepul ke termos makanan yang sudah dipanaskan dengan air mendidih, atau bawa dalam keadaan dingin bersama dua kantong es. Telur setengah matang jangan dijadikan bekal.
 
 ## Bulan libur: jajannya turun, dapurnya naik
 

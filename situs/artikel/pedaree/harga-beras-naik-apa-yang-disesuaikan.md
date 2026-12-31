@@ -108,7 +108,7 @@ kanan: Sekarang
 - Telur dan tempe | Tetap | Tetap
 ```
 
-Nasi yang mau disimpan jangan dibiarkan berjam-jam di suhu ruang. Dinginkan sebentar dalam wadah lebar, masukkan ke kulkas, dan panaskan sampai benar-benar panas. Nasi yang sudah berlendir atau berbau dibuang saja. Menghemat Rp1.000 tidak sepadan dengan sakit perut satu keluarga.
+Nasi yang mau disimpan jangan dibiarkan berjam-jam di suhu ruang. Dinginkan sebentar dalam wadah lebar, masukkan ke kulkas dalam satu jam, habiskan dalam 24 jam, dan panaskan satu kali saja sampai mengepul. Bila lewat dari itu, buang walaupun tidak berbau. Menghemat Rp1.000 tidak sepadan dengan sakit perut satu keluarga.
 
 ## Kalau semua orang di pasar bilang akan naik lagi
 

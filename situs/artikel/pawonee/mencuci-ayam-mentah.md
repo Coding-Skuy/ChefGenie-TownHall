@@ -87,7 +87,7 @@ Beberapa keluarga merebus ayam sebentar lalu membuang air pertamanya supaya kald
 
 Penelitian 300 orang tadi memberi petunjuk tempat mana yang harus didahulukan. Bak cuci berada di urutan pertama, karena hampir semua orang akan memakainya lagi beberapa menit kemudian untuk selada, tomat, atau gelas.
 
-Mulai dari tangan. Buka keran dengan siku atau punggung tangan bila bisa, gosok tangan dengan sabun, termasuk sela jari dan bawah kuku. Lalu gosok gagang kerannya, sebab benda itu disentuh sebelum tangan bersih. Setelah itu dinding dan lubang bak, kemudian meja tempat baskom tadi berdiri. Bilas, dan keringkan dengan lap bersih atau tisu.
+Mulai dari tangan. Buka keran dengan siku atau punggung tangan bila bisa, gosok tangan dengan sabun, termasuk sela jari dan bawah kuku. Lalu gosok gagang kerannya, sebab benda itu disentuh sebelum tangan bersih. Setelah itu dinding dan lubang bak, kemudian meja tempat baskom tadi berdiri. Bilas, dan keringkan dengan lap bersih atau tisu. Terakhir, cuci tangan sekali lagi.
 
 Perhatikan benda-benda yang tersentuh tanpa disadari ketika tangan masih berlendir: botol kecap, tempat garam, gagang kulkas, dan hp yang tadi dipakai membaca resep. Cara paling mudah adalah menyiapkan bumbu dalam mangkuk sebelum ayam dibuka. Dengan begitu tidak ada botol yang perlu dipegang.
 

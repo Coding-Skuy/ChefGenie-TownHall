@@ -57,7 +57,7 @@ judul: Peran yang harus punya nama
 
 Satu orang boleh memegang dua peran, kecuali penjaga jam. Ia harus bebas berjalan dan berani berkata, "Yang ini sudah lewat, jangan dibagikan."
 
-Orang yang sedang diare, muntah, demam, atau mempunyai luka terbuka di tangan tidak menyentuh makanan. Beri ia tugas mencatat dari jauh, atau suruh pulang beristirahat. Relawan yang lelah juga perlu diganti, sebab dapur biasanya berjalan lebih lama daripada semangat hari pertama.
+Orang yang sedang diare, muntah, demam, atau mempunyai luka terbuka di tangan tidak menyentuh makanan. Beri ia tugas mencatat dari jauh, atau suruh pulang beristirahat. Yang diare atau muntah baru kembali memasak 48 jam setelah gejala terakhir. Relawan yang lelah juga perlu diganti, sebab dapur biasanya berjalan lebih lama daripada semangat hari pertama.
 
 ## Pelajaran dari barak di Aceh
 

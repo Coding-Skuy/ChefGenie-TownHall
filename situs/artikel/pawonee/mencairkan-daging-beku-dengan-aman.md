@@ -116,7 +116,7 @@ Bila memeriksa kelunakan, tekan dari luar bungkus. Bungkus yang dibuka lalu ditu
 
 Kadang daging mencair tanpa diminta. Badan pengawas Amerika Serikat memperkirakan freezer yang penuh dan tidak dibuka [bertahan sekitar 48 jam, atau 24 jam bila isinya separuh](https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods). Perkiraan itu untuk freezer yang tertutup rapat. Freezer kecil di dalam kulkas satu pintu bisa jauh lebih singkat.
 
-Ketika listrik menyala lagi, periksa satu per satu. Bungkusan yang masih mengandung kristal es, atau suhunya 4 °C ke bawah, boleh dibekukan lagi atau dimasak. Yang sudah lunak dan hangat dibuang bila tidak ada yang tahu sejak kapan. Penampilan dan baunya tidak dapat dijadikan pegangan.
+Ketika listrik menyala lagi, periksa satu per satu. Bungkusan yang masih mengandung kristal es, atau suhunya 4 °C ke bawah, boleh dibekukan lagi atau dimasak. Yang sudah lunak dan hangat dibuang bila sudah lewat dua jam (satu jam bila udara di atas 32 °C), atau bila tidak ada yang tahu sejak kapan. Penampilan dan baunya tidak dapat dijadikan pegangan.
 
 Supaya mudah menilai, simpan segelas air beku dengan sekeping koin di atasnya. Bila koinnya ditemukan di dasar gelas, isinya pernah mencair seluruhnya lalu membeku lagi. Trik ini hanya memberi petunjuk kasar, tidak menggantikan termometer.
 

@@ -80,7 +80,7 @@ Kuncinya ada pada pergantian. Alas yang dibiarkan basah berhari-hari berbau taja
 
 ## Membagi satu petak jerami
 
-Petak seperempat hektare tadi menghasilkan kira-kira 1.600 kilogram jerami. Berikut pembagian yang mungkin untuk keluarga yang punya dua ekor sapi dan kebun kecil. Ini **angka contoh**.
+Petak contoh tadi menghasilkan kira-kira 1.600 kilogram jerami. Berikut pembagian yang mungkin untuk keluarga yang punya dua ekor sapi dan kebun kecil. Ini **angka contoh**.
 
 ```komposisi
 judul: 1.600 kilogram jerami dari satu petak

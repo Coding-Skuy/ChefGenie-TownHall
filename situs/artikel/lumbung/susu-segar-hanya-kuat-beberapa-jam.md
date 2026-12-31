@@ -21,7 +21,7 @@ Susu yang baru diperah mempunyai pelindung bawaan. [FAO menjelaskan](https://www
 
 Kalimat itu mudah disalahpahami. Tiga sampai empat jam bukan masa aman yang selalu tersedia penuh. Angkanya berlaku bila susu diperah dengan bersih dari ambing yang sehat. Ember yang masih menyimpan sisa susu kemarin memasukkan bakteri dalam jumlah besar sejak menit pertama. Udara yang lebih panas juga memendekkan waktunya.
 
-Jamnya pun mulai berjalan sejak sapi pertama diperah, bukan sejak motor berangkat. Peternak yang memerah lima sapi selama satu setengah jam sudah memakai sebagian besar waktu itu ketika tutup milk can dipasang.
+Jamnya pun mulai berjalan sejak sapi pertama diperah, bukan sejak motor berangkat. Peternak yang memerah lima sapi selama satu setengah jam sudah memakai hampir separuh waktu itu ketika tutup milk can dipasang.
 
 ## Yang terjadi di Kediri dalam empat jam
 

@@ -97,6 +97,16 @@ judul: Hitung di lima pintu
 
 Pintu kedua yang paling sering dilewati. Padahal di situlah kekurangan empat potong ayam masih bisa diselesaikan dengan satu perjalanan ke pasar, tiga jam sebelum orang lapar.
 
+## Satu kotak contoh sebelum yang lain
+
+Sebelum menata kotak pertama yang sungguhan, buat satu kotak contoh lengkap dan taruh di ujung meja. Semua orang menyalin dari situ: nasi di kiri, ayam di kanan atas, sambal di wadah kecil, pisang dibungkus terpisah.
+
+Timbang nasinya sekali. Delapan puluh gram beras menjadi nasi yang jauh lebih berat, dan beratnya bergantung pada banyaknya air. Cari satu mangkuk yang isinya pas dengan kotak contoh, lalu pakai mangkuk itu sebagai cetakan. Tanpa cetakan, orang yang murah hati akan menyendok penuh. Sepuluh gram nasi berlebih di setiap kotak menghabiskan 780 gram untuk 78 kotak, cukup untuk membuat beberapa kotak terakhir kekurangan.
+
+Tutup kotak contoh itu dan coba bawa berjalan sampai pagar. Apakah sambalnya tumpah? Apakah uapnya membuat tutupnya lembek? Memperbaiki satu kotak hanya perlu semenit.
+
+Kotak contoh tidak ikut dikirim, karena ia yang paling lama terbuka di meja. Makan sendiri selagi masih dalam batas jam yang dibahas di bawah, atau buang. Hitung ia di luar 78, atau catat bahwa cadangan biasa tinggal satu. Dalam contoh ini isinya bisa memakai satu dari enam potong ayam yang tersisa.
+
 ## Jam masak ikut dihitung
 
 Nasi kotak punya angka lain yang tidak terlihat di daftar belanja, yaitu berapa lama ia menunggu. Badan pengawas makanan Amerika Serikat menyarankan makanan yang mudah rusak dibuang bila sudah [lebih dari dua jam di suhu ruang, dan satu jam bila udaranya di atas 90 °F](https://www.fda.gov/food/buy-store-serve-safe-food/serving-safe-buffets), sekitar 32 °C.
@@ -115,15 +125,16 @@ Bagaimana bila Jumat malam pemesan menulis, "Bu, jadi 83 ya"? Tambahannya delapa
 
 Dua jalan yang jujur: mengurangi cadangan dua kotak, atau menjawab bahwa tambahannya enam. Keduanya lebih baik daripada memotong dua ayam menjadi tiga lalu berharap tidak ada yang melihat.
 
-## Empat salah hitung yang paling sering
+## Lima salah hitung yang paling sering
 
 1. **Menghitung orang, padahal yang dipesan kotak.** Panitia, sopir, dan juru foto juga makan. Tanyakan, "Sudah termasuk panitia?"
 2. **Lupa bahwa satu kotak berisi dua potong.** Menu dengan dua tahu dan dua tempe berarti 156, bukan 78.
 3. **Memakai hitungan pesanan lama.** Menu bulan lalu memakai ayam potong sepuluh.
-4. **Mencatat perubahan di tempat berbeda.** Perubahan hanya sah bila ditulis di kertas yang sama, dengan jam dan nama.
+4. **Menyamakan semua anak dengan orang dewasa.** Tanyakan berapa anak kecil yang ikut, dan apakah mereka mendapat kotak sendiri.
+5. **Mencatat perubahan di tempat berbeda.** Perubahan hanya sah bila ditulis di kertas yang sama, dengan jam dan nama.
 
 Simpan kertasnya setelah selesai. Tulis tiga angka di belakangnya: yang tersisa, yang kurang, dan jam kotak terakhir ditutup. Pada pesanan kelima Anda punya takaran yang tidak dimiliki buku mana pun, yaitu takaran untuk tangan, panci, dan pelanggan Anda sendiri.
 
 Bila pesanan mulai lebih besar daripada kemampuan, [hitungan porsi yang sanggup dimasak sendiri](./artikel/berapa-porsi-sanggup-dimasak-sendiri/) bisa membantu menentukan batasnya.
 
-Kali ini, ketika kotak terakhir ditutup, masih ada enam potong ayam di panci. Dua untuk Anda, dua untuk yang membantu menata, dan dua untuk anak yang sejak tadi mondar-mandir pura-pura mencari minum. Itu pun sudah ada di kertas.
+Kali ini, ketika kotak terakhir ditutup, masih ada lima potong ayam di panci, karena satu sudah masuk ke kotak contoh. Dua untuk Anda, dua untuk yang membantu menata, dan satu untuk anak yang sejak tadi mondar-mandir pura-pura mencari minum. Itu pun sudah ada di kertas.

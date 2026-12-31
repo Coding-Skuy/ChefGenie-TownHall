@@ -57,15 +57,15 @@ Lalu aturan 50/30/20 yang beredar di media sosial? Dalam aturan itu makan hanya 
 
 ## Satu rumah, tiga persentase
 
-Mari kembali ke Rp2.400.000 tadi. Andaikan rumahnya berisi dua orang dewasa dan dua anak, penghasilannya Rp5.200.000, dan pengeluarannya Rp4.900.000. Semua angka mulai dari sini angka contoh. Di dalam belanja makan itu ada rokok Rp300.000.
+Mari kembali ke Rp2.400.000 tadi. Andaikan rumahnya berisi dua orang dewasa dan dua anak, penghasilannya Rp5.200.000, dan pengeluarannya Rp5.050.000. Semua angka mulai dari sini angka contoh. Di dalam belanja makan itu ada rokok Rp300.000.
 
 | Cara menghitung | Hitungan | Hasil |
 |---|---|---|
-| Dibagi pengeluaran, rokok ikut | 2.400.000 ÷ 4.900.000 | 49,0% |
+| Dibagi pengeluaran, rokok ikut | 2.400.000 ÷ 5.050.000 | 47,5% |
 | Dibagi penghasilan, rokok ikut | 2.400.000 ÷ 5.200.000 | 46,2% |
 | Dibagi penghasilan, tanpa rokok | 2.100.000 ÷ 5.200.000 | 40,4% |
 
-Rumahnya sama dan uangnya sama, tetapi ketiga hasilnya terpaut hampir sembilan poin. Sebelum membandingkan diri dengan siapa pun, pastikan cara menghitungnya serupa. Kalau ingin mendekati cara BPS, pakai baris pertama.
+Rumahnya sama dan uangnya sama, tetapi ketiga hasilnya terpaut sampai sekitar tujuh poin. Sebelum membandingkan diri dengan siapa pun, pastikan cara menghitungnya serupa. Kalau ingin mendekati cara BPS, pakai baris pertama.
 
 Persentase juga menyembunyikan jumlah uangnya. Rumah berpenghasilan Rp3.000.000 dan rumah berpenghasilan Rp12.000.000 bisa sama-sama memakai separuh untuk makan. Yang satu tinggal memegang Rp1.500.000 untuk seluruh keperluan lain, yang satunya Rp6.000.000. Bagian yang sama, keadaan yang jauh berbeda.
 
