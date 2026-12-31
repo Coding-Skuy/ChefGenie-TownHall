@@ -105,7 +105,7 @@ Kalau kulitnya tidak bisa diselamatkan, ganti tujuannya. Potong tempe itu, masuk
 
 Tunggu dingin sepenuhnya sebelum memasukkan tempe ke stoples atau kotak makan. Uap dari tempe hangat yang terkurung akan mengembun di tutup dan menetes kembali. Alasi wadah dengan kertas, susun berdiri kalau bisa, dan pisahkan sambal atau kuah dalam wadah lain.
 
-Untuk bekal, tempe yang diiris tipis dan digoreng kering lebih tahan renyah daripada tempe tepung tebal. Nasi panas juga menghasilkan uap. Biarkan nasinya hilang asap sebentar sebelum ditutup, atau taruh tempe di ruang terpisah.
+Untuk bekal, tempe yang diiris tipis dan digoreng kering lebih tahan renyah daripada tempe tepung tebal. Nasi panas juga menghasilkan uap. Karena itu taruh tempe di wadah atau ruang terpisah. Untuk termos bekal, nasinya justru dimasukkan selagi panas dan langsung ditutup supaya tetap aman sampai siang.
 
 ## Kapan lembek itu memang benar
 
