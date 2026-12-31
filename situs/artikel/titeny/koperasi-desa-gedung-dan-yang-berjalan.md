@@ -12,7 +12,7 @@ Berapa Koperasi Desa Merah Putih yang sudah berjalan? Dalam dua minggu pertama D
 
 Selisihnya hampir lima ribu koperasi. Itu terlalu besar untuk disebut pembulatan. Lumbung, saudara satu rumah kami, sudah menulis mengapa gedung yang jadi belum tentu buka dan apa yang bisa diperiksa warga. Di sini kami mengurus sisi datanya: apa yang dihitung tiap angka, mana yang bisa dibandingkan, dan mana yang tidak.
 
-## Lima tahap yang sering dijadikan satu
+## Empat tahap yang sering dijadikan satu
 
 Sebuah koperasi desa melewati beberapa tahap. Setiap tahap punya jumlahnya sendiri, dan semuanya bisa disebut "sudah ada".
 
