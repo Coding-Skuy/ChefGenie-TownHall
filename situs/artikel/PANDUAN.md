@@ -10,7 +10,7 @@ Pembaca: satu orang yang ingin belajar memahami masalah pangan Indonesia dari ke
 judul: (dari rencana; boleh diperbaiki sedikit, terutama bila angkanya tidak terbukti)
 ringkas: satu kalimat, paling panjang 170 huruf
 kategori: Tips (Tips) | Edukasi (Panduan, Hitungan) | Wawasan (Riset) | Cerita Petani / Cerita Pedagang / Cerita Dapur (Cerita)
-tanggal: (hari ini, 2026-12-30)
+tanggal: (hari ini)
 ilustrasi: <sawah|desa|dapur|meja> | benda, benda, benda
 kode: L01
 urut: 1
@@ -21,7 +21,7 @@ draf: true
 Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok surat timbangan giling truk gerobak kios sayur bibit cangkul cabai tomat label ikan buku jam hp botol kardus wajan bumbu piring toples rak kulkas sampah kalender grafik kaca (hanya kata di daftar ini, misalnya tidak ada "motor")
 
 ## Isi
-- Sekitar 1.500 kata, boleh 1.200 sampai 2.200, di luar blok visual. Panjang berasal dari contoh, langkah, hitungan, keadaan khusus, dan kesalahan yang sering terjadi, bukan pengulangan. Paling sedikit 5 subjudul `##`.
+- Sekitar 1.500 kata, paling sedikit 1.300, paling banyak 2.200, di luar blok visual. Panjang berasal dari contoh, langkah, hitungan, keadaan khusus, dan kesalahan yang sering terjadi, bukan pengulangan. Paling sedikit 5 subjudul `##`.
 - Buka dengan satu keadaan nyata yang spesifik. Jawab satu pertanyaan utama. Pembaca harus bisa melakukan atau memahami sesuatu setelah membaca.
 - Paling sedikit 2 blok visual dari jenis yang berbeda, dan paling sedikit satu di luar `alur`, `banding`, `batang` (tiga itu sudah terlalu sering dipakai). Pilih menurut isi, jangan sekadar mengisi kuota. Bentuk (baris kepala lalu baris `- a | b | c`):
   - `tips`: `- ikon | tips | alasan atau caranya` (kartu bernomor)
@@ -56,6 +56,7 @@ Benda: traktor gudang karung beras padi koin petani pembeli pedagang kelompok su
 - Jangan mengarang orang, kutipan, survei, penelitian, angka, peraturan, atau sumber.
 - **Hitungan**: tulis jelas "angka contoh". Kerjakan setiap hitungan dengan python sebelum ditulis, dan pastikan tabel, teks, dan visual cocok.
 - **Riset**: cari dengan WebSearch lalu BUKA halamannya (WebFetch). Fakta, angka, tanggal, dan pendapat orang hanya boleh ditulis bila terbaca di halaman yang Anda buka. Ringkasan WebSearch sering keliru dan tidak boleh dikutip. Beri tautan di kalimatnya, paling sedikit 2 sumber yang benar-benar dibuka. Sebut tahun data. Bila sebuah situs menolak atau tidak terjangkau, pakai sumber lain, jangan mencari jalan memutar. Bila angka di judul tidak terbukti, ganti judulnya. Bila hanya sedikit yang bisa dibuktikan, tulis penjelasan umum yang sudah mapan dan akui batasnya.
+- **Konteks angka**: setiap angka dari sumber ditulis bersama tempat, waktu, dan siapa yang menyebutnya. Harga dari satu kandang atau satu pasar jangan tertulis seperti rata-rata nasional, dan jangan dicampur dengan rata-rata nasional di satu grafik tanpa keterangan pada titiknya. Bila sumber menyebut pengecualian penting (misalnya hanya berlaku pada kelompok tertentu), tulis juga.
 - **Tips** dan **Panduan**: pengetahuan praktis yang sudah umum boleh tanpa sumber. Angka keselamatan (suhu, dosis, lama simpan, takaran) harus bersumber resmi yang dibuka, atau tidak ditulis angkanya.
 - **Cerita**: tidak ada wawancara. Di paragraf pertama atau kedua tulis bahwa tokohnya rekaan, disusun dari masalah yang umum terjadi. Jangan menyajikannya sebagai kejadian nyata.
 - Bertanda ahli (✓): muat satu kalimat seperti "Tulisan ini belum diperiksa ahli" beserta siapa yang tepat ditanya (bidan, dokter, penyuluh, dokter hewan). Jangan memberi dosis obat atau pestisida; arahkan ke label dan penyuluh.
