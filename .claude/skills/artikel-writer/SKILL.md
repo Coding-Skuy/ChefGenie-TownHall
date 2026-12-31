@@ -26,15 +26,15 @@ Baca `situs/artikel/PANDUAN.md` sampai habis sebelum menulis. Format, jenis visu
 
 Kepala artikel memakai tanggal hari ini, `kode`, dan `urut` 1, 2, 3, ... di dalam divisinya supaya divisi bergantian di halaman ChefGenie. Biarkan `draf: true` selama menulis: artikel divisi lain bisa terbit lebih dulu tanpa membawa tulisan yang belum selesai.
 
-Beberapa divisi boleh ditulis serentak oleh agen terpisah, satu divisi per agen. Agen penulis hanya menulis berkas artikel. Yang menerbitkan satu orang, bergantian.
+Beberapa divisi boleh ditulis serentak oleh agen terpisah, satu divisi per agen, dengan aturan di `tugas-penulis.md`. Agen penulis hanya menulis berkas artikel. Yang menerbitkan satu orang, bergantian.
 
 ## 3. Terbitkan setiap satu divisi selesai
 
 ```bash
-TRAILER="<baris atribusi commit, bila ada>" bash .claude/skills/artikel-writer/terbit.sh <divisi> "feat: 9 artikel <divisi> tentang <tema>"
+TRAILER="<baris atribusi commit, bila ada>" bash .claude/skills/artikel-writer/terbit.sh <divisi> <kode awal> <kode akhir> "feat: 9 artikel <divisi> tentang <tema>"
 ```
 
-Skrip ini menghapus `draf: true` di divisi itu, membuat gambar bagikan, membangun situs, lalu push ke `main` divisi itu dan ChefGenie. Sumbernya juga di-commit ke cabang kerja yang sedang dipakai. Skrip berhenti sebelum push bila ada kepala artikel atau visual yang rusak; perbaiki berkas yang disebut, lalu jalankan lagi.
+Skrip ini menghapus `draf: true` pada kode yang disebut, membuat gambar bagikan, membangun situs, lalu push ke `main` divisi itu dan ChefGenie. Sumbernya juga di-commit ke cabang kerja yang sedang dipakai. Skrip berhenti sebelum push bila ada kepala artikel atau visual yang rusak; perbaiki berkas yang disebut, lalu jalankan lagi.
 
 Repo ini publik. Jangan menulis rencana yang belum diumumkan atau data pribadi di artikel, dokumen, maupun pesan commit.
 
